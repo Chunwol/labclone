@@ -2,27 +2,28 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Feature specification - LabClone</title>
-<meta name="description" content="Inputs, defaults, steps, limits and test results for every feature.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feature specification | LabClone</title>
+<meta name="description" content="Inputs, defaults, steps and limits of every feature.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Feature specification - LabClone">
-<meta property="og:description" content="Inputs, defaults, steps, limits and test results for every feature.">
+<meta property="og:title" content="Feature specification | LabClone">
+<meta property="og:description" content="Inputs, defaults, steps and limits of every feature.">
 <meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
 <link rel="canonical" href="https://chunwol.github.io/labclone/en/features.html">
 <link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/features.html">
 <link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/features.html">
+<meta name="theme-color" content="#eef2ff">
 <link rel="icon" href="../labclone.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin>
+<link rel="stylesheet" href="../style.css?v=c74d9a95">
 </head>
 <body>
+<div class="wash" aria-hidden="true"></div>
+<canvas class="wave" data-wave data-intensity="0.45" aria-hidden="true"></canvas>
 <a class="skip" href="features.html#main">Skip to content</a>
-<header>
-  <a class="logo" href="./"><img src="../labclone.png" width="28" height="28" alt="">LabClone</a>
-  <nav aria-label="Main"><a href="tour.html">Features</a> <a href="download.html">Download</a> <a href="buy.html">Buy</a> <a href="qna.html">Q&amp;A</a> <a href="manual.html">Manual</a></nav>
-  <a href="../features.html" lang="ko">한국어</a>
-</header>
-<main id="main" class="doc">
+<header class="top"><div><a class="name" href="./"><img src="../labclone.png" width="26" height="26" alt="">LabClone</a><nav aria-label="Main"><a href="tour.html">Features</a><a href="manual.html">Manual</a><a href="buy.html">Buy</a><a href="qna.html">Q&amp;A</a><a class="lang" href="../features.html" lang="ko">한국어</a><a href="download.html" class="try">Trial</a></nav></div></header>
+<main id="main" class="doc glass">
 <h1 id="feature-specification">Feature specification</h1>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -69,7 +70,6 @@
 <li><a href="#11-errors-and-what-to-do">11. Errors and what to do</a></li>
 <li><a href="#12-network-use-and-security">12. Network use and security</a></li>
 <li><a href="#13-limits">13. Limits</a></li>
-<li><a href="#14-test-status">14. Test status</a></li>
 </ul>
 <h2 id="1-terms-and-parts">1. Terms and parts</h2>
 <h3 id="11-terms">1.1 Terms</h3>
@@ -167,7 +167,7 @@
 </tbody>
 </table></div>
 <h2 id="2-feature-list">2. Feature list</h2>
-<p>"After the date" tells whether the feature still works on a drive whose licence has ended. Test results are in <a href="#14-test-status">section 14</a>.</p>
+<p>"After the date" tells whether the feature still works on a drive whose licence has ended.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -176,7 +176,6 @@
 <th>Where</th>
 <th>What is erased</th>
 <th>After the date</th>
-<th>Tested</th>
 </tr>
 </thead>
 <tbody>
@@ -186,7 +185,6 @@
 <td><code>디스크 복제</code></td>
 <td>Target disk</td>
 <td>No</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F02</td>
@@ -194,7 +192,6 @@
 <td><code>파티션 복제</code></td>
 <td>Target partition</td>
 <td>No</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F03</td>
@@ -202,7 +199,6 @@
 <td><code>이미지로 저장</code></td>
 <td>Nothing</td>
 <td>No</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F04</td>
@@ -210,7 +206,6 @@
 <td><code>이미지에서 복원</code></td>
 <td>Target disk or partition</td>
 <td>Yes</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F05</td>
@@ -218,7 +213,6 @@
 <td><code>이미지 관리</code></td>
 <td>The chosen image</td>
 <td>Yes</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F06</td>
@@ -226,7 +220,6 @@
 <td>Automatic in F01, F04 and F07</td>
 <td>Target disk</td>
 <td>Same as that feature</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F07</td>
@@ -234,7 +227,6 @@
 <td><code>여러 PC에 배포</code></td>
 <td>Disks of the receiving PCs</td>
 <td>No</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F08</td>
@@ -242,7 +234,6 @@
 <td><code>여러 PC에 배포</code></td>
 <td>Disks of the receiving PCs</td>
 <td>No</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F09</td>
@@ -250,7 +241,6 @@
 <td><code>배포 받기</code></td>
 <td>Disk of this PC</td>
 <td>Yes</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F10</td>
@@ -258,7 +248,6 @@
 <td><code>다른 PC로 직접 복제</code></td>
 <td>Disk of the receiving PC</td>
 <td>No</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F11</td>
@@ -266,7 +255,6 @@
 <td>Option of F01, F04 and F07</td>
 <td>Nothing</td>
 <td>Same as that feature</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F12</td>
@@ -274,7 +262,6 @@
 <td>Option of F01, F04 and F07</td>
 <td>Nothing</td>
 <td>Same as that feature</td>
-<td>Activation not verified</td>
 </tr>
 <tr>
 <td>F13</td>
@@ -282,7 +269,6 @@
 <td>Option of F01, F04 and F07</td>
 <td>Nothing</td>
 <td>Same as that feature</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F14</td>
@@ -290,7 +276,6 @@
 <td><code>PC 검사</code></td>
 <td>Nothing</td>
 <td>Yes</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F15</td>
@@ -298,7 +283,6 @@
 <td><code>설정</code></td>
 <td>Nothing</td>
 <td>Yes</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F16</td>
@@ -306,7 +290,6 @@
 <td>Boot menu, <code>복구 도구</code></td>
 <td>Nothing</td>
 <td>Yes</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F17</td>
@@ -314,7 +297,6 @@
 <td>Boot menu, <code>복구 도구</code></td>
 <td>The chosen disk</td>
 <td>Yes</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F18</td>
@@ -322,7 +304,6 @@
 <td>Boot menu</td>
 <td>Nothing</td>
 <td>Yes</td>
-<td>Starts only</td>
 </tr>
 <tr>
 <td>F19</td>
@@ -330,7 +311,6 @@
 <td><code>LabClone-USB.exe</code></td>
 <td>The chosen USB drive</td>
 <td>Needs a valid key or trial</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F20</td>
@@ -338,7 +318,6 @@
 <td><code>LabClone-USB.exe</code></td>
 <td>Nothing</td>
 <td>Needs a valid key</td>
-<td>VM</td>
 </tr>
 <tr>
 <td>F21</td>
@@ -346,7 +325,6 @@
 <td>Windows PE desktop</td>
 <td>Nothing. <code>적용</code> changes the BIOS settings</td>
 <td>Yes</td>
-<td>Not on real PCs</td>
 </tr>
 </tbody>
 </table></div>
@@ -368,7 +346,7 @@
 <li>If a PC started from the drive stops with a kernel error, the remaining record is moved to <code>logs</code> and announced the next time it starts from the drive. The PC's firmware must be able to keep that record.</li>
 </ul>
 <h3 id="33-network-and-pc-list-f15">3.3 Network and PC list (F15)</h3>
-<p><img src="../img/settings.png" width="1280" height="960" alt="Settings" loading=lazy></p>
+<p><img src="../img/settings.png?v=c5ed0712" width="1280" height="960" alt="Settings" loading=lazy></p>
 <ul>
 <li><code>pc-list.json</code> at the top of the drive is read at startup. Excel and CSV files are opened from the settings screen. See <a href="#101-pc-list">10.1</a>.</li>
 <li>If the list contains this PC's MAC address, its IP address is used. Otherwise the address comes from DHCP. You can choose between looking it up in the list, DHCP and entering it by hand.</li>
@@ -416,7 +394,7 @@
 <h2 id="4-cloning-and-images">4. Cloning and images</h2>
 <h3 id="41-clone-a-disk-f01">4.1 Clone a disk (F01)</h3>
 <p>Copies a whole disk to another disk in the same PC, including the partition layout and boot information. The target can be started right away.</p>
-<p><img src="../img/disk.png" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
+<p><img src="../img/disk.png?v=18924b97" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
 <p>Each disk shows its model, size, connection, serial number and partition layout. The dark part of the bar is the space in use.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -471,17 +449,17 @@
 <li>Boot information is written. If PC setup was chosen, it is placed in the Windows on the target.</li>
 </ol>
 <p>The progress screen shows total progress, speed and the time left for the current partition. The result shows the time taken and whether the PC setup was added.</p>
-<p><img src="../img/disk-done.png" width="1280" height="960" alt="Clone finished" loading=lazy></p>
+<p><img src="../img/disk-done.png?v=fa827d38" width="1280" height="960" alt="Clone finished" loading=lazy></p>
 <p>Exceptions</p>
 <ul>
 <li>If the contents do not fit on the target, the clone cannot start and the required size is shown.</li>
 <li>If the PC setup cannot be added, the clone still counts as done and the reason is shown separately.</li>
 </ul>
 <h3 id="42-clone-a-partition-f02">4.2 Clone a partition (F02)</h3>
-<p><img src="../img/part.png" width="1280" height="960" alt="Clone a partition" loading=lazy></p>
+<p><img src="../img/part.png?v=ef007591" width="1280" height="960" alt="Clone a partition" loading=lazy></p>
 <p>Copies one partition to another. The target partition must already exist and be at least as large as the source. Partitions in use cannot be targets. Partitions are not shrunk and no PC setup is added. The options for checking the source, what to do when done, skipping unreadable areas and copying free space are the same as in F01.</p>
 <h3 id="43-save-an-image-f03">4.3 Save an image (F03)</h3>
-<p><img src="../img/save.png" width="1280" height="960" alt="Save an image" loading=lazy></p>
+<p><img src="../img/save.png?v=bbec1305" width="1280" height="960" alt="Save an image" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -535,7 +513,7 @@
 <li>Images also work in the official Clonezilla, and images made there work here.</li>
 </ul>
 <h3 id="44-restore-an-image-f04">4.4 Restore an image (F04)</h3>
-<p><img src="../img/restore.png" width="1280" height="960" alt="Restore an image" loading=lazy></p>
+<p><img src="../img/restore.png?v=06c292c1" width="1280" height="960" alt="Restore an image" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -577,7 +555,7 @@
 <li>An image that holds only partitions cannot be restored to a whole disk. Choose a partition.</li>
 </ul>
 <h3 id="45-manage-images-f05">4.5 Manage images (F05)</h3>
-<p><img src="../img/images.png" width="1280" height="960" alt="Manage images" loading=lazy></p>
+<p><img src="../img/images.png?v=61760d6d" width="1280" height="960" alt="Manage images" loading=lazy></p>
 <p>Shows name, date, size and the disks and partitions inside. <code>검사</code> (Check) reads every partition file to see whether it can be restored. <code>지우기</code> (Delete) asks once more and also removes the files that were unpacked to deploy that image.</p>
 <h3 id="46-fit-a-smaller-disk-f06">4.6 Fit a smaller disk (F06)</h3>
 <p>Unused space is trimmed when the target is smaller than the source. There is no switch for it. It applies whenever the target is smaller.</p>
@@ -615,7 +593,7 @@
 <h2 id="5-network-deployment">5. Network deployment</h2>
 <h3 id="51-deploy-to-many-pcs-f07">5.1 Deploy to many PCs (F07)</h3>
 <p>A PC started from the drive becomes the server and sends the same contents to many PCs started from the network.</p>
-<p><img src="../img/deploy.png" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
+<p><img src="../img/deploy.png?v=368980d8" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -657,10 +635,10 @@
 <ol>
 <li><strong>Prepare.</strong> The source is read and the network boot server starts.</li>
 <li><strong>Wait.</strong> PCs started from the network and PCs connected through <a href="#55-receive-a-deployment-f09">F09</a> appear in the list.</li>
-<li><strong>Send.</strong> The checked PCs receive the contents. It works like BitTorrent, so PCs that already have a piece pass it on.</li>
+<li><strong>Send.</strong> The checked PCs receive the contents. It uses BitTorrent, so PCs that already have a piece pass it on. Multicast and broadcast cannot send again to just the PC that failed, so they are only in the text menu.</li>
 <li><strong>Set up and finish.</strong> Each PC applies the setup to its Windows and restarts or shuts down. <code>배포 끝내기</code> (End deployment) closes the server.</li>
 </ol>
-<p><img src="../img/deploy-run.png" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
+<p><img src="../img/deploy-run.png?v=416f3da0" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -707,6 +685,43 @@
 </tr>
 </tbody>
 </table></div>
+<p>The screen of a receiving PC</p>
+<p><img src="../img/pxe.png?v=7ba33a6e" width="1024" height="768" alt="Screen of a receiving PC" loading=lazy></p>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gauge</td>
+<td>Share received. The background is grey while waiting, blue while receiving, green when done, orange after a failure</td>
+</tr>
+<tr>
+<td>Size and time</td>
+<td><code>남은 용량</code> (left to receive), <code>받은 용량</code> (received and total), <code>남은 시간</code> (time left, from the speed of the last 30 seconds), <code>속도</code> (speed)</td>
+</tr>
+<tr>
+<td>Steps</td>
+<td><code>준비</code> (prepare), <code>받기</code> (receive), <code>PC 설정</code> (PC setup), <code>완료</code> (done)</td>
+</tr>
+<tr>
+<td>This PC</td>
+<td>Name, disk, IP and MAC address</td>
+</tr>
+<tr>
+<td><code>Enter</code></td>
+<td>Detailed log. Scroll with the arrow keys, <code>PageUp</code> and <code>PageDown</code>. After a failure it also has disk health, network and kernel messages</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Try again on a failed PC</td>
+</tr>
+</tbody>
+</table></div>
+<p>PCs started from the network and PCs connected through <a href="#55-receive-a-deployment-f09">F09</a> show the same information. If the resolution is below 640x480 or the PC has no usable graphics screen, only the progress is shown, as English text.</p>
 <p>How PCs and disks are chosen</p>
 <ul>
 <li>With a PC list, only listed PCs are checked. Without one, every connected PC is checked. You can change this.</li>
@@ -731,7 +746,7 @@
 <tbody>
 <tr>
 <td>One PC fails</td>
-<td>The server and the others go on. The PC tries up to three times by itself, including the first, then waits for <code>다시 시도</code> (Try again)</td>
+<td>The server and the others go on. The PC tries up to three times by itself, including the first, then waits until you press <code>다시 시도</code> (Try again) on the server or <code>R</code> on that PC</td>
 </tr>
 <tr>
 <td>No data for 10 minutes at the start, or no progress for 2 minutes while receiving</td>
@@ -757,7 +772,7 @@
 </table></div>
 <p>When a PC fails, the output of the official command, kernel messages, disk health (SMART), network speed and errors, temperature and hardware details are sent to the server and saved in <code>logs</code> under the PC's name. The state of the server at that time is saved too. The result file is rewritten whenever a PC changes state, so it survives if the server loses power.</p>
 <h3 id="53-pcs-with-different-disk-sizes">5.3 PCs with different disk sizes</h3>
-<p><img src="../img/deploy-small.png" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
+<p><img src="../img/deploy-small.png?v=bfdd2823" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -782,7 +797,7 @@
 </table></div>
 <p>You cannot prepare again while a PC is receiving.</p>
 <h3 id="54-deploy-an-image-f08">5.4 Deploy an image (F08)</h3>
-<p><img src="../img/deploy-image.png" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
+<p><img src="../img/deploy-image.png?v=2b22040b" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
 <p>Deploys an image that holds one whole disk.</p>
 <ol>
 <li>A file as large as the original disk is created in the <code>labclone-disk</code> folder at the image location and the image is unpacked into it. Unused areas take up no space. 1.05 times the used space must be free.</li>
@@ -791,10 +806,10 @@
 </ol>
 <p>If the location does not support such files (FAT32, exFAT, some shares), there is not enough space, or the image cannot be shrunk, the official Clonezilla method is used. It is much slower and cannot send to disks smaller than the original.</p>
 <h3 id="55-receive-a-deployment-f09">5.5 Receive a deployment (F09)</h3>
-<p><img src="../img/receive.png" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
+<p><img src="../img/receive.png?v=6f7ba6ab" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
 <p>Adds a PC that cannot start from the network to the list in F07 by starting it from a USB drive. Servers on the same network are found automatically; otherwise enter the IP address. After that, the server controls starting and trying again.</p>
 <h3 id="56-clone-directly-to-another-pc-f10">5.6 Clone directly to another PC (F10)</h3>
-<p><img src="../img/remote-send.png" width="1280" height="960" alt="Clone directly" loading=lazy></p>
+<p><img src="../img/remote-send.png?v=26f36b03" width="1280" height="960" alt="Clone directly" loading=lazy></p>
 <p>Start both PCs from a drive and copy one disk over the network. Wait until the sending side says <code>준비됐습니다</code> (Ready), then enter its IP address on the receiving side and start. The receiving disk must be at least as large as the source. No PC setup is added.</p>
 <h2 id="6-pc-setup-after-cloning">6. PC setup after cloning</h2>
 <p>Settings and a script are placed in the Windows on the target disk and applied when that Windows starts for the first time. The source Windows is not changed.</p>
@@ -826,7 +841,7 @@
 <p>If power is lost, it continues at the next start. If it has not finished after six starts, it gives up and logs the reason. Windows starts normally even if a step fails.</p>
 <h2 id="7-pc-check">7. PC check</h2>
 <p>F14. Tests memory, CPU and disks as chosen, one after another, and reports <code>정상</code> (good), <code>주의</code> (caution) or <code>고장 의심</code> (suspected fault). Nothing is written to the disks. At first everything is selected with the quick setting.</p>
-<p><img src="../img/check-done.png" width="1280" height="960" alt="Check results" loading=lazy></p>
+<p><img src="../img/check-done.png?v=65cae01a" width="1280" height="960" alt="Check results" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -902,7 +917,6 @@
 </ul>
 <h2 id="8-boot-menu-and-rescue-tools">8. Boot menu and rescue tools</h2>
 <h3 id="81-boot-menu">8.1 Boot menu</h3>
-<p><img src="../img/boot-menu.png" width="1024" height="768" alt="Boot menu" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1019,10 +1033,10 @@
 <p>The keyboard is set to Korean, with Hangul and Hanja input. Microsoft's Korean files may not be redistributed, so the conversion runs on the PC that creates the drive. It adds 6 to 10 minutes the first time; later drives reuse the result.</p>
 <p>If the drive has <code>pc-list.json</code>, LabClone looks up the MAC address of this PC, sets the IP address, gateway and DNS, and reports the result. If another device uses the address, it returns to DHCP. To put website shortcuts on the desktop, use <a href="#105-your-own-files">your own files</a>.</p>
 <h3 id="83-windows-11-education-setup-f17">8.3 Windows 11 Education setup (F17)</h3>
-<p><img src="../img/win11.png" width="1024" height="768" alt="Windows 11 setup" loading=lazy></p>
+<p><img src="../img/win11.png?v=dbccc7fb" width="1024" height="768" alt="Windows 11 setup" loading=lazy></p>
 <p>When the drive is created, the latest Korean Windows 11 is downloaded from Microsoft and only the Education edition is kept. Setup needs no internet and no Microsoft account, and skips the checks for TPM, Secure Boot, CPU, memory and storage. Automatic BitLocker encryption is turned off. No product key is included and Windows is not activated. Microsoft does not guarantee updates for PCs that do not meet its requirements.</p>
 <h3 id="84-pc-maker-tools-f21">8.4 PC maker tools (F21)</h3>
-<p><img src="../img/vendor.png" width="561" height="484" alt="PC maker tools" loading=lazy></p>
+<p><img src="../img/vendor.png?v=e4f05248" width="561" height="484" alt="PC maker tools" loading=lazy></p>
 <p>Opened with <code>제조사 도구</code> on the Windows PE desktop. It shows the manufacturer, model, serial number and BIOS version. On PCs that are not made by HP, Dell or Lenovo the buttons are disabled.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -1076,7 +1090,7 @@
 <h2 id="9-creating-and-renewing-the-drive">9. Creating and renewing the drive</h2>
 <p><code>LabClone-USB.exe</code> runs on Windows 10 and 11 with administrator rights. Nothing needs to be installed. It is in Korean on Korean Windows and in English otherwise.</p>
 <h3 id="91-create-the-drive-f19">9.1 Create the drive (F19)</h3>
-<p><img src="../img/usb-work-en.png" width="776" height="618" alt="Creating the drive" loading=lazy></p>
+<p><img src="../img/usb-work-en.png?v=507366fd" width="776" height="618" alt="Creating the drive" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1200,7 +1214,7 @@
 </tbody>
 </table></div>
 <h3 id="92-update-and-renew-f20">9.2 Update and renew (F20)</h3>
-<p><img src="../img/usb-made-en.png" width="776" height="618" alt="A drive that already has LabClone" loading=lazy></p>
+<p><img src="../img/usb-made-en.png?v=67ddaf05" width="776" height="618" alt="A drive that already has LabClone" loading=lazy></p>
 <p>If you choose a drive made with LabClone, it is not erased. You choose one of these.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -1523,109 +1537,15 @@
 <li>Multicast deployment and encrypted images are available only in the text menu.</li>
 <li>The graphical interface and the text menu are in Korean only. <code>LabClone-USB.exe</code> and the documents are also in English.</li>
 </ul>
-<h2 id="14-test-status">14. Test status</h2>
-<p>Version 1.0.0 was tested on VMware virtual PCs. It has not been tested on real classroom PCs yet, so try it on one or two first.</p>
-<div class="wide" tabindex="0"><table>
-<thead>
-<tr>
-<th>Feature</th>
-<th>Test</th>
-<th>Result</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>F01, F06</td>
-<td>Cloned a 40 GB MBR disk with two NTFS partitions and one ext4 partition to 16 GB</td>
-<td>180 files identical, file systems clean</td>
-</tr>
-<tr>
-<td>F03</td>
-<td>Saved and checked a 64 GB Windows disk with 9.8 GB in use</td>
-<td>6.6 GB image, about 11 minutes</td>
-</tr>
-<tr>
-<td>F04, F06</td>
-<td>Restored the image of a 64 GB disk to a 16 GB disk</td>
-<td>8,560 randomly chosen files identical</td>
-</tr>
-<tr>
-<td>F07, F06</td>
-<td>Deployed a 64 GB Windows 11 disk to a 40 GB PC (UEFI, network boot) and a 16 GB PC (BIOS, USB boot) at once</td>
-<td>Both done in 7 min 15 s</td>
-</tr>
-<tr>
-<td>F07</td>
-<td>Started a PC with Secure Boot on from the network and deployed 64 GB to 40 GB</td>
-<td>6 min 11 s. The cloned Windows started with its new name and IP address</td>
-</tr>
-<tr>
-<td>F07</td>
-<td>Cut the power of a receiving PC at 39%</td>
-<td>The other PC went on. The first finished after a restart with no differing files</td>
-</tr>
-<tr>
-<td>F07</td>
-<td>Disconnected the disk for 5 seconds while receiving</td>
-<td>Shown as failed within seconds, finished at the second try</td>
-</tr>
-<tr>
-<td>F07</td>
-<td>Forced the kernels of a receiving PC and of the server to stop</td>
-<td>The cause was saved on the drive in both cases</td>
-</tr>
-<tr>
-<td>F07</td>
-<td>Connected 100 simulated PCs to the server at once. Only reports and orders were tested; no disk contents were sent</td>
-<td>All 100 finished; 20 that were made to fail finished at the second try. Typical response 2 ms</td>
-</tr>
-<tr>
-<td>F08</td>
-<td>Deployed a 64 GB image to a 70 GB PC and a 40 GB PC</td>
-<td>Both started with new names and IP addresses, and C: matches the disk size</td>
-</tr>
-<tr>
-<td>F10</td>
-<td>Cloned a 16 GB disk directly over the network</td>
-<td>5 minutes</td>
-</tr>
-<tr>
-<td>F11, F13</td>
-<td>The whole first start, with a power cut in the middle</td>
-<td>Continued and finished</td>
-</tr>
-<tr>
-<td>F12</td>
-<td>Microsoft's public setup keys and wrong keys</td>
-<td>Installing keys and error codes work. <strong>Activation with real volume keys has not been verified</strong></td>
-</tr>
-<tr>
-<td>F16</td>
-<td>Started Windows PE and set the IP address</td>
-<td>Works</td>
-</tr>
-<tr>
-<td>F17</td>
-<td>Installed offline on a PC with 3.5 GB of memory and no TPM or Secure Boot</td>
-<td>Reached the desktop with a local account</td>
-</tr>
-<tr>
-<td>F20</td>
-<td>Renewed a drive with three files damaged on purpose</td>
-<td>Only those three were repaired; the user's own files stayed as they were</td>
-</tr>
-<tr>
-<td>F21</td>
-<td>Saved, entered a password, applied and showed an error with stand-ins for the manufacturers' programs</td>
-<td>Order and commands are right. <strong>Not verified on real HP, Dell or Lenovo PCs</strong></td>
-</tr>
-</tbody>
-</table></div>
-<p>Not verified: kernel messages sent by real network cards, network boot on real PC models, the speed of sending disk contents to three or more PCs at once, and the individual tests of HP and Lenovo diagnostics.</p>
 </main>
-<footer><div>
-  <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a> <a href="license.html">Licence agreement</a> <a href="notice.html">Open source notice</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
-  <p>Copyright © 2026 Seokhyeon Im (Chunwol). LabClone is not affiliated with Clonezilla, Microsoft or HP.</p>
-</div></footer>
+<footer class="end">
+
+  <div class="small">
+    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
+    <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
+  </div>
+</footer>
+<script type="module" src="../wave.js?v=a01188cc"></script>
 </body>
 </html>

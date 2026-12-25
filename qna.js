@@ -1,8 +1,8 @@
 // Q&A 찾기와 공개 질문 목록. 자바스크립트가 없어도 질문과 답은 모두 읽을 수 있다.
 const en = document.documentElement.lang === 'en'
-const items = [...document.querySelectorAll('.qna details')], find = document.getElementById('find'), count = document.querySelector('output')
+const items = [...document.querySelectorAll('.qa details')], find = document.getElementById('find'), count = document.getElementById('count'), none = document.getElementById('none')
 
-find.closest('p').hidden = false
+find.closest('.find').hidden = false
 find.addEventListener('input', () => {
   const words = find.value.toLowerCase().split(/\s+/).filter(Boolean)
   let shown = 0
@@ -10,8 +10,9 @@ find.addEventListener('input', () => {
     item.hidden = !words.every((word) => item.textContent.toLowerCase().includes(word))
     if (!item.hidden) shown++
   }
-  for (const group of document.querySelectorAll('.qna section')) group.hidden = !group.querySelector('details:not([hidden])')
-  count.value = !words.length ? '' : en ? `${shown} found` : `${shown}개 찾음`
+  for (const group of document.querySelectorAll('.qa > section')) group.hidden = !group.querySelector('details:not([hidden])')
+  none.hidden = shown > 0
+  count.textContent = !words.length ? '' : en ? `${shown} found` : `${shown}개 찾음`
 })
 
 /** 주소에 질문이 적혀 있으면 그 질문을 펼친다. */

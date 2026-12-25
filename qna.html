@@ -2,101 +2,117 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Q&amp;A - 랩클론</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Q&amp;A | 랩클론</title>
 <meta name="description" content="체험판, 배포 대수, 정품 인증, 갱신 등 자주 묻는 질문과 답입니다.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Q&amp;A - 랩클론">
+<meta property="og:title" content="Q&amp;A | 랩클론">
 <meta property="og:description" content="체험판, 배포 대수, 정품 인증, 갱신 등 자주 묻는 질문과 답입니다.">
 <meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
 <link rel="canonical" href="https://chunwol.github.io/labclone/qna.html">
 <link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/qna.html">
 <link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/qna.html">
+<meta name="theme-color" content="#eef2ff">
 <link rel="icon" href="labclone.png">
-<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin>
+<link rel="stylesheet" href="style.css?v=c74d9a95">
 </head>
 <body>
-<a class="skip" href="qna.html#main">본문으로</a>
-<header>
-  <a class="logo" href="./"><img src="labclone.png" width="28" height="28" alt="">랩클론</a>
-  <nav aria-label="주 메뉴"><a href="tour.html">기능</a> <a href="download.html">내려받기</a> <a href="buy.html">구입</a> <a href="qna.html" aria-current=page>Q&amp;A</a> <a href="manual.html">사용설명서</a></nav>
-  <a href="en/qna.html" lang="en">English</a>
-</header>
-<main id="main" class="home sub">
-<h1>Q&amp;A</h1>
-<p class="lead">찾는 내용이 없으면 아래에서 질문을 남겨 주십시오.</p>
-<p class="find" hidden><label for="find">질문 찾기</label> <input id="find" type="search" autocomplete="off"> <output for="find"></output></p>
-<div class="qna">
+<div class="wash" aria-hidden="true"></div>
+<canvas class="wave" data-wave data-intensity="0.45" aria-hidden="true"></canvas>
+<a class="skip" href="qna.html#main">본문으로 가기</a>
+<header class="top"><div><a class="name" href="./"><img src="labclone.png" width="26" height="26" alt="">랩클론</a><nav aria-label="홈페이지 메뉴"><a href="tour.html">기능</a><a href="manual.html">설명서</a><a href="buy.html">구입</a><a href="qna.html" aria-current=page>Q&amp;A</a><a class="lang" href="en/qna.html" lang="en">English</a><a href="download.html" class="try">체험판</a></nav></div></header>
+<div class="band">
+  <h1>Q&amp;A</h1>
+  <p class="lead">찾는 내용이 없으면 맨 아래에서 질문을 남겨 주세요.</p>
+  <div class="find" hidden><label for="find">질문 찾기</label><input id="find" type="search" placeholder="예: 체험판, 100대, Secure Boot" autocomplete="off"><span id="count" role="status"></span></div>
+</div>
+<main id="main">
+<section class="qa">
+<p id="none" hidden>검색된 질문이 없습니다. 아래에서 직접 물어보세요.</p>
 <section>
 <h2>시작하기</h2>
-<details id="체험판은-어떻게-시작합니까"><summary>체험판은 어떻게 시작합니까?</summary><div><p><a href="download.html">내려받기</a>에서 <code>LabClone-USB.exe</code>를 받아 실행하고 <code>체험판으로 시작</code>을 누릅니다. 회원 가입이나 신청은 없습니다. 7일 동안 모든 기능을 쓸 수 있고, 여러 PC에 배포할 때만 한 번에 2대까지입니다.</p></div></details>
-<details id="체험-기간은-언제부터-셉니까"><summary>체험 기간은 언제부터 셉니까?</summary><div><p>USB는 만들거나 갱신한 날부터 7일 동안 동작합니다. 체험판으로 USB를 만들거나 갱신하는 것은 PC마다 처음 시작한 날부터 7일 동안 할 수 있습니다. 더 오래 시험해야 하면 <a href="mailto:chunwol@kakao.com">메일</a>로 알려 주십시오.</p></div></details>
-<details id="실행하면-windows의-pc-보호-창이-뜹니다-괜찮습니까"><summary>실행하면 <code>Windows의 PC 보호</code> 창이 뜹니다. 괜찮습니까?</summary><div><p>코드 서명을 하지 않은 프로그램에 나오는 창입니다. <code>추가 정보</code>, <code>실행</code>을 차례로 누르면 됩니다. 받은 파일이 바뀌지 않았는지는 <a href="download.html">내려받기</a> 아래쪽의 SHA256 값과 비교해 확인하십시오.</p></div></details>
-<details id="어떤-usb가-필요합니까"><summary>어떤 USB가 필요합니까?</summary><div><p>기본 구성은 2GB, 도구를 모두 넣으면 16GB입니다. USB 3.0 이상을 권합니다. 처음 쓰는 USB는 내용이 모두 지워집니다.</p></div></details>
-<details id="인터넷이-없는-곳에서도-쓸-수-있습니까"><summary>인터넷이 없는 곳에서도 쓸 수 있습니까?</summary><div><p>USB를 만들고 갱신할 때만 인터넷이 필요합니다. 그 USB로 켠 PC에서는 인터넷 없이 복제, 배포, 검사, Windows 11 설치를 할 수 있습니다.</p></div></details>
-<details id="mac이나-리눅스에서도-usb를-만들-수-있습니까"><summary>Mac이나 리눅스에서도 USB를 만들 수 있습니까?</summary><div><p>USB를 만드는 프로그램은 Windows 10과 11에서만 실행됩니다. 만든 USB로는 운영체제와 상관없이 64비트 PC를 켤 수 있습니다. Apple 칩을 쓰는 Mac은 켜지지 않습니다.</p></div></details>
-<details id="실제-강의실에서-시험한-제품입니까"><summary>실제 강의실에서 시험한 제품입니까?</summary><div><p>1.0.0은 가상 PC에서 시험했습니다. 실제 강의실 PC에서는 아직 시험하지 않았으니 PC 한두 대로 먼저 확인하십시오. 무엇을 어떻게 시험했는지는 <a href="features.html#14-시험-상태">기능명세서</a>에 적었습니다.</p></div></details>
-</section>
+<div class="list glass">
+<details id="체험판은-어떻게-시작하나요"><summary><span>체험판은 어떻게 시작하나요?</span></summary><div class="answer"><p><a href="download.html">내려받기</a>에서 <code>LabClone-USB.exe</code>를 받아 실행하고 <code>체험판으로 시작</code>을 누르세요. 가입이나 신청은 없습니다. 7일 동안 모든 기능을 쓸 수 있고, 배포만 한 번에 2대까지입니다.</p></div></details>
+<details id="체험-기간은-언제부터-세나요"><summary><span>체험 기간은 언제부터 세나요?</span></summary><div class="answer"><p>USB는 만들거나 갱신한 날부터 7일 동안 쓸 수 있습니다. 체험판으로 USB를 만들고 갱신하는 건 PC마다 처음 시작한 날부터 7일입니다. 더 오래 써 봐야 하면 <a href="mailto:chunwol@kakao.com">메일</a>로 알려 주세요.</p></div></details>
+<details id="실행하니-windows의-pc-보호-창이-떠요"><summary><span>실행하니 <code>Windows의 PC 보호</code> 창이 떠요</span></summary><div class="answer"><p>코드 서명이 없는 프로그램이라 뜨는 창입니다. <code>추가 정보</code>, <code>실행</code>을 차례로 누르면 됩니다. 받은 파일이 맞는지 확인하려면 <a href="download.html">내려받기</a> 아래쪽의 SHA256 값과 비교해 보세요.</p></div></details>
+<details id="usb는-어떤-걸-준비하면-되나요"><summary><span>USB는 어떤 걸 준비하면 되나요?</span></summary><div class="answer"><p>기본만 넣으면 2GB, 도구를 전부 넣으면 16GB가 필요합니다. USB 3.0 이상이 좋습니다. 처음 쓰는 USB는 안에 든 내용이 모두 지워지니 미리 옮겨 두세요.</p></div></details>
+<details id="인터넷이-안-되는-곳에서도-쓸-수-있나요"><summary><span>인터넷이 안 되는 곳에서도 쓸 수 있나요?</span></summary><div class="answer"><p>네. 인터넷은 USB를 만들거나 갱신할 때만 필요합니다. 복제, 배포, 검사, Windows 11 설치는 인터넷 없이 됩니다.</p></div></details>
+<details id="mac이나-리눅스에서도-usb를-만들-수-있나요"><summary><span>Mac이나 리눅스에서도 USB를 만들 수 있나요?</span></summary><div class="answer"><p>USB를 만드는 프로그램은 Windows 10과 11에서만 돌아갑니다. 만든 USB는 운영체제와 상관없이 64비트 PC에서 켜집니다. Apple 칩을 쓰는 Mac은 안 됩니다.</p></div></details>
+</div></section>
 <section>
 <h2>복제와 배포</h2>
-<details id="원본-한-대로-100대에-한꺼번에-복제할-수-있습니까"><summary>원본 한 대로 100대에 한꺼번에 복제할 수 있습니까?</summary><div><p>구입한 키는 대수를 따로 정하지 않으면 제한이 없습니다. 받은 PC가 다른 PC에 나눠 주므로 대수만큼 느려지지도 않습니다. 다만 랜으로 켤 때 PC마다 0.44GB를 서버에서 받으므로 20~30대씩 나누어 켜는 편이 빠릅니다.</p>
-<p>실제 디스크 내용을 보내는 시험은 두 대까지 했습니다. 100대는 서버가 상태를 받고 지시하는 부분만 가짜 PC로 확인했습니다. 강의실 하나로 먼저 확인한 뒤 늘리십시오.</p></div></details>
-<details id="얼마나-걸립니까"><summary>얼마나 걸립니까?</summary><div><p>가상 PC에서 64GB Windows 11 디스크를 두 대에 동시에 보낼 때 7분 15초가 걸렸습니다. 실제 시간은 쓰고 있는 용량, 랜 속도, 받는 디스크 속도에 따라 달라집니다.</p></div></details>
-<details id="원본보다-작은-디스크에도-복제됩니까"><summary>원본보다 작은 디스크에도 복제됩니까?</summary><div><p>안에 든 내용이 들어가면 됩니다. 예를 들어 64GB 디스크에서 10GB만 쓰고 있으면 16GB 디스크에도 들어갑니다. 원본에는 쓰지 않습니다. 줄일 수 있는 파티션은 NTFS와 ext2~4이고, 안 되는 경우는 <a href="features.html#13-제한">제한</a>에 있습니다.</p></div></details>
-<details id="한-대가-실패하면-모두-다시-해야-합니까"><summary>한 대가 실패하면 모두 다시 해야 합니까?</summary><div><p>아닙니다. 다른 PC는 계속 받고, 실패한 PC만 스스로 세 번까지 시도합니다. 그래도 안 되면 이유와 <code>다시 시도</code> 버튼이 나옵니다. 서버를 다시 켤 필요는 없습니다.</p></div></details>
-<details id="랜-부팅이-안-되는-pc는-어떻게-합니까"><summary>랜 부팅이 안 되는 PC는 어떻게 합니까?</summary><div><p>USB를 하나 더 만들어 그 PC를 켜고 <code>배포 받기</code>를 고르면 같은 목록에 들어옵니다. BIOS에서 <code>Network (PXE) Boot</code>가 꺼져 있지 않은지도 확인하십시오.</p></div></details>
-<details id="secure-boot를-꺼야-합니까"><summary>Secure Boot를 꺼야 합니까?</summary><div><p>복제, 배포, Windows PE, HP 진단, Windows 11 설치는 켠 채로 씁니다. SystemRescue와 Memtest86+만 꺼야 실행됩니다.</p></div></details>
-<details id="학교-네트워크에서-써도-됩니까"><summary>학교 네트워크에서 써도 됩니까?</summary><div><p>기본 설정은 기존 공유기나 서버가 주는 주소를 그대로 쓰므로 다른 PC의 주소를 건드리지 않습니다. <code>이 PC가 할당</code>은 다른 네트워크와 떨어진 스위치에서만 고르십시오.</p>
-<p>배포하는 동안에는 랜을 많이 쓰니 수업이 없는 시간에 하는 것이 좋습니다. 같은 네트워크에서 랜으로 켠 다른 PC도 목록에 나올 수 있으므로, 시작하기 전에 체크된 PC를 꼭 확인하십시오. PC 목록을 넣어 두면 목록에 있는 PC만 체크됩니다.</p></div></details>
-<details id="무선-랜이나-노트북에서도-됩니까"><summary>무선 랜이나 노트북에서도 됩니까?</summary><div><p>배포에는 유선 랜이 필요합니다. 랜 단자가 없는 노트북은 USB로 켜서 이미지를 복원하면 됩니다.</p></div></details>
-<details id="bitlocker가-켜진-pc도-복제됩니까"><summary>BitLocker가 켜진 PC도 복제됩니까?</summary><div><p>됩니다. 다만 디스크 전체를 복사해서 오래 걸리고, 작은 디스크로 줄이거나 PC 설정을 넣을 수 없습니다. 원본에서 BitLocker를 먼저 끄는 것이 좋습니다.</p></div></details>
-<details id="리눅스가-설치된-pc도-됩니까"><summary>리눅스가 설치된 PC도 됩니까?</summary><div><p>ext2~4, XFS, Btrfs, F2FS는 쓰는 부분만 복사하고, 다른 파일 시스템은 전체를 복사합니다. 복제한 뒤 이름과 IP를 바꾸는 기능은 Windows에서만 동작합니다.</p></div></details>
-</section>
+<div class="list glass">
+<details id="한-대로-100대까지-한꺼번에-복제되나요"><summary><span>한 대로 100대까지 한꺼번에 복제되나요?</span></summary><div class="answer"><p>네. 구입한 키는 대수를 따로 정하지 않았으면 제한이 없습니다. 먼저 받은 PC가 다른 PC에도 나눠 주는 방식이라 대수가 늘어도 그만큼 느려지지 않습니다. 랜으로 켤 때는 PC마다 0.44GB를 서버에서 받아 가니 20~30대씩 나눠서 켜는 게 빠릅니다.</p></div></details>
+<details id="원본-pc-디스크에서-바로-배포할-수-있나요"><summary><span>원본 PC 디스크에서 바로 배포할 수 있나요?</span></summary><div class="answer"><p>네. 원본 PC를 USB로 켜고 <code>여러 PC에 배포</code>를 누르면 <code>보낼 내용</code>이 <code>이 PC의 디스크</code>로 되어 있습니다. 디스크만 고르고 <code>배포 준비</code>를 누르세요. 이미지를 먼저 만들 필요는 없습니다. 원본 PC를 계속 써야 한다면 이미지로 저장해 두고 <code>저장해 둔 이미지</code>로 배포하면 됩니다.</p></div></details>
+<details id="멀티캐스트로도-보낼-수-있나요"><summary><span>멀티캐스트로도 보낼 수 있나요?</span></summary><div class="answer"><p>네. 다만 기본값인 비트토렌트를 권합니다. 먼저 받은 PC가 나눠 주고, 실패한 PC만 다시 받을 수 있습니다. 멀티캐스트와 브로드캐스트는 모든 PC가 동시에 시작해야 하고 가장 느린 PC의 속도에 맞춰집니다. 꼭 필요하면 <code>설정</code> → <code>텍스트 메뉴 열기</code> → <code>네트워크 배포</code>에서 고르세요.</p></div></details>
+<details id="시간은-얼마나-걸리나요"><summary><span>시간은 얼마나 걸리나요?</span></summary><div class="answer"><p>디스크에 든 용량과 랜 속도에 달렸습니다. 기가비트 랜으로 50GB를 보내면 계산상 7~8분입니다. 받는 디스크가 느리면 더 걸립니다.</p></div></details>
+<details id="원본보다-작은-디스크에도-복제되나요"><summary><span>원본보다 작은 디스크에도 복제되나요?</span></summary><div class="answer"><p>네, 안에 든 내용이 들어가기만 하면 됩니다. 64GB 디스크에서 10GB만 쓰고 있으면 16GB 디스크에도 들어갑니다. 원본은 건드리지 않습니다. NTFS와 ext2~4 파티션을 줄일 수 있고, 안 되는 경우는 <a href="features.html#13-제한">제한</a>에 적어 두었습니다.</p></div></details>
+<details id="한-대가-실패하면-처음부터-다시-해야-하나요"><summary><span>한 대가 실패하면 처음부터 다시 해야 하나요?</span></summary><div class="answer"><p>아니요. 다른 PC는 계속 받고, 실패한 PC만 세 번까지 알아서 시도합니다. 그래도 안 되면 서버와 그 PC 화면에 이유가 나옵니다. 고친 다음 서버에서 <code>다시 시도</code>를 누르거나 그 PC에서 <code>R</code>을 누르세요. 서버를 다시 켤 필요는 없습니다.</p></div></details>
+<details id="랜-부팅이-안-되는-pc는-어떻게-하나요"><summary><span>랜 부팅이 안 되는 PC는 어떻게 하나요?</span></summary><div class="answer"><p>USB를 하나 더 만들어 그 PC를 켜고 <code>배포 받기</code>를 고르면 같은 목록에 들어옵니다. BIOS에서 <code>Network (PXE) Boot</code>가 꺼져 있는 경우도 많으니 먼저 확인해 보세요.</p></div></details>
+<details id="secure-boot를-꺼야-하나요"><summary><span>Secure Boot를 꺼야 하나요?</span></summary><div class="answer"><p>복제, 배포, Windows PE, HP 진단, Windows 11 설치는 켠 채로 됩니다. SystemRescue와 Memtest86+를 쓸 때만 끄면 됩니다.</p></div></details>
+<details id="학교-네트워크에서-써도-괜찮나요"><summary><span>학교 네트워크에서 써도 괜찮나요?</span></summary><div class="answer"><p>네. 기본 설정은 지금 쓰는 공유기나 서버가 주는 IP를 그대로 받아 쓰기 때문에 다른 PC에 영향을 주지 않습니다. <code>이 PC가 할당</code>은 다른 네트워크와 떨어진 스위치에서만 고르세요.</p>
+<p>배포하는 동안에는 랜을 많이 쓰니 수업이 없을 때 하는 게 좋습니다. 같은 네트워크에서 랜으로 켠 다른 PC도 목록에 뜰 수 있습니다. 시작하기 전에 체크된 PC를 꼭 확인하세요. PC 목록을 넣어 두면 목록에 있는 PC만 체크됩니다.</p></div></details>
+<details id="무선-랜이나-노트북도-되나요"><summary><span>무선 랜이나 노트북도 되나요?</span></summary><div class="answer"><p>배포는 유선 랜으로만 됩니다. 랜 단자가 없는 노트북은 USB로 켜서 이미지를 복원하세요.</p></div></details>
+<details id="bitlocker가-켜진-pc도-복제되나요"><summary><span>BitLocker가 켜진 PC도 복제되나요?</span></summary><div class="answer"><p>복제는 됩니다. 대신 디스크 전체를 복사해서 오래 걸리고, 작은 디스크로 줄이거나 PC 이름과 IP를 바꾸는 건 안 됩니다. 원본에서 BitLocker를 먼저 끄는 게 좋습니다.</p></div></details>
+<details id="리눅스가-설치된-pc도-되나요"><summary><span>리눅스가 설치된 PC도 되나요?</span></summary><div class="answer"><p>네. ext2~4, XFS, Btrfs, F2FS는 쓰는 만큼만 복사하고, 다른 파일 시스템은 전체를 복사합니다. 이름과 IP를 바꾸는 기능은 Windows에서만 됩니다.</p></div></details>
+</div></section>
 <section>
 <h2>복제한 PC</h2>
-<details id="pc-이름과-ip는-어떻게-정해집니까"><summary>PC 이름과 IP는 어떻게 정해집니까?</summary><div><p>MAC, IP, PC 이름을 적은 목록을 USB에 넣어 둡니다. 엑셀, CSV, JSON을 읽습니다. 복제한 Windows가 처음 켜질 때 자기 MAC을 찾아 바꿉니다. 형식은 <a href="features.html#101-pc-목록">기능명세서</a>에, 예시는 <a href="examples/pc-list.example.json">여기</a>에 있습니다.</p></div></details>
-<details id="windows와-office-정품-인증은-어떻게-됩니까"><summary>Windows와 Office 정품 인증은 어떻게 됩니까?</summary><div><p>학교나 회사의 볼륨 라이선스 키를 <code>keys.env</code>에 적어 두면 복제한 PC마다 키를 넣고 인증을 시도합니다. 랩클론에는 키가 들어 있지 않고 인증을 우회하지도 않습니다. 실제 볼륨 키로 인증되는 것까지는 아직 확인하지 못했습니다.</p></div></details>
-<details id="sid를-새로-만들어야-합니까"><summary>SID를 새로 만들어야 합니까?</summary><div><p>대부분은 그대로 써도 됩니다. 도메인이나 관리 서버가 SID로 PC를 구분할 때만 <code>PC 고유값(SID) 새로 만들기</code>를 켜십시오. 처음 켤 때 몇 분 더 걸립니다.</p></div></details>
-<details id="복제한-pc에-랩클론이-남습니까"><summary>복제한 PC에 랩클론이 남습니까?</summary><div><p>처음 켤 때 쓰는 설정 파일과 예약 작업은 끝나면 스스로 지웁니다. <code>C:\Windows\Logs\labclone.log</code> 기록만 남습니다.</p></div></details>
-</section>
+<div class="list glass">
+<details id="pc-이름과-ip는-어떻게-정하나요"><summary><span>PC 이름과 IP는 어떻게 정하나요?</span></summary><div class="answer"><p>MAC, IP, PC 이름을 적은 목록을 USB에 넣어 두세요. 엑셀, CSV, JSON 모두 됩니다. 복제한 Windows가 처음 켜질 때 자기 MAC을 찾아서 바꿉니다. <a href="examples/pc-list.example.json">예시 파일</a>과 <a href="features.html#101-pc-목록">형식 설명</a>이 있습니다.</p></div></details>
+<details id="windows와-office-정품-인증은-어떻게-되나요"><summary><span>Windows와 Office 정품 인증은 어떻게 되나요?</span></summary><div class="answer"><p>학교나 회사의 볼륨 라이선스 키를 <code>keys.env</code>에 적어 두면 PC마다 키를 넣고 인증을 시도합니다. 키는 들어 있지 않고, 인증을 우회하는 기능도 없습니다.</p></div></details>
+<details id="sid를-새로-만들어야-하나요"><summary><span>SID를 새로 만들어야 하나요?</span></summary><div class="answer"><p>대부분은 그대로 써도 됩니다. 도메인이나 관리 서버가 SID로 PC를 구분할 때만 <code>PC 고유값(SID) 새로 만들기</code>를 켜세요. 처음 켤 때 몇 분 더 걸립니다.</p></div></details>
+<details id="복제한-pc에-랩클론이-남나요"><summary><span>복제한 PC에 랩클론이 남나요?</span></summary><div class="answer"><p>처음 켤 때 쓰는 설정 파일과 예약 작업은 끝나면 지워집니다. <code>C:\Windows\Logs\labclone.log</code> 기록 파일만 남습니다.</p></div></details>
+</div></section>
 <section>
 <h2>고장과 복구</h2>
-<details id="디스크를-잘못-골라-자료가-지워지면-어떻게-합니까"><summary>디스크를 잘못 골라 자료가 지워지면 어떻게 합니까?</summary><div><p>복제와 배포로 지운 자료는 되돌릴 수 없습니다. 그래서 시작하기 전에 지워질 디스크의 모델, 용량, S/N을 보여 주고 한 번 더 묻습니다. 중요한 자료는 먼저 백업하십시오.</p></div></details>
-<details id="복제가-자꾸-실패합니다-원인은-어디서-봅니까"><summary>복제가 자꾸 실패합니다. 원인은 어디서 봅니까?</summary><div><p>화면에 이유와 할 일이 나오고, 자세한 기록은 USB의 <code>logs</code> 폴더에 있습니다. 어떤 말을 찾아야 하는지는 <a href="manual.html#원인-찾기">사용설명서</a>에 표로 정리했습니다. 디스크 쓰기 오류가 되풀이되면 그 PC에서 <code>PC 검사</code>를 해 보십시오.</p></div></details>
-<details id="pc-검사로-고장을-확실히-알-수-있습니까"><summary>PC 검사로 고장을 확실히 알 수 있습니까?</summary><div><p>오류가 나오면 고장을 의심할 근거가 됩니다. 정상으로 나와도 고장이 없다고 보장하지는 못합니다. 메모리는 실행 중인 시스템이 쓰는 부분을 검사하지 못하므로, 의심되면 부팅 메뉴의 Memtest86+를 하룻밤 돌리십시오.</p></div></details>
-<details id="hp가-아닌-pc에서도-됩니까"><summary>HP가 아닌 PC에서도 됩니까?</summary><div><p>복제, 배포, PC 검사, Windows PE는 제조사와 관계없이 씁니다. 제조사 진단은 HP와 Lenovo 것이 부팅 메뉴에 있고, Dell은 전원을 켜고 <code>F12</code>를 누르면 PC에 든 진단이 나옵니다. BIOS 설정을 다른 PC에 복사하는 <a href="features.html#84-제조사-도구-f21">제조사 도구</a>는 HP, Dell, Lenovo의 업무용 모델에서 됩니다. 실제 기종에서는 아직 확인하지 못했습니다.</p></div></details>
-</section>
+<div class="list glass">
+<details id="디스크를-잘못-고르면-어떻게-되나요"><summary><span>디스크를 잘못 고르면 어떻게 되나요?</span></summary><div class="answer"><p>복제나 배포로 지운 자료는 되돌릴 수 없습니다. 그래서 시작하기 전에 지워질 디스크의 모델, 용량, S/N을 보여 주고 한 번 더 묻습니다. 중요한 자료는 미리 백업하세요.</p></div></details>
+<details id="복제가-자꾸-실패하는데-원인은-어디서-보나요"><summary><span>복제가 자꾸 실패하는데 원인은 어디서 보나요?</span></summary><div class="answer"><p>화면에 이유와 할 일이 나옵니다. 자세한 기록은 USB의 <code>logs</code> 폴더에 있고, 무엇을 찾아보면 되는지는 <a href="manual.html#원인-찾기">사용설명서</a>에 있습니다. 디스크 쓰기 오류가 반복되면 그 PC에서 <code>PC 검사</code>를 돌려 보세요.</p></div></details>
+<details id="pc-검사만으로-고장인지-알-수-있나요"><summary><span>PC 검사만으로 고장인지 알 수 있나요?</span></summary><div class="answer"><p>오류가 나오면 고장일 가능성이 큽니다. 반대로 정상이 나왔다고 멀쩡하다는 보장은 없습니다. 메모리는 돌아가고 있는 시스템이 쓰는 부분을 검사하지 못합니다. 메모리가 의심되면 부팅 메뉴의 Memtest86+를 하룻밤 돌려 보세요.</p></div></details>
+<details id="hp가-아닌-pc에서도-되나요"><summary><span>HP가 아닌 PC에서도 되나요?</span></summary><div class="answer"><p>네. 복제, 배포, PC 검사, Windows PE는 제조사와 상관없습니다. 제조사 진단은 HP와 Lenovo 것이 부팅 메뉴에 있고, Dell은 전원을 켜고 <code>F12</code>를 누르면 PC에 든 진단이 나옵니다. BIOS 설정을 다른 PC에 복사하는 <a href="features.html#84-제조사-도구-f21">제조사 도구</a>는 HP, Dell, Lenovo 업무용 모델용입니다.</p></div></details>
+</div></section>
 <section>
 <h2>구입과 갱신</h2>
-<details id="가격은-얼마입니까"><summary>가격은 얼마입니까?</summary><div><p>기관 이름과 PC 대수, 원하는 기간을 <a href="mailto:chunwol@kakao.com">메일</a>로 보내 주시면 안내해 드립니다.</p></div></details>
-<details id="usb마다-키를-사야-합니까"><summary>USB마다 키를 사야 합니까?</summary><div><p>아닙니다. 기관마다 키가 하나이고, 그 기관에서 쓸 USB는 필요한 만큼 만들 수 있습니다. 다른 기관에 키나 USB를 빌려줄 수는 없습니다.</p></div></details>
-<details id="1년이-지나면-usb가-멈춥니까"><summary>1년이 지나면 USB가 멈춥니까?</summary><div><p>복제, 이미지 저장, 배포를 새로 시작할 수 없습니다. 이미지 복원, PC 검사, 텍스트 메뉴, 복구 도구는 계속 쓸 수 있습니다. USB를 Windows PC에 꽂고 프로그램에서 갱신하면 다시 1년을 씁니다. 지우고 새로 만들 필요는 없습니다.</p></div></details>
-<details id="새-버전은-어떻게-받습니까"><summary>새 버전은 어떻게 받습니까?</summary><div><p>쓰던 USB를 꽂고 <code>LabClone-USB.exe</code>를 실행하면 새 버전이 있을 때 <code>업데이트하고 기한 갱신</code>이 나옵니다. 바뀐 파일만 받습니다.</p></div></details>
-<details id="키를-잃어버렸습니다"><summary>키를 잃어버렸습니다.</summary><div><p>구입할 때 쓴 메일 주소로 <a href="mailto:chunwol@kakao.com">문의</a>해 주십시오. Q&amp;A나 GitHub에는 키를 적지 마십시오.</p></div></details>
-</section>
+<div class="list glass">
+<details id="가격은-얼마인가요"><summary><span>가격은 얼마인가요?</span></summary><div class="answer"><p>기관 이름과 PC 대수, 쓰려는 기간을 <a href="mailto:chunwol@kakao.com">메일</a>로 보내 주시면 답장으로 알려 드립니다.</p></div></details>
+<details id="usb마다-키를-사야-하나요"><summary><span>USB마다 키를 사야 하나요?</span></summary><div class="answer"><p>아니요. 기관마다 키 하나면 되고, 그 키로 USB를 몇 개든 만들 수 있습니다. 키나 USB를 다른 기관에 빌려주는 건 안 됩니다.</p></div></details>
+<details id="1년이-지나면-usb를-못-쓰나요"><summary><span>1년이 지나면 USB를 못 쓰나요?</span></summary><div class="answer"><p>복제, 이미지 저장, 배포는 막힙니다. 이미지 복원, PC 검사, 복구 도구는 그대로 쓸 수 있습니다. USB를 Windows PC에 꽂고 프로그램에서 갱신하면 다시 1년을 씁니다. 지우고 새로 만들지 않아도 됩니다.</p></div></details>
+<details id="새-버전은-어떻게-받나요"><summary><span>새 버전은 어떻게 받나요?</span></summary><div class="answer"><p>쓰던 USB를 꽂고 <code>LabClone-USB.exe</code>를 실행하세요. 새 버전이 있으면 <code>업데이트하고 기한 갱신</code>이 나옵니다. 바뀐 파일만 받습니다.</p></div></details>
+<details id="키를-잃어버렸어요"><summary><span>키를 잃어버렸어요</span></summary><div class="answer"><p>구입할 때 쓴 메일 주소로 <a href="mailto:chunwol@kakao.com">문의</a>해 주세요. Q&amp;A나 GitHub에는 키를 적지 마세요.</p></div></details>
+</div></section>
 <section>
 <h2>보안과 라이선스</h2>
-<details id="프로그램이-인터넷으로-무엇을-보냅니까"><summary>프로그램이 인터넷으로 무엇을 보냅니까?</summary><div><p>파일을 받기만 하고 PC나 사용자의 정보를 보내지 않습니다. 등록 키도 그대로 보내지 않고 해시로 바꿔 조회합니다. USB의 기록은 USB에만 남습니다.</p></div></details>
-<details id="제품-키를-usb에-적어-두어도-안전합니까"><summary>제품 키를 USB에 적어 두어도 안전합니까?</summary><div><p><code>keys.env</code>에는 키가 글자 그대로 들어갑니다. USB를 잃어버리지 않게 하십시오. 배포하는 동안에도 같은 네트워크로 암호화하지 않고 전달되므로 믿을 수 있는 네트워크에서 쓰십시오. 복제한 PC에 넣은 설정 파일은 인증이 끝나면 지웁니다.</p></div></details>
-<details id="clonezilla와-무엇이-다릅니까"><summary>Clonezilla와 무엇이 다릅니까?</summary><div><p>디스크를 읽고 쓰는 일은 공식 <a href="https://clonezilla.org">Clonezilla</a>가 합니다. Clonezilla는 무료이고 USB의 텍스트 메뉴에서 그대로 쓸 수 있습니다. 랩클론은 그 위에 한국어 화면, PC마다 상태를 보고 다시 시도하는 배포, 작은 디스크로 줄이기, 복제한 뒤 이름과 IP 바꾸기, PC 검사, USB를 만들고 갱신하는 프로그램을 더했습니다.</p></div></details>
-<details id="소스가-공개됩니까"><summary>소스가 공개됩니까?</summary><div><p>랩클론에서 만든 부분은 공개하지 않습니다. 함께 들어 있는 GPL, LGPL 프로그램의 소스는 <a href="download.html">내려받기</a>에서 누구나 받을 수 있고, 목록은 <a href="notice.html">오픈소스 고지</a>에 있습니다.</p></div></details>
+<div class="list glass">
+<details id="프로그램이-인터넷으로-뭘-보내나요"><summary><span>프로그램이 인터넷으로 뭘 보내나요?</span></summary><div class="answer"><p>파일을 받기만 합니다. PC나 사용자의 정보는 보내지 않습니다. 등록 키도 그대로 보내지 않고 해시로 바꿔서 확인합니다. 작업 기록은 USB에만 남습니다.</p></div></details>
+<details id="제품-키를-usb에-적어-둬도-안전한가요"><summary><span>제품 키를 USB에 적어 둬도 안전한가요?</span></summary><div class="answer"><p><code>keys.env</code>에는 키가 글자 그대로 들어갑니다. USB를 잃어버리지 않게 관리하세요. 배포할 때도 암호화하지 않고 전달되니 믿을 수 있는 네트워크에서 쓰세요. 복제한 PC에 넣은 설정 파일은 인증이 끝나면 지웁니다.</p></div></details>
+<details id="소스가-공개되어-있나요"><summary><span>소스가 공개되어 있나요?</span></summary><div class="answer"><p>랩클론에서 만든 부분은 공개하지 않습니다. 함께 들어 있는 GPL, LGPL 프로그램의 소스는 <a href="download.html">내려받기</a>에서 받을 수 있습니다. 목록은 <a href="notice.html">오픈소스 고지</a>에 있습니다.</p></div></details>
+</div></section>
 </section>
-</div>
 
 <section id="ask">
   <h2>질문 남기기</h2>
-  <p>GitHub에 남긴 질문과 답변은 이 페이지에 공개됩니다. <strong>등록 키, 제품 키, 이름, 연락처, IP 주소는 적지 마십시오.</strong> 구입이나 기관에 관한 내용은 메일로 보내 주십시오.</p>
-  <p class="go"><a class="button" href="https://github.com/Chunwol/labclone/issues/new?template=question.yml">GitHub에 질문 남기기</a> <a class="button quiet" href="mailto:chunwol@kakao.com?subject=%EB%9E%A9%ED%81%B4%EB%A1%A0%20%EB%AC%B8%EC%9D%98">메일로 묻기</a></p>
+  <p>GitHub에 남긴 질문과 답변은 누구나 볼 수 있습니다. <strong>등록 키, 제품 키, 이름, 연락처, IP 주소는 적지 마세요.</strong> 구입 문의는 메일로 보내 주세요.</p>
+  <div class="keys"><a class="button main" href="https://github.com/Chunwol/labclone/issues/new?template=question.yml">GitHub에 질문 남기기</a> <a class="button" href="mailto:chunwol@kakao.com?subject=%EB%9E%A9%ED%81%B4%EB%A1%A0%20%EB%AC%B8%EC%9D%98">메일로 묻기</a></div>
   <h3>공개 질문</h3>
   <ul id="public" hidden></ul>
   <p id="public-state"><a href="https://github.com/Chunwol/labclone/issues?q=label%3Aquestion">GitHub에서 공개 질문 보기</a></p>
 </section>
-<script src="qna.js" type="module"></script>
-
 </main>
-<footer><div>
-  <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a> <a href="license.html">사용 계약</a> <a href="notice.html">오픈소스 고지</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL 소스 내려받기</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
-  <p>Copyright © 2026 임석현 (Chunwol). 랩클론은 Clonezilla, Microsoft, HP와 관련이 없는 별도의 제품입니다.</p>
-</div></footer>
+<script src="qna.js?v=9f034088" type="module"></script>
+
+<footer class="end">
+  <h2>우리 강의실에도 쓰고 싶다면</h2>
+  <p class="lead">체험판으로 PC 두 대에 먼저 써 보세요. 구입하시면 그 USB에 키만 넣고 계속 쓰면 됩니다.</p>
+  <div class="keys"><a class="button main" href="download.html">체험판 내려받기</a><a class="button" href="buy.html">구입 안내</a><a class="button" href="qna.html#ask">문의하기</a></div>
+  <div class="small">
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
+    <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
+  </div>
+</footer>
+<script type="module" src="wave.js?v=a01188cc"></script>
 </body>
 </html>

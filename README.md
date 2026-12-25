@@ -15,9 +15,9 @@
 3. USB와 넣을 도구를 고른다. 필요한 파일은 프로그램이 받아서 굽고, 다시 읽어 확인한다.
 4. PC를 이 USB로 켠다. HP는 전원을 켜고 `F9`를 누른다.
 
-| USB 만들기 | 부팅 메뉴 |
-|---|---|
-| ![넣을 도구 고르기](img/usb-tools.png) | ![부팅 메뉴](img/boot-menu.png) |
+| USB 만들기 |
+|---|
+| ![넣을 도구 고르기](img/usb-tools.png) |
 
 이미 만든 USB를 꽂으면 지우지 않고 검사한 뒤, 바뀐 파일만 새로 쓰고 기한을 늘린다.
 
@@ -28,7 +28,7 @@
 | | |
 |---|---|
 | 디스크 복제 ![디스크 복제](img/disk.png) | 배포할 PC 고르기 ![배포할 PC](img/deploy-ready.png) |
-| PC 검사 결과 ![PC 검사 결과](img/check-done.png) | ![Windows 11](img/win11.png) |
+| PC 검사 결과 ![PC 검사 결과](img/check-done.png) | Windows PE ![Windows PE](img/pe.png) |
 
 나머지 화면은 [사용설명서](https://chunwol.github.io/labclone/manual.html)에 있다.
 

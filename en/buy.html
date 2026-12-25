@@ -2,65 +2,82 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Buying and renewing - LabClone</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buying and renewing | LabClone</title>
 <meta name="description" content="How the trial and the purchased product differ, how to buy, and how to renew each year.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Buying and renewing - LabClone">
+<meta property="og:title" content="Buying and renewing | LabClone">
 <meta property="og:description" content="How the trial and the purchased product differ, how to buy, and how to renew each year.">
 <meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
 <link rel="canonical" href="https://chunwol.github.io/labclone/en/buy.html">
 <link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/buy.html">
 <link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/buy.html">
+<meta name="theme-color" content="#eef2ff">
 <link rel="icon" href="../labclone.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin>
+<link rel="stylesheet" href="../style.css?v=c74d9a95">
 </head>
 <body>
+<div class="wash" aria-hidden="true"></div>
+<canvas class="wave" data-wave data-intensity="0.45" aria-hidden="true"></canvas>
 <a class="skip" href="buy.html#main">Skip to content</a>
-<header>
-  <a class="logo" href="./"><img src="../labclone.png" width="28" height="28" alt="">LabClone</a>
-  <nav aria-label="Main"><a href="tour.html">Features</a> <a href="download.html">Download</a> <a href="buy.html" aria-current=page>Buy</a> <a href="qna.html">Q&amp;A</a> <a href="manual.html">Manual</a></nav>
-  <a href="../buy.html" lang="ko">한국어</a>
-</header>
-<main id="main" class="home sub">
-<h1>Buying and renewing</h1>
+<header class="top"><div><a class="name" href="./"><img src="../labclone.png" width="26" height="26" alt="">LabClone</a><nav aria-label="Main"><a href="tour.html">Features</a><a href="manual.html">Manual</a><a href="buy.html" aria-current=page>Buy</a><a href="qna.html">Q&amp;A</a><a class="lang" href="../buy.html" lang="ko">한국어</a><a href="download.html" class="try">Trial</a></nav></div></header>
+<div class="band">
+  <h1>Buying and renewing</h1>
 <p class="lead">Each organisation gets one key and can create as many drives as it needs for its own use.</p>
-
-<table class="plans">
+</div>
+<main id="main">
+<section>
+  <h2>Trial and purchased product</h2>
+<table class="turns plans glass">
   <thead><tr><td></td><th scope="col">Trial</th><th scope="col">Purchased</th></tr></thead>
   <tbody>
-    <tr><th scope="row">How to start</th><td>Press <b>Start the trial</b> in the program</td><td>Enter the key you received</td></tr>
-    <tr><th scope="row">A drive works for</th><td>7 days</td><td>1 year from when it is created or renewed, up to the end of the contract</td></tr>
-    <tr><th scope="row">Deployment</th><td>2 PCs at a time</td><td>As agreed. No limit unless one is set</td></tr>
-    <tr><th scope="row">Everything else</th><td colspan="2">The same</td></tr>
+    <tr><th scope="row">How to start</th><td data-l="Trial">Press <b>Start the trial</b> in the program</td><td data-l="Purchased">Enter the key you received</td></tr>
+    <tr><th scope="row">A drive works for</th><td data-l="Trial">7 days</td><td data-l="Purchased">1 year from when it is created or renewed, up to the end of the contract</td></tr>
+    <tr><th scope="row">Deployment</th><td data-l="Trial">2 PCs at a time</td><td data-l="Purchased">As agreed. No limit unless one is set</td></tr>
+    <tr><th scope="row">Everything else</th><td colspan="2" data-l="Both">The same</td></tr>
   </tbody>
 </table>
+</section>
 
 <section>
   <h2>How to buy</h2>
-  <ol>
-    <li>Email us the name of your organisation, where you plan to use it, the number of PCs and the period you want. We will reply with the price.</li>
-    <li>After the agreement you receive a 25-character licence key.</li>
-    <li>Enter the key on the first page of the program. There is no need to erase the drive you tried: choose <b>Renew only</b>.</li>
+  <ol class="steps glass">
+    <li><strong>Write to us</strong><p>Email the name of your organisation, the number of PCs and the period you want. The reply will include the price.</p></li>
+    <li><strong>Receive a key</strong><p>After the agreement you receive a 25-character licence key.</p></li>
+    <li><strong>Enter it</strong><p>Enter the key on the first page of the program. There is no need to erase the drive you tried: choose <b>Renew only</b>.</p></li>
   </ol>
-  <p class="go"><a class="button" href="mailto:chunwol@kakao.com?subject=LabClone%20purchase%20inquiry&amp;body=Organisation%3A%0AWhere%20you%20plan%20to%20use%20it%20%28rooms%2C%20PCs%29%3A%0APeriod%3A%0A">Write an email</a> <span>chunwol@kakao.com</span></p>
+  <div class="keys"><a class="button main" href="mailto:chunwol@kakao.com?subject=LabClone%20purchase%20inquiry&amp;body=Organisation%3A%0AWhere%20you%20plan%20to%20use%20it%20%28rooms%2C%20PCs%29%3A%0APeriod%3A%0A">Write an email</a> <span>chunwol@kakao.com</span></div>
 </section>
 
-<section class="split">
+<section>
+  <div class="split">
   <div>
     <h2>Renew once a year</h2>
     <p>The date is shown at the top left when a PC is started from the drive. When it comes near, plug the drive into a Windows PC and run <code>LabClone-USB.exe</code>. It checks for damaged files, replaces only what has a new version and extends the date. Your PC list, keys and logs stay as they are.</p>
     <p>After the date, new clones, images and deployments cannot be started. Restoring images, the PC check and the rescue tools keep working.</p>
   </div>
-  <figure><a href="../img/usb-made-en.png"><img src="../img/usb-made-en.png" width="776" height="618" alt="The page for a drive that already has LabClone" loading=lazy></a><figcaption>The page for a drive that already has LabClone</figcaption></figure>
+  <div class="mat"><img class="shot" src="../img/usb-made-en.png?v=67ddaf05" width="776" height="618" alt="The page for a drive that already has LabClone" loading=lazy></div>
+  </div>
 </section>
 
-<p>The terms are in the <a href="license.html">licence agreement</a>. For anything else, see the <a href="qna.html">questions and answers</a>.</p>
-
+<section>
+  <h2>Terms</h2>
+  <p>The terms are in the <a href="license.html">licence agreement</a>. For anything else, see the <a href="qna.html">questions and answers</a>.</p>
+</section>
 </main>
-<footer><div>
-  <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a> <a href="license.html">Licence agreement</a> <a href="notice.html">Open source notice</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
-  <p>Copyright © 2026 Seokhyeon Im (Chunwol). LabClone is not affiliated with Clonezilla, Microsoft or HP.</p>
-</div></footer>
+
+<footer class="end">
+  <h2>Want it in your classrooms?</h2>
+  <p class="lead">Try it on two PCs first. If you like it, renew the same drive with the key you buy.</p>
+  <div class="keys"><a class="button main" href="download.html">Download the trial</a><a class="button" href="buy.html">How to buy</a><a class="button" href="qna.html#ask">Ask a question</a></div>
+  <div class="small">
+    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
+    <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
+  </div>
+</footer>
+<script type="module" src="../wave.js?v=a01188cc"></script>
 </body>
 </html>

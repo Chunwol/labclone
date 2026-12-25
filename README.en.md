@@ -17,9 +17,9 @@ This repository holds the website, the documents and the release files. LabClone
 3. Choose the USB drive and the tools. The program downloads what it needs, writes it to the drive and reads it back to verify.
 4. Start a PC from the drive. On HP PCs, press `F9` right after turning it on.
 
-| USB maker | Boot menu |
-|---|---|
-| ![Choose tools](img/usb-tools-en.png) | ![Boot menu](img/boot-menu.png) |
+| USB maker |
+|---|
+| ![Choose tools](img/usb-tools-en.png) |
 
 A drive that already has LabClone is not erased. The program checks it, rewrites only the files that changed and extends the date.
 
@@ -30,7 +30,7 @@ A drive that already has LabClone is not erased. The program checks it, rewrites
 | | |
 |---|---|
 | Clone a disk ![Clone a disk](img/disk.png) | Choose the PCs to deploy to ![Deployment](img/deploy-ready.png) |
-| PC check results ![PC check results](img/check-done.png) | ![Windows 11](img/win11.png) |
+| PC check results ![PC check results](img/check-done.png) | Windows PE ![Windows PE](img/pe.png) |
 
 The other screens are in the [manual](https://chunwol.github.io/labclone/en/manual.html).
 

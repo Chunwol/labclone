@@ -2,108 +2,97 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Open source notice - LabClone</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Open source notice | LabClone</title>
 <meta name="description" content="Included programs and their licences.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Open source notice - LabClone">
+<meta property="og:title" content="Open source notice | LabClone">
 <meta property="og:description" content="Included programs and their licences.">
 <meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
 <link rel="canonical" href="https://chunwol.github.io/labclone/en/notice.html">
 <link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/notice.html">
 <link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/notice.html">
+<meta name="theme-color" content="#eef2ff">
 <link rel="icon" href="../labclone.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin>
+<link rel="stylesheet" href="../style.css?v=c74d9a95">
 </head>
 <body>
+<div class="wash" aria-hidden="true"></div>
+<canvas class="wave" data-wave data-intensity="0.45" aria-hidden="true"></canvas>
 <a class="skip" href="notice.html#main">Skip to content</a>
-<header>
-  <a class="logo" href="./"><img src="../labclone.png" width="28" height="28" alt="">LabClone</a>
-  <nav aria-label="Main"><a href="tour.html">Features</a> <a href="download.html">Download</a> <a href="buy.html">Buy</a> <a href="qna.html">Q&amp;A</a> <a href="manual.html">Manual</a></nav>
-  <a href="../notice.html" lang="ko">한국어</a>
-</header>
-<main id="main" class="doc">
+<header class="top"><div><a class="name" href="./"><img src="../labclone.png" width="26" height="26" alt="">LabClone</a><nav aria-label="Main"><a href="tour.html">Features</a><a href="manual.html">Manual</a><a href="buy.html">Buy</a><a href="qna.html">Q&amp;A</a><a class="lang" href="../notice.html" lang="ko">한국어</a><a href="download.html" class="try">Trial</a></nav></div></header>
+<main id="main" class="doc glass">
 <h1 id="오픈소스-고지--open-source-notice">오픈소스 고지 / Open source notice</h1>
-<p>랩클론에는 만든 사람이 다른 프로그램이 함께 들어 있다. <a href="license.html">사용 계약</a>은 랩클론이 직접 만든 부분에만 적용되고, 아래 프로그램에는 각각의 라이선스가 적용된다. 랩클론은 이 프로그램들을 별도의 프로그램으로 실행한다.</p>
-<p>LabClone ships with programs by other authors. The <a href="license.html">license agreement</a> covers only LabClone's own parts. Each program below keeps its own licence. LabClone runs them as separate programs.</p>
-<h2 id="소스-받기--getting-the-source">소스 받기 / Getting the source</h2>
-<p>GPL과 LGPL 프로그램의 소스는 랩클론을 받는 곳과 같은 <a href="https://github.com/Chunwol/labclone/releases/latest">릴리즈</a>의 <code>labclone-버전-sources.tar</code>에 있다. 누구나 받을 수 있고 등록 키가 필요 없다.</p>
-<p>The source code of the GPL and LGPL programs is in <code>labclone-&lt;version&gt;-sources.tar</code> of the same <a href="https://github.com/Chunwol/labclone/releases/latest">release</a> that LabClone is downloaded from. Anyone can download it, no licence key is needed.</p>
-<h2 id="usb에-들어가는-것--what-goes-on-the-drive">USB에 들어가는 것 / What goes on the drive</h2>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
-<th>대상 / What</th>
+<th>프로그램 / Program</th>
 <th>라이선스 / License</th>
-<th>소스 / Source</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Clonezilla Live. 공식 파일을 고치지 않고 공식 서버에서 받는다 / unmodified, downloaded from its official server</td>
-<td>GPL-2.0-or-later 등 / and others</td>
-<td>https://clonezilla.org/downloads/src</td>
-</tr>
-<tr>
-<td>Clonezilla에서 고친 것 / modified Clonezilla files: <code>boot/grub/grub.cfg</code>, <code>syslinux/*.cfg</code>, <code>etc/drbl/drbl.conf</code>, <code>etc/ocs/ocs-live.conf</code>, <code>usr/share/drbl/lang/bash/ko_KR.UTF-8</code></td>
+<td><a href="https://clonezilla.org">Clonezilla live</a> (일부 파일 수정 / some files modified)</td>
 <td><a href="../licenses/GPL-2.0.txt">GPL-2.0-or-later</a></td>
-<td><code>sources.tar</code>의 / in <code>clonezilla/</code></td>
 </tr>
 <tr>
-<td>텍스트 메뉴 / text menu: <code>dialogrc</code>, <code>dialog</code>, <code>fbterm</code>, <code>labclone-menu</code>, <code>brand.sh</code></td>
-<td><a href="../licenses/GPL-2.0.txt">GPL-2.0-or-later</a>. Copyright (c) 2026 임석현 (Chunwol)</td>
-<td><code>sources.tar</code>의 / in <code>clonezilla/</code></td>
+<td><a href="https://www.system-rescue.org">SystemRescue</a></td>
+<td>GPL-3.0-or-later</td>
 </tr>
 <tr>
-<td>데비안 패키지 / Debian packages: Xorg, GTK, stress-ng 등 / and others (<code>live/zz-labclone-gui.squashfs</code>)</td>
-<td>파일 안의 / see <code>usr/share/doc/*/copyright</code> inside</td>
-<td>GPL, LGPL이 들어간 것은 <code>sources.tar</code>의 <code>debian/</code>, 나머지는 <code>debian/packages.txt</code>에 적힌 데비안 저장소 / those with GPL or LGPL parts are in <code>debian/</code> of <code>sources.tar</code>, the rest in the Debian snapshot listed in <code>debian/packages.txt</code></td>
+<td><a href="https://www.gtk.org">GTK</a></td>
+<td>LGPL-2.0-or-later</td>
 </tr>
 <tr>
-<td>Firefox ESR. 고치지 않은 데비안 패키지 / unmodified Debian package</td>
+<td><a href="https://github.com/ColinIanKing/stress-ng">stress-ng</a></td>
+<td>GPL-2.0-or-later</td>
+</tr>
+<tr>
+<td><a href="https://github.com/stressapptest/stressapptest">stressapptest</a></td>
+<td>Apache-2.0</td>
+</tr>
+<tr>
+<td><a href="https://www.mozilla.org/firefox/enterprise/">Firefox ESR</a></td>
 <td>MPL-2.0</td>
-<td><code>sources.tar</code>의 <code>debian/packages.txt</code>에 적힌 데비안 저장소 / the Debian snapshot listed there</td>
 </tr>
 <tr>
-<td>Firefox 한국어 언어 팩 / Korean language pack (<code>labclone-pe-ko-*.zip</code>)</td>
-<td>MPL-2.0</td>
-<td>https://archive.mozilla.org/pub/firefox/releases/</td>
+<td><a href="https://www.x.org">X.Org</a></td>
+<td>MIT</td>
 </tr>
 <tr>
-<td>Everything 언어 파일 / language file (<code>labclone-pe-ko-*.zip</code>)</td>
+<td><a href="https://www.6809.org.uk/evilwm/">evilwm</a></td>
+<td>AEWM</td>
+</tr>
+<tr>
+<td><a href="https://www.voidtools.com">Everything</a> (언어 파일 / language file)</td>
 <td><a href="../licenses/Everything.txt">MIT</a></td>
-<td>https://www.voidtools.com</td>
 </tr>
 <tr>
-<td>D2Coding 글꼴 / font</td>
+<td><a href="https://github.com/naver/d2codingfont">D2Coding</a></td>
 <td><a href="../licenses/D2Coding-OFL.txt">OFL-1.1</a></td>
-<td>https://github.com/naver/d2codingfont</td>
 </tr>
 <tr>
-<td>IBM Plex Sans KR 글꼴 / font</td>
+<td><a href="https://github.com/IBM/plex">IBM Plex Sans KR</a></td>
 <td><a href="../licenses/IBMPlexSansKR-OFL.txt">OFL-1.1</a></td>
-<td>https://github.com/IBM/plex</td>
+</tr>
+<tr>
+<td><a href="https://snapshot.debian.org">그 밖의 데비안 패키지 / other Debian packages</a></td>
+<td>패키지마다 다름 / per package</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="usb를-만들-때-받는-것--downloaded-when-you-create-a-drive">USB를 만들 때 받는 것 / Downloaded when you create a drive</h2>
-<p>USB를 만드는 PC가 제공자의 서버에서 직접 받는다. 랩클론은 이 파일들을 다시 배포하지 않으며 사용 조건은 각 제공자의 것을 따른다. Windows 11과 Office는 사용하는 기관의 라이선스가 필요하다.</p>
-<p>The PC that creates the drive downloads these from their providers. LabClone does not redistribute them, and the providers' terms apply. Windows 11 and Office require your organisation's own licence.</p>
-<ul>
-<li>Windows 11 (Microsoft)</li>
-<li>Windows PE를 한국어로 바꾸는 데 쓰는 한국어 Windows 11 평가판의 언어 파일, 글꼴, 입력기 / Language files, fonts and input method of the Korean Windows 11 evaluation edition, used to convert Windows PE (Microsoft)</li>
-<li>Hiren's BootCD PE (<a href="https://www.hirensbootcd.org">https://www.hirensbootcd.org</a>)</li>
-<li>SystemRescue (<a href="https://www.system-rescue.org">https://www.system-rescue.org</a>). GPL-3.0 등 / and others</li>
-<li>HP PC Hardware Diagnostics, HP BIOS Configuration Utility (HP)</li>
-<li>Dell Command | Configure (Dell)</li>
-<li>Lenovo Diagnostics (Lenovo)</li>
-</ul>
-<p>Clonezilla는 National Center for High-Performance Computing(대만)의 프로그램이다. 랩클론은 Clonezilla, Microsoft, HP, Dell, Lenovo와 관련이 없는 별도의 제품이며 각 이름은 해당 소유자의 상표다.</p>
-<p>Clonezilla is developed by the National Center for High-Performance Computing, Taiwan. LabClone is a separate product, not affiliated with Clonezilla, Microsoft, HP, Dell or Lenovo. All names are trademarks of their owners.</p>
+<p><a href="https://github.com/Chunwol/labclone/releases/latest">GPL, LGPL 소스 / source code</a> (<code>labclone-*-sources.tar</code>)</p>
 </main>
-<footer><div>
-  <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a> <a href="license.html">Licence agreement</a> <a href="notice.html" aria-current=page>Open source notice</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
-  <p>Copyright © 2026 Seokhyeon Im (Chunwol). LabClone is not affiliated with Clonezilla, Microsoft or HP.</p>
-</div></footer>
+<footer class="end">
+
+  <div class="small">
+    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html" aria-current=page>Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
+    <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
+  </div>
+</footer>
+<script type="module" src="../wave.js?v=a01188cc"></script>
 </body>
 </html>

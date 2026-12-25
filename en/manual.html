@@ -2,27 +2,28 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manual - LabClone</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manual | LabClone</title>
 <meta name="description" content="Step-by-step instructions with pictures.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Manual - LabClone">
+<meta property="og:title" content="Manual | LabClone">
 <meta property="og:description" content="Step-by-step instructions with pictures.">
 <meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
 <link rel="canonical" href="https://chunwol.github.io/labclone/en/manual.html">
 <link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/manual.html">
 <link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/manual.html">
+<meta name="theme-color" content="#eef2ff">
 <link rel="icon" href="../labclone.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin>
+<link rel="stylesheet" href="../style.css?v=c74d9a95">
 </head>
 <body>
+<div class="wash" aria-hidden="true"></div>
+<canvas class="wave" data-wave data-intensity="0.45" aria-hidden="true"></canvas>
 <a class="skip" href="manual.html#main">Skip to content</a>
-<header>
-  <a class="logo" href="./"><img src="../labclone.png" width="28" height="28" alt="">LabClone</a>
-  <nav aria-label="Main"><a href="tour.html">Features</a> <a href="download.html">Download</a> <a href="buy.html">Buy</a> <a href="qna.html">Q&amp;A</a> <a href="manual.html" aria-current=page>Manual</a></nav>
-  <a href="../manual.html" lang="ko">한국어</a>
-</header>
-<main id="main" class="doc">
+<header class="top"><div><a class="name" href="./"><img src="../labclone.png" width="26" height="26" alt="">LabClone</a><nav aria-label="Main"><a href="tour.html">Features</a><a href="manual.html" aria-current=page>Manual</a><a href="buy.html">Buy</a><a href="qna.html">Q&amp;A</a><a class="lang" href="../manual.html" lang="ko">한국어</a><a href="download.html" class="try">Trial</a></nav></div></header>
+<main id="main" class="doc glass">
 <h1 id="manual">Manual</h1>
 <p>How to use the USB drive to clone and repair the PCs in a classroom. The <a href="features.html">feature reference</a> explains what each function does and where its limits are.</p>
 <p>The program itself is in Korean only. This manual writes each label as it appears on the screen, followed by its meaning.</p>
@@ -111,15 +112,15 @@
 <li>If <code>Windows protected your PC</code> appears, choose <code>More info</code>, then <code>Run anyway</code>. It appears because the program is not code signed. Then allow administrator access.</li>
 <li>Enter your licence key and press <code>Next</code>. It is checked automatically from then on. If you do not have a key, press <code>Start the trial</code>. You can create drives on that PC for 7 days, and a deployment goes to 2 PCs at a time. Everything else is the same. When you get a key later, <a href="#renewing-and-updating">renew the drive</a> instead of creating it again.</li>
 </ol>
-<p><img src="../img/usb-key-en.png" width="776" height="618" alt="Enter the key" loading=lazy></p>
+<p><img src="../img/usb-key-en.png?v=26d52b87" width="776" height="618" alt="Enter the key" loading=lazy></p>
 <ol start="4">
 <li>Choose the USB drive. <strong>A drive without LabClone is erased completely.</strong> Check the name and size.</li>
 </ol>
-<p><img src="../img/usb-disk-en.png" width="776" height="618" alt="Choose a drive" loading=lazy></p>
+<p><img src="../img/usb-disk-en.png?v=6fd495de" width="776" height="618" alt="Choose a drive" loading=lazy></p>
 <ol start="5">
 <li>Choose the tools. <code>Disk cloning and PC check</code> is always included. <code>Windows 11 Education setup</code> downloads the latest Korean Windows 11 from Microsoft and keeps only the Education edition. You do not need to prepare any file. The download is 6.4 GB and has to be recompressed, so the first time takes a while.</li>
 </ol>
-<p><img src="../img/usb-tools-en.png" width="776" height="618" alt="Choose tools" loading=lazy></p>
+<p><img src="../img/usb-tools-en.png?v=f5634b71" width="776" height="618" alt="Choose tools" loading=lazy></p>
 <ol start="6">
 <li>Check the drive once more and press <code>Erase and create</code>.</li>
 <li>When <code>Your USB drive is ready</code> appears, unplug the drive. Everything has already been read back and verified.</li>
@@ -127,7 +128,7 @@
 <p>The next drive is faster because the downloaded files are used again.</p>
 <h3 id="renewing-and-updating">Renewing and updating</h3>
 <p>A drive works for one year (7 days for a trial) from the day it was created or renewed. The date is shown at the top left of the program on the drive. When it gets close, or when a new version comes out, plug the drive into a Windows PC and run <code>LabClone-USB.exe</code>. After you choose the drive, it asks what to do.</p>
-<p><img src="../img/usb-made-en.png" width="776" height="618" alt="A drive that already has LabClone" loading=lazy></p>
+<p><img src="../img/usb-made-en.png?v=67ddaf05" width="776" height="618" alt="A drive that already has LabClone" loading=lazy></p>
 <ul>
 <li><code>Update and renew</code> appears only when there is a new version. It rewrites only what changed.</li>
 <li><code>Renew only</code> keeps the files and extends the date.</li>
@@ -156,9 +157,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Turn it on and press the boot menu key repeatedly. It is <code>F9</code> on HP and <code>F12</code> on Dell and Lenovo PCs.</li>
 <li>Choose the USB drive.</li>
 </ol>
-<p><img src="../img/boot-menu.png" width="1024" height="768" alt="Boot menu" loading=lazy></p>
 <p>If you do nothing for 30 seconds, <code>디스크 복제와 PC 검사</code> (Disk clone and PC check) starts. <code>복구 도구</code> (Rescue tools) contains the tools you chose when you created the drive.</p>
-<p><img src="../img/boot-rescue.png" width="1024" height="768" alt="Rescue tools" loading=lazy></p>
 <p>SystemRescue and Memtest86+ only start with Secure Boot turned off. Everything else works with it on.</p>
 <h2 id="cloning-one-disk">Cloning one disk</h2>
 <p>Use this when the source disk and the new disk are both connected to one PC.</p>
@@ -167,14 +166,14 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Choose one disk under <code>원본</code> (source) and one under <code>대상</code> (target).</li>
 <li>Press <code>복제 시작</code> (Start). Check the disk that will be erased and press <code>지우고 복제</code> (Erase and clone).</li>
 </ol>
-<p><img src="../img/disk.png" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
+<p><img src="../img/disk.png?v=18924b97" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
 <p>If the target is smaller than the source, a line at the bottom says that free space will be removed. You can start as long as the contents fit. If they do not, the program tells you the smallest size that would work.</p>
-<p><img src="../img/disk-confirm.png" width="1280" height="960" alt="Confirm" loading=lazy></p>
+<p><img src="../img/disk-confirm.png?v=a5ecbd3d" width="1280" height="960" alt="Confirm" loading=lazy></p>
 <p>Do not turn the PC off or remove a disk while it is running.</p>
-<p><img src="../img/disk-run.png" width="1280" height="960" alt="Cloning" loading=lazy></p>
+<p><img src="../img/disk-run.png?v=4eb7102c" width="1280" height="960" alt="Cloning" loading=lazy></p>
 <p>When it is done, remove one of the disks before you start the PC.</p>
 <p>To let Windows use the extra space on a larger disk, open <code>옵션</code> (Options) and set <code>파티션 크기</code> (Partition size) to <code>대상 디스크가 더 크면 늘리기</code> (Grow if the target is larger). If a failing source disk causes read errors, turn on <code>읽을 수 없는 부분은 건너뛰고 계속하기</code> (Skip unreadable areas and continue) in the same place.</p>
-<p><img src="../img/disk-options.png" width="1280" height="960" alt="Options" loading=lazy></p>
+<p><img src="../img/disk-options.png?v=faed1b01" width="1280" height="960" alt="Options" loading=lazy></p>
 <h2 id="deploying-to-a-classroom">Deploying to a classroom</h2>
 <p>One source PC starts from the drive and acts as the server. The others start from the network. You need only one USB drive.</p>
 <h3 id="1-prepare-the-source-pc">1. Prepare the source PC</h3>
@@ -183,7 +182,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Start it from the drive and choose <code>여러 PC에 배포</code> (Deploy to many PCs).</li>
 <li>Choose the source under <code>디스크</code> (Disk).</li>
 </ol>
-<p><img src="../img/deploy.png" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
+<p><img src="../img/deploy.png?v=368980d8" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
 <ol start="4">
 <li>Choose <code>IP 주소 할당</code> (who assigns IP addresses).
    - Classroom network as it is: <code>지금 네트워크의 공유기나 서버가 할당</code> (the existing router or server)
@@ -192,21 +191,24 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 </ol>
 <h3 id="2-start-the-receiving-pcs">2. Start the receiving PCs</h3>
 <p>Turn on each PC and press the network boot key. On HP PCs it is <code>F12</code>. If network boot is disabled, enable <code>Network (PXE) Boot</code> in the BIOS.</p>
-<p><img src="../img/pxe.png" width="1024" height="768" alt="A PC started from the network" loading=lazy></p>
+<p><img src="../img/pxe.png?v=7ba33a6e" width="1024" height="768" alt="A PC receiving over the network" loading=lazy></p>
+<p>The receiving PC shows its name, progress, how much is left (<code>남은 용량</code>) and the time left (<code>남은 시간</code>). The left side is grey while waiting, blue while receiving, green when done and orange after a failure, so you can tell from across the room. Press <code>Enter</code> for the detailed log.</p>
 <p>It continues by itself, and each PC that is ready appears on the server screen. For a PC that cannot start from the network, create another USB drive, start from it and choose <code>배포 받기</code> (Receive a deployment). It joins the same list.</p>
-<p><img src="../img/receive.png" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
+<p><img src="../img/receive.png?v=6f7ba6ab" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
 <h3 id="3-if-some-pcs-have-a-smaller-disk">3. If some PCs have a smaller disk</h3>
 <p>They are marked <code>디스크가 원본보다 작습니다.</code> (The disk is smaller than the source). Wait until all PCs are connected, then press <code>작은 디스크에 맞춰 다시 준비</code> (Prepare again to fit the smaller disk). The source is prepared to fit the smallest disk, and on PCs with larger disks Windows grows back to fill the space. Leave the receiving PCs on while you wait.</p>
-<p><img src="../img/deploy-small.png" width="1280" height="960" alt="A smaller disk" loading=lazy></p>
+<p><img src="../img/deploy-small.png?v=bfdd2823" width="1280" height="960" alt="A smaller disk" loading=lazy></p>
 <h3 id="4-start">4. Start</h3>
 <p>When all PCs are listed, press <code>배포 시작</code> (Start). If you use a PC list, PCs that are not on it are not ticked and will not be erased. Tick them yourself if they should receive the clone. A trial sends to two PCs at a time. The PCs in the pictures are examples.</p>
-<p><img src="../img/deploy-ready.png" width="1280" height="960" alt="PCs ready" loading=lazy></p>
-<p><img src="../img/deploy-run.png" width="1280" height="960" alt="Deploying" loading=lazy></p>
+<p><img src="../img/deploy-ready.png?v=f196cd43" width="1280" height="960" alt="PCs ready" loading=lazy></p>
+<p><img src="../img/deploy-run.png?v=416f3da0" width="1280" height="960" alt="Deploying" loading=lazy></p>
 <p>Each PC restarts by itself when it is done. When all of them show <code>완료</code> (Done), press <code>배포 끝내기</code> (Finish) and turn off the source PC.</p>
 <h3 id="5-if-a-pc-fails">5. If a PC fails</h3>
 <p>The others carry on, so do not turn off the server. The failed PC tries twice more by itself. If it still fails, the reason and a <code>다시 시도</code> (Try again) button appear.</p>
-<p><img src="../img/deploy-done.png" width="1280" height="960" alt="One PC failed" loading=lazy></p>
+<p><img src="../img/deploy-done.png?v=96951e8a" width="1280" height="960" alt="One PC failed" loading=lazy></p>
+<p><img src="../img/pxe-failed.png?v=62f68061" width="1024" height="768" alt="Screen of a failed PC" loading=lazy></p>
 <ul>
+<li>The failed PC also shows the reason and the last log lines on its own screen. Press <code>R</code> there to try again.</li>
 <li>If it was a cable or power problem, fix it and press <code>다시 시도</code>. For several PCs, press <code>실패한 N대 다시 배포</code> (Deploy again to the N failed PCs).</li>
 <li>If a PC was turned off while receiving, start it from the network again. It starts over from the beginning.</li>
 <li>If <code>디스크에 쓰지 못했습니다</code> (Could not write to the disk) keeps appearing, <a href="#testing-hardware">test</a> the disk of that PC.</li>
@@ -221,13 +223,13 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Choose the disk and enter a name. Use only letters, digits and <code>. _ -</code>.</li>
 <li>Press <code>저장 시작</code> (Start).</li>
 </ol>
-<p><img src="../img/save.png" width="1280" height="960" alt="Save as an image" loading=lazy></p>
+<p><img src="../img/save.png?v=bbec1305" width="1280" height="960" alt="Save as an image" loading=lazy></p>
 <h3 id="restore-to-one-pc">Restore to one PC</h3>
 <p>In <code>이미지에서 복원</code> (Restore from an image), connect the same location and choose the image and the target disk. You can also restore a single partition. The target may be smaller than the original disk if the contents fit. In that case the image is unpacked at its location first, so it takes longer.</p>
-<p><img src="../img/restore.png" width="1280" height="960" alt="Restore from an image" loading=lazy></p>
+<p><img src="../img/restore.png?v=06c292c1" width="1280" height="960" alt="Restore from an image" loading=lazy></p>
 <h3 id="deploy-to-many-pcs">Deploy to many PCs</h3>
 <p>In <code>여러 PC에 배포</code>, change <code>보낼 내용</code> (What to send) to <code>저장해 둔 이미지</code> (A saved image), connect the location and choose the image. The first time, the image has to be unpacked at its location. This takes longer than sending a disk and needs as much free space as was used on the original disk. The unpacked file is kept, so the next deployment of the same image is quick. Deleting the image deletes it too. The rest works the same as deploying a disk, including fitting smaller disks.</p>
-<p><img src="../img/deploy-image.png" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
+<p><img src="../img/deploy-image.png?v=2b22040b" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
 <p>Keep images on a disk formatted with NTFS or ext4. On FAT32 or exFAT, preparing takes several times longer and smaller disks cannot be used.</p>
 <p>Check or delete old images in <code>이미지 관리</code> (Manage images).</p>
 <h2 id="cloning-directly-to-one-pc-over-the-network">Cloning directly to one PC over the network</h2>
@@ -237,7 +239,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Write down the IP address on the screen.</li>
 <li>When the sending PC shows <code>준비됐습니다</code> (Ready), choose <code>받는 PC</code> (Receiving PC) on the other PC, enter the address and press <code>받기 시작</code> (Start receiving).</li>
 </ol>
-<p><img src="../img/remote-send.png" width="1280" height="960" alt="Sending PC" loading=lazy></p>
+<p><img src="../img/remote-send.png?v=26f36b03" width="1280" height="960" alt="Sending PC" loading=lazy></p>
 <p>If you start the receiving PC first, it cannot connect and stops. Press <code>다시 시도</code> (Try again). The receiving disk must be at least as large as the source.</p>
 <h2 id="checking-a-cloned-pc">Checking a cloned PC</h2>
 <p>A cloned PC restarts once or twice by itself the first time, while it changes its name and IP address. A black window may appear briefly. If you chose <code>PC 고유값(SID) 새로 만들기</code> (Create a new SID), it takes a few minutes longer. Activation continues in the background after the desktop appears, so leave the PC on for about five minutes.</p>
@@ -287,8 +289,8 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p>You do not have to clone the PC again. You can also change these settings in Windows.</p>
 <h2 id="testing-hardware">Testing hardware</h2>
 <p>In <code>PC 검사</code> (Test this PC), choose <code>메모리</code> (memory), <code>CPU</code> and disks and press <code>검사 시작</code> (Start). <code>빠르게</code> (Quick) takes about 10 minutes. <code>꼼꼼하게</code> (Thorough) takes an hour and a half plus the time to read the whole disk. Nothing is written to the disks, so it is safe on PCs with data.</p>
-<p><img src="../img/check.png" width="1280" height="960" alt="Test this PC" loading=lazy></p>
-<p><img src="../img/check-done.png" width="1280" height="960" alt="Results" loading=lazy></p>
+<p><img src="../img/check.png?v=17959089" width="1280" height="960" alt="Test this PC" loading=lazy></p>
+<p><img src="../img/check-done.png?v=65cae01a" width="1280" height="960" alt="Results" loading=lazy></p>
 <p>The result is <code>정상</code> (OK), <code>주의</code> (warning) or <code>고장 의심</code> (likely faulty), and is also saved in <code>logs</code>. If memory is suspected, run Memtest86+ overnight from <code>진단</code> (Diagnostics) in the boot menu. On HP PCs, HP's own diagnostics under <code>복구 도구</code> give you the failure code needed for a repair. On Lenovo PCs use <code>Lenovo Diagnostics</code>; on Dell PCs press <code>F12</code> right after turning on and choose <code>Diagnostics</code>.</p>
 <h2 id="repairing-with-windows-pe">Repairing with Windows PE</h2>
 <p>For PCs on which Windows no longer starts. Choose <code>복구 도구</code>, then <code>Windows PE</code> in the boot menu. The PC needs at least 4 GB of memory.</p>
@@ -305,12 +307,12 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Start another PC of the same model from the drive, open the same window and press <code>적용</code> (Apply). If the BIOS has a password, enter it first.</li>
 <li>Restart the PC.</li>
 </ol>
-<p><img src="../img/vendor.png" width="561" height="484" alt="PC maker tools" loading=lazy></p>
+<p><img src="../img/vendor.png?v=e4f05248" width="561" height="484" alt="PC maker tools" loading=lazy></p>
 <p>Try one PC first. If the boot mode or disk mode changes, Windows may no longer start.</p>
 <p>The <a href="features.html#105-your-own-files">feature reference</a> explains how to add website shortcuts and AI tools.</p>
 <h2 id="installing-windows-11">Installing Windows 11</h2>
 <p>Choose <code>복구 도구</code>, then <code>Windows 11 에듀케이션 설치</code> (Windows 11 Education setup). You only choose the disk. Setup does not ask for an edition. It works offline and asks for a local account name instead of a Microsoft account. It also installs on PCs without TPM or Secure Boot, but not on very old CPUs without SSE4.2. The installed Windows is in Korean.</p>
-<p><img src="../img/win11.png" width="1024" height="768" alt="Windows 11 setup" loading=lazy></p>
+<p><img src="../img/win11.png?v=dbccc7fb" width="1024" height="768" alt="Windows 11 setup" loading=lazy></p>
 <p>After installation, enter your key in <code>Settings &gt; System &gt; Activation</code>. <code>keys.env</code> applies only to cloned PCs.</p>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <div class="wide" tabindex="0"><table>
@@ -461,9 +463,14 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 </table></div>
 <p>The logs contain serial numbers, MAC addresses and IP addresses. Remove them before you send a log to anyone.</p>
 </main>
-<footer><div>
-  <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a> <a href="license.html">Licence agreement</a> <a href="notice.html">Open source notice</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
-  <p>Copyright © 2026 Seokhyeon Im (Chunwol). LabClone is not affiliated with Clonezilla, Microsoft or HP.</p>
-</div></footer>
+<footer class="end">
+
+  <div class="small">
+    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
+    <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
+  </div>
+</footer>
+<script type="module" src="../wave.js?v=a01188cc"></script>
 </body>
 </html>

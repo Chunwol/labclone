@@ -2,48 +2,54 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>내려받기 - 랩클론</title>
-<meta name="description" content="7일 체험판과 제품을 받습니다. 신청 없이 바로 시작합니다.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내려받기 | 랩클론</title>
+<meta name="description" content="7일 체험판과 정식 제품을 받습니다. 신청은 필요 없습니다.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="내려받기 - 랩클론">
-<meta property="og:description" content="7일 체험판과 제품을 받습니다. 신청 없이 바로 시작합니다.">
+<meta property="og:title" content="내려받기 | 랩클론">
+<meta property="og:description" content="7일 체험판과 정식 제품을 받습니다. 신청은 필요 없습니다.">
 <meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
 <link rel="canonical" href="https://chunwol.github.io/labclone/download.html">
 <link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/download.html">
 <link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/download.html">
+<meta name="theme-color" content="#eef2ff">
 <link rel="icon" href="labclone.png">
-<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin>
+<link rel="stylesheet" href="style.css?v=c74d9a95">
 </head>
 <body>
-<a class="skip" href="download.html#main">본문으로</a>
-<header>
-  <a class="logo" href="./"><img src="labclone.png" width="28" height="28" alt="">랩클론</a>
-  <nav aria-label="주 메뉴"><a href="tour.html">기능</a> <a href="download.html" aria-current=page>내려받기</a> <a href="buy.html">구입</a> <a href="qna.html">Q&amp;A</a> <a href="manual.html">사용설명서</a></nav>
-  <a href="en/download.html" lang="en">English</a>
-</header>
-<main id="main" class="home sub">
-<h1>내려받기</h1>
-<p class="lead">체험판과 구입한 제품은 같은 파일입니다. 처음 화면에서 <b>체험판으로 시작</b>을 누르거나 키를 넣습니다.</p>
-<p class="go"><a class="button big" href="https://github.com/Chunwol/labclone/releases/latest/download/LabClone-USB.exe">LabClone-USB.exe 내려받기</a> <span class="soft">1.0.0, 2026-12-25, 148KB, Windows 10 또는 11</span></p>
+<div class="wash" aria-hidden="true"></div>
+<canvas class="wave" data-wave data-intensity="0.45" aria-hidden="true"></canvas>
+<a class="skip" href="download.html#main">본문으로 가기</a>
+<header class="top"><div><a class="name" href="./"><img src="labclone.png" width="26" height="26" alt="">랩클론</a><nav aria-label="홈페이지 메뉴"><a href="tour.html">기능</a><a href="manual.html">설명서</a><a href="buy.html">구입</a><a href="qna.html">Q&amp;A</a><a class="lang" href="en/download.html" lang="en">English</a><a href="download.html" class="try" aria-current=page>체험판</a></nav></div></header>
+<div class="band">
+  <h1>체험판 내려받기</h1>
+  <p class="lead">체험판도 정식 제품도 이 파일 하나입니다. 키가 없으면 첫 화면에서 <q>체험판으로 시작</q>을 누르세요.</p>
+  <div class="keys"><a class="button main" href="https://github.com/Chunwol/labclone/releases/latest/download/LabClone-USB.exe">LabClone-USB.exe 내려받기</a><span>1.0.0, 2026-12-26, 148KB, Windows 10 또는 11</span></div>
+</div>
+<main id="main">
 
-<section class="split">
-  <div>
-    <h2>시작하기</h2>
-    <ol>
-      <li>받은 파일을 빈 폴더에 두고 실행합니다. <q>Windows의 PC 보호</q> 창이 뜨면 <q>추가 정보</q>, <q>실행</q>을 차례로 누릅니다. 코드 서명이 없는 프로그램에 나오는 창입니다.</li>
-      <li><b>체험판으로 시작</b>을 누릅니다. 구입했으면 키를 넣습니다.</li>
-      <li>USB와 넣을 도구를 고릅니다. <strong>처음 쓰는 USB는 내용이 모두 지워집니다.</strong></li>
-      <li>다 만들면 PC에 꽂고 그 USB로 켭니다. 전원을 켜자마자 HP는 <kbd>F9</kbd>, Dell과 Lenovo는 <kbd>F12</kbd>를 누릅니다.</li>
-    </ol>
-    <p>다음 순서는 <a href="manual.html#usb로-켜기">사용설명서</a>에 있습니다.</p>
+<section>
+  <div class="split">
+    <div class="mat"><img class="shot" src="img/usb-key.png?v=26d52b87" width="776" height="618" alt="처음 화면. 키를 넣거나 체험판으로 시작한다" loading=lazy></div>
+    <div>
+      <h2>시작하기</h2>
+      <p class="lead">체험판은 신청 없이 7일 동안 씁니다. 기능은 똑같고, 배포만 한 번에 2대까지입니다.</p>
+    </div>
   </div>
-  <figure><a href="img/usb-key.png"><img src="img/usb-key.png" width="776" height="618" alt="처음 화면. 키를 넣거나 체험판으로 시작한다" loading=lazy></a><figcaption>처음 화면. 키를 넣거나 체험판으로 시작한다</figcaption></figure>
+  <ol class="steps glass">
+      <li><strong>받아서 실행합니다</strong><p>받은 파일을 빈 폴더에 두고 실행하세요. <q>Windows의 PC 보호</q> 창이 뜨면 <q>추가 정보</q>, <q>실행</q>을 차례로 누릅니다. 코드 서명이 없는 프로그램에 나오는 창입니다.</p></li>
+      <li><strong>체험판을 시작합니다</strong><p><b>체험판으로 시작</b>을 누릅니다. 구입하셨으면 키를 넣습니다.</p></li>
+      <li><strong>USB를 만듭니다</strong><p>USB와 넣을 도구를 고릅니다. <strong>처음 쓰는 USB는 내용이 모두 지워집니다.</strong></p></li>
+      <li><strong>그 USB로 PC를 켭니다</strong><p>다 만들면 PC에 꽂고 그 USB로 켭니다. 전원을 켜자마자 HP는 <kbd>F9</kbd>, Dell과 Lenovo는 <kbd>F12</kbd>를 누릅니다.</p></li>
+  </ol>
+  <p>그다음은 <a href="manual.html#usb로-켜기">사용설명서</a>를 보세요.</p>
 </section>
 
 <section>
   <h2>필요한 것</h2>
-  <table class="facts">
+  <table class="turns wide-first glass">
     <tr><th scope="row">USB를 만드는 PC</th><td>Windows 10 또는 11, 관리자 권한, 인터넷</td></tr>
     <tr><th scope="row">빈 공간</th><td>기본 구성은 1GB, 도구를 모두 넣으면 27GB</td></tr>
     <tr><th scope="row">USB</th><td>기본 구성은 2GB, 모두 넣으면 16GB</td></tr>
@@ -53,8 +59,8 @@
 
 <section>
   <h2>프로그램이 받아 오는 파일</h2>
-  <p>고른 것만 받습니다. 한 번 받은 파일은 다음 USB에 다시 씁니다.</p>
-  <table class="facts">
+  <p>고른 것만 받습니다. 한 번 받은 파일은 다음 USB를 만들 때 다시 받지 않습니다.</p>
+  <table class="turns wide-first glass">
     <tr><th scope="row">디스크 복제와 PC 검사</th><td>GitHub와 NCHC에서 0.7GB. 항상 받습니다</td></tr>
     <tr><th scope="row">Windows PE</th><td>hirensbootcd.org에서 4.6GB, Microsoft에서 한국어 파일 0.06GB</td></tr>
     <tr><th scope="row">SystemRescue</th><td>system-rescue.org에서 1.5GB</td></tr>
@@ -65,23 +71,30 @@
 
 <section>
   <h2>파일 확인</h2>
-  <p>받은 폴더에서 PowerShell을 열고 아래를 실행합니다. 나온 값이 같으면 온전한 파일입니다.</p>
+  <p>받은 폴더에서 PowerShell을 열고 아래 명령을 실행하세요. 값이 같으면 제대로 받은 파일입니다.</p>
   <pre><code>Get-FileHash LabClone-USB.exe</code></pre>
   <p class="hash">f0c9a97ed650770993a73e4b09cb13476ec6ecada98ef29ce2f5849cce705b75</p>
-  <p class="soft"><a href="https://github.com/Chunwol/labclone/releases/latest/download/SHA256SUMS.txt">모든 배포 파일의 SHA256</a></p>
+  <p class="note"><a href="https://github.com/Chunwol/labclone/releases/latest/download/SHA256SUMS.txt">모든 배포 파일의 SHA256</a></p>
 </section>
 
 <section>
   <h2>버전 기록</h2>
-  <h3>1.0.0 <span class="soft">2026-12-25</span></h3>
-  <p>첫 버전입니다. 가상 PC에서 시험했고 실제 강의실 PC에서는 아직 시험하지 않았습니다. PC 한두 대로 먼저 확인하십시오. 시험한 내용은 <a href="features.html#14-시험-상태">기능명세서</a>에 있습니다.</p>
-  <p class="soft"><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">함께 들어 있는 GPL, LGPL 프로그램의 소스</a> (489MB)</p>
+  <h3>1.0.0 <span class="note">2026-12-26</span></h3>
+  <p>첫 버전입니다.</p>
+  <p class="note"><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">함께 들어 있는 GPL, LGPL 프로그램의 소스</a> (489MB)</p>
 </section>
-
 </main>
-<footer><div>
-  <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a> <a href="license.html">사용 계약</a> <a href="notice.html">오픈소스 고지</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL 소스 내려받기</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
-  <p>Copyright © 2026 임석현 (Chunwol). 랩클론은 Clonezilla, Microsoft, HP와 관련이 없는 별도의 제품입니다.</p>
-</div></footer>
+
+<footer class="end">
+  <h2>우리 강의실에도 쓰고 싶다면</h2>
+  <p class="lead">체험판으로 PC 두 대에 먼저 써 보세요. 구입하시면 그 USB에 키만 넣고 계속 쓰면 됩니다.</p>
+  <div class="keys"><a class="button main" href="download.html">체험판 내려받기</a><a class="button" href="buy.html">구입 안내</a><a class="button" href="qna.html#ask">문의하기</a></div>
+  <div class="small">
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
+    <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
+  </div>
+</footer>
+<script type="module" src="wave.js?v=a01188cc"></script>
 </body>
 </html>
