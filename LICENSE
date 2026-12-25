@@ -1,0 +1,67 @@
+랩클론 사용 계약
+
+Copyright (c) 2026 임석현 (Chunwol). 모든 권리를 보유합니다.
+
+1. 사용
+   등록 키를 받은 기관은 등록증에 적힌 기한과 배포 대수 안에서 랩클론을 그 기관의 PC를 관리하는 데 쓸 수 있습니다.
+   그 기관 안에서 쓸 USB는 필요한 만큼 만들 수 있습니다.
+   체험판은 등록 키 없이 7일 동안, 배포 한 번에 2대까지 쓸 수 있습니다. 랩클론을 구입할지 정하기 위한 시험에만 씁니다.
+
+2. 하지 말아야 할 일
+   가. 등록 키, 랩클론 USB, 설치 파일을 기관 밖에 주거나 빌려주거나 파는 일
+   나. 랩클론을 고치거나 분석해 소스를 알아내는 일. 법이 허용하는 경우는 예외입니다.
+   다. 등록 확인을 피하거나 저작권 표시를 지우는 일
+
+3. 오픈소스와 외부 프로그램
+   랩클론에는 Clonezilla를 비롯한 오픈소스 프로그램이 함께 들어 있습니다. 이 프로그램들에는 NOTICE에 적힌 각각의
+   라이선스가 적용되며, 이 계약은 그 라이선스가 준 권리를 줄이지 않습니다.
+   Windows, Hiren's BootCD PE, SystemRescue, HP 진단은 USB를 만드는 PC가 제공자의 서버에서 직접 받습니다. 사용 조건은
+   각 제공자가 정한 것을 따르고, Windows와 Office의 라이선스는 사용하는 기관이 준비해야 합니다.
+
+4. 자료와 책임
+   복제와 배포는 대상 디스크의 내용을 지웁니다. 중요한 자료는 먼저 백업하십시오.
+   랩클론은 있는 그대로 제공합니다. 법이 허용하는 범위에서, 만든 사람의 고의나 중대한 과실이 아니면 자료 손실을
+   포함한 손해를 책임지지 않습니다.
+
+5. 끝나는 때
+   이 계약을 어기면 사용할 권리가 없어집니다. 기한이 끝나면 갱신할 때까지 복제와 배포를 쓸 수 없습니다. 이미지 복원,
+   PC 검사, 텍스트 메뉴는 계속 쓸 수 있습니다.
+
+6. 그 밖의 것
+   따로 맺은 계약서가 있으면 그 계약서가 먼저입니다. 이 계약은 대한민국 법을 따릅니다. 한국어와 영어의 뜻이 다르면
+   한국어를 따릅니다.
+
+
+LabClone License Agreement
+
+Copyright (c) 2026 Seokhyeon Im (Chunwol). All rights reserved.
+
+1. Use
+   An organisation that holds a licence key may use LabClone to manage its own PCs, up to the date and number of PCs
+   stated in its licence. It may create as many USB drives as it needs for its own use.
+   The trial needs no licence key. It runs for 7 days, deploys to 2 PCs at a time and is only for deciding whether to buy
+   LabClone.
+
+2. Restrictions
+   You may not (a) give, lend or sell the key, a LabClone drive or the installation files to anyone outside the
+   organisation, (b) modify or reverse engineer LabClone, except where the law allows it, or (c) bypass the licence check
+   or remove copyright notices.
+
+3. Open source and external programs
+   LabClone ships with open source programs such as Clonezilla. Each is covered by its own licence listed in NOTICE, and
+   nothing in this agreement limits the rights those licences give you.
+   Windows, Hiren's BootCD PE, SystemRescue and HP diagnostics are downloaded from their providers by the PC that creates
+   the drive and are subject to the providers' terms. Your organisation must hold its own Windows and Office licences.
+
+4. Data and liability
+   Cloning and deployment erase the target disks. Back up important data first.
+   LabClone is provided as is. To the extent the law allows, the author is not liable for any damage, including loss of
+   data, unless it was caused by the author's intent or gross negligence.
+
+5. Termination
+   Your right to use LabClone ends if you break this agreement. After the licence date passes, cloning and deployment stop
+   until you renew. Restoring images, the PC check and the text menu keep working.
+
+6. Other
+   A separately signed contract takes precedence over this text. This agreement is governed by the laws of the Republic of
+   Korea. If the Korean and English texts differ, the Korean text applies.

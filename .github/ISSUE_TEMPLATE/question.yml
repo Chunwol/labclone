@@ -1,0 +1,19 @@
+name: 질문
+description: 랩클론을 쓰다가 궁금한 점이나 안 되는 점을 묻습니다. 누구나 볼 수 있습니다.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: "**등록 키, 제품 키, 이름, 연락처, IP 주소는 적지 마십시오.** 구입 문의는 chunwol@kakao.com으로 보내 주십시오."
+  - type: textarea
+    id: question
+    attributes:
+      label: 궁금한 점
+      description: 안 되는 것이 있으면 무엇을 눌렀고 화면에 어떤 말이 나왔는지 적어 주십시오.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 버전과 PC 모델
+      placeholder: "1.0.0, HP EliteDesk 800 G6"

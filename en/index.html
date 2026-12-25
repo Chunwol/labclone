@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LabClone: clone, deploy and repair classroom PCs</title>
+<meta name="description" content="A USB drive that puts the same Windows on every classroom PC and gives each its own name and IP address. Free 7-day trial.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LabClone: clone, deploy and repair classroom PCs">
+<meta property="og:description" content="A USB drive that puts the same Windows on every classroom PC and gives each its own name and IP address. Free 7-day trial.">
+<meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
+<link rel="canonical" href="https://chunwol.github.io/labclone/en/">
+<link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/">
+<link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/">
+<link rel="icon" href="../labclone.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="./"><img src="../labclone.png" width="28" height="28" alt="">LabClone</a>
+  <nav aria-label="Main"><a href="tour.html">Features</a> <a href="download.html">Download</a> <a href="buy.html">Buy</a> <a href="qna.html">Q&amp;A</a> <a href="manual.html">Manual</a></nav>
+  <a href="../" lang="ko">한국어</a>
+</header>
+<main id="main" class="home">
+<section class="hero">
+  <div>
+    <h1>Set up one classroom PC,<br>and the rest follow</h1>
+    <p>LabClone is a USB drive that clones, deploys and repairs classroom PCs. Start the source PC from the drive and the others from the network. They all get the same Windows, each with its own name and IP address.</p>
+    <p class="go"><a class="button" href="download.html">Download the 7-day trial</a> <a class="button quiet" href="tour.html">See the features</a></p>
+    <p class="soft">Create the drive on Windows 10 or 11. The trial starts right away, with nothing to apply for.</p>
+  </div>
+  <div class="room" role="img" aria-label="Illustration: one source PC sends its contents to 24 classroom PCs. One fails, tries again and finishes.">
+    <div class="source"><b>Source</b></div>
+    <div class="seats"><i style="--d:0.40s"><span>A1</span></i><i style="--d:1.31s"><span>A2</span></i><i style="--d:0.79s"><span>A3</span></i><i style="--d:1.70s"><span>A4</span></i><i style="--d:1.18s"><span>A5</span></i><i style="--d:0.66s"><span>A6</span></i><i style="--d:1.57s"><span>B1</span></i><i style="--d:1.05s"><span>B2</span></i><i style="--d:0.53s"><span>B3</span></i><i style="--d:1.44s"><span>B4</span></i><i style="--d:0.92s"><span>B5</span></i><i style="--d:0.40s"><span>B6</span></i><i style="--d:1.31s"><span>C1</span></i><i style="--d:0.79s"><span>C2</span></i><i style="--d:1.70s"><span>C3</span></i><i class=fail style="--d:1.18s"><span>C4</span></i><i style="--d:0.66s"><span>C5</span></i><i style="--d:1.57s"><span>C6</span></i><i style="--d:1.05s"><span>D1</span></i><i style="--d:0.53s"><span>D2</span></i><i style="--d:1.44s"><span>D3</span></i><i style="--d:0.92s"><span>D4</span></i><i style="--d:0.40s"><span>D5</span></i><i style="--d:1.31s"><span>D6</span></i></div>
+  </div>
+</section>
+
+<section class="split">
+  <div>
+    <h2>One failure does not stop the rest</h2>
+    <p>A PC that fails tries twice more by itself. If that does not help, you see the reason and a retry button. There is no need to restart the server or the other PCs.</p>
+    <p>The disks may differ in size. Free space is trimmed to fit a disk smaller than the source, and Windows grows again on larger ones. You can deploy from a saved image too.</p>
+    <p>Kernel messages, disk health and network state of the failed PC are saved on the drive, so you can find out why.</p>
+  </div>
+  <figure><a href="../img/deploy-run.png"><img src="../img/deploy-run.png" width="1280" height="960" alt="Deployment screen (example) with the progress and state of each PC" loading=lazy></a><figcaption>Deployment screen (example) with the progress and state of each PC</figcaption></figure>
+</section>
+
+<section class="split flip">
+  <div>
+    <h2>When the clone is done, so is the setup</h2>
+    <p>Put a PC list on the drive. When a cloned Windows starts for the first time, it finds its own MAC address and sets its name, IP address, subnet, gateway and DNS. Excel files work too.</p>
+    <p>Add your volume licence keys and it goes on to activate Windows and Office.</p>
+  </div>
+  <table class="list">
+    <caption>Example PC list</caption>
+    <thead><tr><th scope="col">MAC</th><th scope="col">PC name</th><th scope="col">IP</th></tr></thead>
+    <tbody>
+      <tr><td>02:00:00:00:05:01</td><td>LAB5-01</td><td>10.0.5.11</td></tr>
+      <tr><td>02:00:00:00:05:02</td><td>LAB5-02</td><td>10.0.5.12</td></tr>
+      <tr><td>02:00:00:00:05:03</td><td>LAB5-03</td><td>10.0.5.13</td></tr>
+      <tr><td>02:00:00:00:05:04</td><td>LAB5-04</td><td>10.0.5.14</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>The same drive handles broken PCs</h2>
+  <table class="tools">
+    <thead><tr><th scope="col">When</th><th scope="col">Use</th></tr></thead>
+    <tbody>
+      <tr><td>A PC keeps freezing or is slow</td><td><b>PC check</b> Tests memory, CPU and disks and reports good, caution or suspected fault. Writes nothing to the disks.</td></tr>
+      <tr><td>Windows does not start</td><td><b>Windows PE</b> Repair, backup and partition tools of Hiren's BootCD PE. The IP address is set for you.</td></tr>
+      <tr><td>The service centre asks for a failure code</td><td><b>HP and Lenovo diagnostics</b> The official tests start from the boot menu. Dell PCs have theirs built in.</td></tr>
+      <tr><td>Every PC needs the same BIOS settings</td><td><b>PC maker tools</b> Save the settings of one PC and apply them to others of the same model. For business PCs from HP, Dell and Lenovo.</td></tr>
+      <tr><td>Windows has to be installed from scratch</td><td><b>Windows 11 Education setup</b> Installs the Korean version offline, on older PCs too.</td></tr>
+      <tr><td>You need finer control</td><td><b>Clonezilla, SystemRescue</b> Every feature of the official Clonezilla and a Linux rescue system.</td></tr>
+    </tbody>
+  </table>
+  <div class="shots">
+    <figure><a href="../img/check-done.png"><img src="../img/check-done.png" width="1280" height="960" alt="PC check results" loading=lazy></a><figcaption>PC check results</figcaption></figure>
+    <figure><a href="../img/boot-rescue.png"><img src="../img/boot-rescue.png" width="1024" height="768" alt="Rescue tools in the boot menu" loading=lazy></a><figcaption>Rescue tools in the boot menu</figcaption></figure>
+    <figure><a href="../img/vendor.png"><img src="../img/vendor.png" width="561" height="484" alt="The vendor tools window in Windows PE (Korean)" loading=lazy></a><figcaption>The vendor tools window in Windows PE (Korean)</figcaption></figure>
+  </div>
+</section>
+
+<section class="split">
+  <div>
+    <h2>A program creates the drive</h2>
+    <ol>
+      <li>Press <b>Start the trial</b> or enter the key you bought.</li>
+      <li>Choose a USB drive: 2 GB for the basic set, 16 GB for everything.</li>
+      <li>Choose the tools. They are downloaded from their official servers, written, and read back to verify.</li>
+    </ol>
+    <p>An existing drive is not erased. Plug it in once a year: the program checks every file, replaces only what has a new version and extends the date.</p>
+  </div>
+  <figure><a href="../img/usb-tools-en.png"><img src="../img/usb-tools-en.png" width="776" height="618" alt="Choosing the tools for the drive" loading=lazy></a><figcaption>Choosing the tools for the drive</figcaption></figure>
+</section>
+
+<section class="band">
+  <h2>Try it on two PCs first</h2>
+  <p>The trial has every feature for 7 days. The only difference is that a deployment is limited to 2 PCs at a time. If you like it, renew the same drive with the key you buy.</p>
+  <p class="go"><a class="button" href="download.html">Download the trial</a> <a href="buy.html">Buying and renewing</a> <a href="qna.html">Questions and answers</a></p>
+</section>
+
+<section id="opensource">
+  <h2>Open source notice</h2>
+  <p>The cloning itself is done by the official <a href="https://clonezilla.org">Clonezilla</a>. LabClone ships with modified Clonezilla files and other GPL and LGPL programs such as GTK and stress-ng. Anyone can download their source code.</p>
+  <p><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">Download the GPL and LGPL source code</a> (1.0.0, 489MB)<br><a href="notice.html">Full list of programs and licences</a></p>
+</section>
+
+</main>
+<footer><div>
+  <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a> <a href="license.html">Licence agreement</a> <a href="notice.html">Open source notice</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+  <p>Copyright © 2026 Seokhyeon Im (Chunwol). LabClone is not affiliated with Clonezilla, Microsoft or HP.</p>
+</div></footer>
+</body>
+</html>

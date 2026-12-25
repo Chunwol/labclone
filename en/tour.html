@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Features - LabClone</title>
+<meta name="description" content="See the actual screens for deployment, cloning, images, PC checks and rescue tools.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Features - LabClone">
+<meta property="og:description" content="See the actual screens for deployment, cloning, images, PC checks and rescue tools.">
+<meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
+<link rel="canonical" href="https://chunwol.github.io/labclone/en/tour.html">
+<link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/tour.html">
+<link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/tour.html">
+<link rel="icon" href="../labclone.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="tour.html#main">Skip to content</a>
+<header>
+  <a class="logo" href="./"><img src="../labclone.png" width="28" height="28" alt="">LabClone</a>
+  <nav aria-label="Main"><a href="tour.html" aria-current=page>Features</a> <a href="download.html">Download</a> <a href="buy.html">Buy</a> <a href="qna.html">Q&amp;A</a> <a href="manual.html">Manual</a></nav>
+  <a href="../tour.html" lang="ko">한국어</a>
+</header>
+<main id="main" class="home sub">
+<h1>Features</h1>
+<p class="lead">One drive clones, deploys, sets up, tests and rescues PCs. All pictures are from the actual program, whose screens are in Korean. The PCs on the deployment screens are examples.</p>
+<nav class="jump" aria-label="On this page"><a href="#deploy">Deployment</a> <a href="#setup">PC setup</a> <a href="#image">Images</a> <a href="#clone">Disk cloning</a> <a href="#check">PC check</a> <a href="#rescue">Rescue tools</a> <a href="#log">Logs</a> <a href="#usb">USB maker</a></nav>
+
+<section id="deploy">
+  <h2>Deploy to many PCs</h2>
+  <p>Start the source PC from the drive and the others from the network. One drive is enough. Check which PCs appeared in the list, then start.</p>
+  <div class="shots two">
+    <figure><a href="../img/deploy-ready.png"><img src="../img/deploy-ready.png" width="1280" height="960" alt="Choosing the receiving PCs, with name, IP address and disk of each" loading=lazy></a><figcaption>Choosing the receiving PCs, with name, IP address and disk of each</figcaption></figure>
+    <figure><a href="../img/deploy-run.png"><img src="../img/deploy-run.png" width="1280" height="960" alt="Sending, with the progress and state of each PC" loading=lazy></a><figcaption>Sending, with the progress and state of each PC</figcaption></figure>
+  </div>
+  <dl>
+    <dt>How many</dt><dd>No limit with a purchased key unless one was agreed. PCs pass the contents on to each other, so more PCs do not slow it down in proportion.</dd>
+    <dt>Failed PCs</dt><dd>Each tries up to three times by itself while the others go on. A PC that lost power starts over when it is turned on again.</dd>
+    <dt>Smaller disks</dt><dd>If the contents fit, they are trimmed to a disk smaller than the source. On larger disks Windows grows.</dd>
+    <dt>Secure Boot</dt><dd>PCs start from the network with Secure Boot on.</dd>
+  </dl>
+  <figure><a href="../img/deploy-small.png"><img src="../img/deploy-small.png" width="1280" height="960" alt="A connected PC whose disk is smaller than the source" loading=lazy></a><figcaption>A connected PC whose disk is smaller than the source</figcaption></figure>
+</section>
+
+<section id="setup">
+  <h2>PC setup after cloning</h2>
+  <p>This happens by itself when a cloned PC starts for the first time, so you need not visit every PC.</p>
+  <dl>
+    <dt>Name and IP</dt><dd>Finds its MAC address in your PC list and sets the name, IP address, subnet, gateway and DNS. The list can be Excel, CSV or JSON.</dd>
+    <dt>Activation</dt><dd>Installs your own volume licence keys for Windows and Office and tries to activate. No keys are included.</dd>
+    <dt>SID</dt><dd>Created anew with Sysprep if you need it.</dd>
+    <dt>Extra steps</dt><dd>Your own PowerShell script can run afterwards.</dd>
+  </dl>
+</section>
+
+<section id="image">
+  <h2>Save images and use them again</h2>
+  <p>Save a well-prepared PC to files, then restore or deploy it later without the source PC. Images go to an external disk, a Windows share, NFS or SSH, in the same format as the official Clonezilla.</p>
+  <div class="shots two">
+    <figure><a href="../img/save.png"><img src="../img/save.png" width="1280" height="960" alt="Saving an image" loading=lazy></a><figcaption>Saving an image</figcaption></figure>
+    <figure><a href="../img/restore.png"><img src="../img/restore.png" width="1280" height="960" alt="Restoring an image" loading=lazy></a><figcaption>Restoring an image</figcaption></figure>
+  </div>
+</section>
+
+<section id="clone">
+  <h2>Disk cloning</h2>
+  <p>Connect two disks to one PC and copy. It also works for moving from a hard disk to a smaller SSD. Only used space is copied, and you see the model, size and serial number of the disk to be erased before you confirm.</p>
+  <div class="shots two">
+    <figure><a href="../img/disk.png"><img src="../img/disk.png" width="1280" height="960" alt="Choosing source and target" loading=lazy></a><figcaption>Choosing source and target</figcaption></figure>
+    <figure><a href="../img/disk-confirm.png"><img src="../img/disk-confirm.png" width="1280" height="960" alt="Confirming which disk is erased" loading=lazy></a><figcaption>Confirming which disk is erased</figcaption></figure>
+  </div>
+</section>
+
+<section id="check">
+  <h2>PC check</h2>
+  <p>Loads memory and CPU, reads the disks and looks for faults. The quick check takes about 10 minutes; the thorough one takes an hour and a half plus the time to read the whole disk. Nothing is written to the disks, so it is safe on PCs with data.</p>
+  <div class="shots two">
+    <figure><a href="../img/check.png"><img src="../img/check.png" width="1280" height="960" alt="Choosing what to test" loading=lazy></a><figcaption>Choosing what to test</figcaption></figure>
+    <figure><a href="../img/check-done.png"><img src="../img/check-done.png" width="1280" height="960" alt="Check results" loading=lazy></a><figcaption>Check results</figcaption></figure>
+  </div>
+</section>
+
+<section id="rescue">
+  <h2>Rescue tools</h2>
+  <p>The tools you chose when creating the drive appear in the boot menu. Windows PE and Windows 11 setup are in Korean.</p>
+  <div class="shots">
+    <figure><a href="../img/boot-rescue.png"><img src="../img/boot-rescue.png" width="1024" height="768" alt="Rescue tools in the boot menu" loading=lazy></a><figcaption>Rescue tools in the boot menu</figcaption></figure>
+    <figure><a href="../img/vendor.png"><img src="../img/vendor.png" width="561" height="484" alt="The vendor tools window in Windows PE (Korean)" loading=lazy></a><figcaption>The vendor tools window in Windows PE (Korean)</figcaption></figure>
+    <figure><a href="../img/win11.png"><img src="../img/win11.png" width="1024" height="768" alt="Windows 11 setup" loading=lazy></a><figcaption>Windows 11 setup</figcaption></figure>
+  </div>
+</section>
+
+<section id="log">
+  <h2>Logs</h2>
+  <p>Every finished task leaves a log in the <code>logs</code> folder on the drive. For a deployment you get the times each PC started, failed and finished, plus kernel messages, disk health and network speed of the PCs that failed. The files open in Notepad and are never sent over the internet.</p>
+</section>
+
+<section id="usb">
+  <h2>Creating and renewing the drive</h2>
+  <p><code>LabClone-USB.exe</code> downloads the latest files and writes the drive. If you plug in a drive it made before, it checks the drive and rewrites only the files that changed, without erasing it.</p>
+  <div class="shots two">
+    <figure><a href="../img/usb-work-en.png"><img src="../img/usb-work-en.png" width="776" height="618" alt="Creating the drive" loading=lazy></a><figcaption>Creating the drive</figcaption></figure>
+    <figure><a href="../img/usb-made-en.png"><img src="../img/usb-made-en.png" width="776" height="618" alt="The page for a drive that already has LabClone" loading=lazy></a><figcaption>The page for a drive that already has LabClone</figcaption></figure>
+  </div>
+</section>
+
+<section class="band">
+  <h2>More detail</h2>
+  <p>Inputs, defaults, refusals, how results are judged and what was tested are in the <a href="features.html">feature specification</a>. Step-by-step instructions are in the <a href="manual.html">manual</a>.</p>
+  <p class="go"><a class="button" href="download.html">Download the trial</a></p>
+</section>
+
+</main>
+<footer><div>
+  <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a> <a href="license.html">Licence agreement</a> <a href="notice.html">Open source notice</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+  <p>Copyright © 2026 Seokhyeon Im (Chunwol). LabClone is not affiliated with Clonezilla, Microsoft or HP.</p>
+</div></footer>
+</body>
+</html>

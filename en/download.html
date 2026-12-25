@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download - LabClone</title>
+<meta name="description" content="Get the product with its 7-day trial. Nothing to apply for.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Download - LabClone">
+<meta property="og:description" content="Get the product with its 7-day trial. Nothing to apply for.">
+<meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
+<link rel="canonical" href="https://chunwol.github.io/labclone/en/download.html">
+<link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/download.html">
+<link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/download.html">
+<link rel="icon" href="../labclone.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="download.html#main">Skip to content</a>
+<header>
+  <a class="logo" href="./"><img src="../labclone.png" width="28" height="28" alt="">LabClone</a>
+  <nav aria-label="Main"><a href="tour.html">Features</a> <a href="download.html" aria-current=page>Download</a> <a href="buy.html">Buy</a> <a href="qna.html">Q&amp;A</a> <a href="manual.html">Manual</a></nav>
+  <a href="../download.html" lang="ko">한국어</a>
+</header>
+<main id="main" class="home sub">
+<h1>Download</h1>
+<p class="lead">The trial and the purchased product are the same file. On the first page, press <b>Start the trial</b> or enter your key.</p>
+<p class="go"><a class="button big" href="https://github.com/Chunwol/labclone/releases/latest/download/LabClone-USB.exe">LabClone-USB.exe download</a> <span class="soft">1.0.0, 2026-12-25, 148KB, Windows 10 or 11</span></p>
+
+<section class="split">
+  <div>
+    <h2>Getting started</h2>
+    <ol>
+      <li>Put the file in an empty folder and run it. If Windows shows <q>Windows protected your PC</q>, choose <q>More info</q>, then <q>Run anyway</q>. It appears because the program is not code-signed.</li>
+      <li>Press <b>Start the trial</b>, or enter your key if you bought one.</li>
+      <li>Choose the USB drive and the tools. <strong>A drive without LabClone is erased completely.</strong></li>
+      <li>When it is ready, plug it into a PC and start from it. Right after turning the PC on, press <kbd>F9</kbd> on HP or <kbd>F12</kbd> on Dell and Lenovo PCs.</li>
+    </ol>
+    <p>The <a href="manual.html#starting-a-pc-from-the-drive">manual</a> takes it from there.</p>
+  </div>
+  <figure><a href="../img/usb-key-en.png"><img src="../img/usb-key-en.png" width="776" height="618" alt="The first page, where you enter a key or start the trial" loading=lazy></a><figcaption>The first page, where you enter a key or start the trial</figcaption></figure>
+</section>
+
+<section>
+  <h2>Requirements</h2>
+  <table class="facts">
+    <tr><th scope="row">PC that creates the drive</th><td>Windows 10 or 11, administrator rights, internet</td></tr>
+    <tr><th scope="row">Free space</th><td>1 GB for the basic set, 27 GB for all tools</td></tr>
+    <tr><th scope="row">USB</th><td>2 GB for the basic set, 16 GB for everything</td></tr>
+    <tr><th scope="row">PCs to clone</th><td>64-bit PCs, UEFI or legacy BIOS. Deployment needs a wired network</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>What the program downloads</h2>
+  <p>Only what you choose. Downloaded files are used again for the next drive.</p>
+  <table class="facts">
+    <tr><th scope="row">Disk cloning and PC check</th><td>0.7 GB from GitHub and NCHC. Always included</td></tr>
+    <tr><th scope="row">Windows PE</th><td>4.6 GB from hirensbootcd.org and 0.06 GB of Korean files from Microsoft</td></tr>
+    <tr><th scope="row">SystemRescue</th><td>1.5 GB from system-rescue.org</td></tr>
+    <tr><th scope="row">HP, Dell and Lenovo tools</th><td>0.14 GB in all from the three manufacturers</td></tr>
+    <tr><th scope="row">Windows 11 Education setup</th><td>6.4 GB from Microsoft. Korean edition</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Verify the file</h2>
+  <p>Open PowerShell in the download folder and run this. The file is intact if the value matches.</p>
+  <pre><code>Get-FileHash LabClone-USB.exe</code></pre>
+  <p class="hash">f0c9a97ed650770993a73e4b09cb13476ec6ecada98ef29ce2f5849cce705b75</p>
+  <p class="soft"><a href="https://github.com/Chunwol/labclone/releases/latest/download/SHA256SUMS.txt">SHA256 of all release files</a></p>
+</section>
+
+<section>
+  <h2>Version history</h2>
+  <h3>1.0.0 <span class="soft">2026-12-25</span></h3>
+  <p>The first version. It was tested on virtual PCs and not yet on real classroom PCs, so try it on one or two PCs first. The <a href="features.html#14-test-status">feature specification</a> lists what was tested.</p>
+  <p class="soft"><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">Source code of the included GPL and LGPL programs</a> (489MB)</p>
+</section>
+
+</main>
+<footer><div>
+  <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a> <a href="license.html">Licence agreement</a> <a href="notice.html">Open source notice</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+  <p>Copyright © 2026 Seokhyeon Im (Chunwol). LabClone is not affiliated with Clonezilla, Microsoft or HP.</p>
+</div></footer>
+</body>
+</html>

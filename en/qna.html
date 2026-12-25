@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q&amp;A - LabClone</title>
+<meta name="description" content="Answers about the trial, deployment, activation and renewal.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Q&amp;A - LabClone">
+<meta property="og:description" content="Answers about the trial, deployment, activation and renewal.">
+<meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
+<link rel="canonical" href="https://chunwol.github.io/labclone/en/qna.html">
+<link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/qna.html">
+<link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/qna.html">
+<link rel="icon" href="../labclone.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="qna.html#main">Skip to content</a>
+<header>
+  <a class="logo" href="./"><img src="../labclone.png" width="28" height="28" alt="">LabClone</a>
+  <nav aria-label="Main"><a href="tour.html">Features</a> <a href="download.html">Download</a> <a href="buy.html">Buy</a> <a href="qna.html" aria-current=page>Q&amp;A</a> <a href="manual.html">Manual</a></nav>
+  <a href="../qna.html" lang="ko">한국어</a>
+</header>
+<main id="main" class="home sub">
+<h1>Q&amp;A</h1>
+<p class="lead">If you cannot find your answer, ask at the bottom of this page.</p>
+<p class="find" hidden><label for="find">Search</label> <input id="find" type="search" autocomplete="off"> <output for="find"></output></p>
+<div class="qna">
+<section>
+<h2>Getting started</h2>
+<details id="how-do-i-start-the-trial"><summary>How do I start the trial?</summary><div><p>Get <code>LabClone-USB.exe</code> from the <a href="download.html">download page</a>, run it and press <code>Start the trial</code>. There is no account and nothing to apply for. You get every feature for 7 days. Only deployment is limited, to 2 PCs at a time.</p></div></details>
+<details id="when-do-the-7-days-begin"><summary>When do the 7 days begin?</summary><div><p>A drive works for 7 days from when it was created or renewed. On each PC, you can create or renew trial drives for 7 days from the first trial. If you need longer, <a href="mailto:chunwol@kakao.com">write to us</a>.</p></div></details>
+<details id="windows-says-windows-protected-your-pc-is-that-all-right"><summary>Windows says <code>Windows protected your PC</code>. Is that all right?</summary><div><p>This appears for programs that are not code-signed. Choose <code>More info</code>, then <code>Run anyway</code>. To make sure the file was not altered, compare it with the SHA256 value on the <a href="download.html">download page</a>.</p></div></details>
+<details id="what-usb-drive-do-i-need"><summary>What USB drive do I need?</summary><div><p>2 GB for the basic set, 16 GB for everything. We recommend USB 3.0 or later. A drive without LabClone is erased completely.</p></div></details>
+<details id="does-it-work-without-internet"><summary>Does it work without internet?</summary><div><p>You need internet only to create or renew the drive. PCs started from it can clone, deploy, run tests and install Windows 11 offline.</p></div></details>
+<details id="is-it-available-in-english"><summary>Is it available in English?</summary><div><p>The USB maker and all documents are in English. The boot menu, the screens on the drive and Windows PE are in Korean only, and Windows 11 setup is the Korean edition. The <a href="features.html">feature specification</a> gives a translation of the labels.</p></div></details>
+<details id="can-i-create-the-drive-on-a-mac-or-linux"><summary>Can I create the drive on a Mac or Linux?</summary><div><p>The USB maker runs only on Windows 10 and 11. The finished drive starts any 64-bit PC, whatever system is installed on it. Macs with Apple chips cannot start from it.</p></div></details>
+<details id="has-it-been-tested-in-real-classrooms"><summary>Has it been tested in real classrooms?</summary><div><p>Version 1.0.0 was tested on virtual PCs. It has not been tested on real classroom PCs yet, so try it on one or two first. The <a href="features.html#14-test-status">feature specification</a> lists each test.</p></div></details>
+</section>
+<section>
+<h2>Cloning and deployment</h2>
+<details id="can-i-clone-one-source-to-100-pcs-at-once"><summary>Can I clone one source to 100 PCs at once?</summary><div><p>A purchased key has no limit unless a number was agreed. PCs pass the contents on to each other, so it does not slow down in proportion. When starting from the network, each PC downloads 0.44 GB from the server, so turning on 20 to 30 at a time is faster.</p>
+<p>Sending real disk contents was tested with two PCs. For 100, only the reports and orders between server and PCs were tested, with simulated PCs. Start with one classroom and go on from there.</p></div></details>
+<details id="how-long-does-it-take"><summary>How long does it take?</summary><div><p>Sending a 64 GB Windows 11 disk to two virtual PCs at once took 7 minutes 15 seconds. The real time depends on the space in use, the network and the speed of the receiving disks.</p></div></details>
+<details id="can-i-clone-to-a-smaller-disk"><summary>Can I clone to a smaller disk?</summary><div><p>Yes, if the contents fit. For example, if 10 GB of a 64 GB disk is in use, it fits on a 16 GB disk. Nothing is written to the source. NTFS and ext2 to ext4 partitions can be shrunk; see the <a href="features.html#13-limits">limits</a> for what cannot.</p></div></details>
+<details id="if-one-pc-fails-do-i-have-to-start-again"><summary>If one PC fails, do I have to start again?</summary><div><p>No. The others go on, and the failed PC tries up to three times by itself. If that does not help, you see the reason and a button to try again. The server keeps running.</p></div></details>
+<details id="what-about-pcs-that-cannot-start-from-the-network"><summary>What about PCs that cannot start from the network?</summary><div><p>Start such a PC from another LabClone drive and choose <code>배포 받기</code> (Receive a deployment). It joins the same list. Also check that <code>Network (PXE) Boot</code> is on in the BIOS.</p></div></details>
+<details id="do-i-have-to-turn-off-secure-boot"><summary>Do I have to turn off Secure Boot?</summary><div><p>Not for cloning, deployment, Windows PE, HP diagnostics or Windows 11 setup. Only SystemRescue and Memtest86+ need it off.</p></div></details>
+<details id="can-i-use-it-on-our-organisations-network"><summary>Can I use it on our organisation's network?</summary><div><p>By default PCs use the addresses given by your existing router or server, so other PCs are not affected. Let this PC assign addresses only on a switch that is not connected to any other network.</p>
+<p>Deployment uses a lot of bandwidth, so do it outside class hours. Other PCs that happen to start from the network may appear in the list, so check which PCs are selected before you start. With a PC list, only listed PCs are selected.</p></div></details>
+<details id="does-it-work-over-wi-fi-or-on-laptops"><summary>Does it work over Wi-Fi or on laptops?</summary><div><p>Deployment needs a wired network. For a laptop without a network port, start it from the drive and restore an image.</p></div></details>
+<details id="can-pcs-with-bitlocker-be-cloned"><summary>Can PCs with BitLocker be cloned?</summary><div><p>Yes, but the whole disk is copied, which takes long, and it cannot be shrunk or given a PC setup. It is better to turn BitLocker off on the source first.</p></div></details>
+<details id="what-about-linux-pcs"><summary>What about Linux PCs?</summary><div><p>Only used space is copied for ext2 to ext4, XFS, Btrfs and F2FS; other file systems are copied in full. Setting the name and IP address afterwards works only on Windows.</p></div></details>
+</section>
+<section>
+<h2>Cloned PCs</h2>
+<details id="how-are-pc-names-and-ip-addresses-set"><summary>How are PC names and IP addresses set?</summary><div><p>Put a list of MAC addresses, IP addresses and PC names on the drive as Excel, CSV or JSON. When the cloned Windows starts for the first time, it finds its MAC address and applies the settings. See the <a href="features.html#101-pc-list">format</a> and an <a href="../examples/pc-list.example.json">example</a>.</p></div></details>
+<details id="what-about-windows-and-office-activation"><summary>What about Windows and Office activation?</summary><div><p>Write your organisation's volume licence keys in <code>keys.env</code>. Each cloned PC installs the keys and tries to activate. LabClone includes no keys and does not bypass activation. Activation with real volume keys has not been verified yet.</p></div></details>
+<details id="do-i-need-a-new-sid"><summary>Do I need a new SID?</summary><div><p>Usually not. Turn on the option only if a domain or management server tells PCs apart by SID. The first start then takes a few minutes longer.</p></div></details>
+<details id="does-anything-of-labclone-stay-on-cloned-pcs"><summary>Does anything of LabClone stay on cloned PCs?</summary><div><p>The settings and the scheduled task used at the first start delete themselves. Only the log <code>C:\Windows\Logs\labclone.log</code> stays.</p></div></details>
+</section>
+<section>
+<h2>Faults and recovery</h2>
+<details id="what-if-i-choose-the-wrong-disk"><summary>What if I choose the wrong disk?</summary><div><p>Data erased by cloning or deployment cannot be brought back. That is why the model, size and serial number of the disk are shown and you are asked once more before starting. Back up important data first.</p></div></details>
+<details id="cloning-keeps-failing-where-do-i-find-the-cause"><summary>Cloning keeps failing. Where do I find the cause?</summary><div><p>The screen shows the reason and what to do, and details are in the <code>logs</code> folder on the drive. The <a href="manual.html#finding-the-cause">manual</a> lists what to look for. If disk write errors keep coming back, run the PC check on that PC.</p></div></details>
+<details id="can-the-pc-check-prove-that-a-pc-is-broken"><summary>Can the PC check prove that a PC is broken?</summary><div><p>An error is good evidence of a fault. A clean result does not guarantee that there is none. Memory used by the running system cannot be tested, so if you suspect memory, run Memtest86+ from the boot menu overnight.</p></div></details>
+<details id="does-it-work-on-pcs-that-are-not-made-by-hp"><summary>Does it work on PCs that are not made by HP?</summary><div><p>Cloning, deployment, the PC check and Windows PE work on any make. The boot menu has the diagnostics of HP and Lenovo; Dell PCs have theirs built in, under <code>F12</code> after turning on. The <a href="features.html#84-pc-maker-tools-f21">PC maker tools</a>, which copy BIOS settings to other PCs, support business models from HP, Dell and Lenovo. They have not been verified on real PCs yet.</p></div></details>
+</section>
+<section>
+<h2>Buying and renewing</h2>
+<details id="how-much-does-it-cost"><summary>How much does it cost?</summary><div><p><a href="mailto:chunwol@kakao.com">Email us</a> the name of your organisation, the number of PCs and the period you want, and we will reply with the price.</p></div></details>
+<details id="do-i-need-a-key-for-every-drive"><summary>Do I need a key for every drive?</summary><div><p>No. Each organisation has one key and can create as many drives as it needs for its own use. Keys and drives may not be lent to other organisations.</p></div></details>
+<details id="does-the-drive-stop-working-after-a-year"><summary>Does the drive stop working after a year?</summary><div><p>You cannot start new clones, images or deployments. Restoring images, the PC check, the text menu and the rescue tools keep working. Plug the drive into a Windows PC and renew it for another year. There is no need to erase it.</p></div></details>
+<details id="how-do-i-get-new-versions"><summary>How do I get new versions?</summary><div><p>Plug in your drive and run <code>LabClone-USB.exe</code>. If there is a new version, it offers <code>Update and renew</code> and downloads only what changed.</p></div></details>
+<details id="i-lost-my-key"><summary>I lost my key.</summary><div><p><a href="mailto:chunwol@kakao.com">Write to us</a> from the email address you used when buying. Do not post keys here or on GitHub.</p></div></details>
+</section>
+<section>
+<h2>Security and licences</h2>
+<details id="what-does-the-program-send-over-the-internet"><summary>What does the program send over the internet?</summary><div><p>It only downloads files and sends nothing about the PC or its user. Your key is not sent as it is; it is looked up by its hash. Logs stay on the drive.</p></div></details>
+<details id="is-it-safe-to-keep-product-keys-on-the-drive"><summary>Is it safe to keep product keys on the drive?</summary><div><p><code>keys.env</code> holds them as plain text, so do not lose the drive. During a deployment they also travel over the network without encryption, so use a network you trust. The settings placed on a cloned PC are deleted after activation.</p></div></details>
+<details id="how-is-it-different-from-clonezilla"><summary>How is it different from Clonezilla?</summary><div><p>The official <a href="https://clonezilla.org">Clonezilla</a> does all reading and writing. It is free, and you can use it as it is from the text menu on the drive. LabClone adds graphical screens in Korean, deployment that shows the state of each PC and tries again, shrinking to smaller disks, setting names and IP addresses after cloning, the PC check, and the program that creates and renews the drive.</p></div></details>
+<details id="is-the-source-code-public"><summary>Is the source code public?</summary><div><p>The parts made for LabClone are not. The source code of the included GPL and LGPL programs is on the <a href="download.html">download page</a> for anyone, and they are listed in the <a href="notice.html">open source notice</a>.</p></div></details>
+</section>
+</div>
+
+<section id="ask">
+  <h2>Ask a question</h2>
+  <p>Questions and answers on GitHub are public and listed on this page. <strong>Do not post licence keys, product keys, names, contact details or IP addresses.</strong> For purchases and anything about your organisation, use email.</p>
+  <p class="go"><a class="button" href="https://github.com/Chunwol/labclone/issues/new?template=question_en.yml">Ask on GitHub</a> <a class="button quiet" href="mailto:chunwol@kakao.com?subject=LabClone%20question">Ask by email</a></p>
+  <h3>Public questions</h3>
+  <ul id="public" hidden></ul>
+  <p id="public-state"><a href="https://github.com/Chunwol/labclone/issues?q=label%3Aquestion">See public questions on GitHub</a></p>
+</section>
+<script src="../qna.js" type="module"></script>
+
+</main>
+<footer><div>
+  <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a> <a href="license.html">Licence agreement</a> <a href="notice.html">Open source notice</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL source code</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+  <p>Copyright © 2026 Seokhyeon Im (Chunwol). LabClone is not affiliated with Clonezilla, Microsoft or HP.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기능 - 랩클론</title>
+<meta name="description" content="여러 PC 배포, 디스크 복제, 이미지, PC 검사, 복구 도구의 실제 화면을 봅니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="기능 - 랩클론">
+<meta property="og:description" content="여러 PC 배포, 디스크 복제, 이미지, PC 검사, 복구 도구의 실제 화면을 봅니다.">
+<meta property="og:image" content="https://chunwol.github.io/labclone/img/deploy-run.png">
+<link rel="canonical" href="https://chunwol.github.io/labclone/tour.html">
+<link rel="alternate" hreflang="ko" href="https://chunwol.github.io/labclone/tour.html">
+<link rel="alternate" hreflang="en" href="https://chunwol.github.io/labclone/en/tour.html">
+<link rel="icon" href="labclone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="tour.html#main">본문으로</a>
+<header>
+  <a class="logo" href="./"><img src="labclone.png" width="28" height="28" alt="">랩클론</a>
+  <nav aria-label="주 메뉴"><a href="tour.html" aria-current=page>기능</a> <a href="download.html">내려받기</a> <a href="buy.html">구입</a> <a href="qna.html">Q&amp;A</a> <a href="manual.html">사용설명서</a></nav>
+  <a href="en/tour.html" lang="en">English</a>
+</header>
+<main id="main" class="home sub">
+<h1>기능</h1>
+<p class="lead">USB 하나로 복제, 배포, PC 설정, 고장 검사, 복구를 합니다. 화면은 모두 실제 프로그램에서 찍었고, 배포 화면에 나온 PC는 예시입니다.</p>
+<nav class="jump" aria-label="이 페이지의 내용"><a href="#deploy">배포</a> <a href="#setup">PC 설정</a> <a href="#image">이미지</a> <a href="#clone">디스크 복제</a> <a href="#check">PC 검사</a> <a href="#rescue">복구 도구</a> <a href="#log">기록</a> <a href="#usb">USB 만들기</a></nav>
+
+<section id="deploy">
+  <h2>여러 PC에 배포</h2>
+  <p>원본 PC 한 대를 USB로 켜고 나머지는 랜으로 켭니다. USB는 한 개면 됩니다. 켜진 PC가 목록에 나오면 받을 PC를 확인하고 시작합니다.</p>
+  <div class="shots two">
+    <figure><a href="img/deploy-ready.png"><img src="img/deploy-ready.png" width="1280" height="960" alt="받을 PC를 고르는 화면. PC마다 이름, IP, 디스크가 나온다" loading=lazy></a><figcaption>받을 PC를 고르는 화면. PC마다 이름, IP, 디스크가 나온다</figcaption></figure>
+    <figure><a href="img/deploy-run.png"><img src="img/deploy-run.png" width="1280" height="960" alt="전송 화면. PC마다 진행률과 상태가 나온다" loading=lazy></a><figcaption>전송 화면. PC마다 진행률과 상태가 나온다</figcaption></figure>
+  </div>
+  <dl>
+    <dt>대수</dt><dd>구입한 키는 따로 정하지 않으면 제한이 없습니다. 받은 PC가 다른 PC에 나눠 주므로 대수만큼 느려지지 않습니다.</dd>
+    <dt>실패한 PC</dt><dd>스스로 세 번까지 시도하고, 다른 PC는 계속 받습니다. 받다가 꺼진 PC는 다시 켜면 처음부터 받습니다.</dd>
+    <dt>작은 디스크</dt><dd>원본보다 작아도 내용이 들어가면 줄여서 보냅니다. 큰 디스크에서는 Windows 공간을 늘립니다.</dd>
+    <dt>Secure Boot</dt><dd>켠 채로 랜 부팅합니다.</dd>
+  </dl>
+  <figure><a href="img/deploy-small.png"><img src="img/deploy-small.png" width="1280" height="960" alt="원본보다 작은 디스크가 있는 PC가 연결된 화면" loading=lazy></a><figcaption>원본보다 작은 디스크가 있는 PC가 연결된 화면</figcaption></figure>
+</section>
+
+<section id="setup">
+  <h2>복제한 뒤 PC 설정</h2>
+  <p>복제한 PC가 처음 켜질 때 저절로 하는 일입니다. PC마다 돌아다니며 바꾸지 않아도 됩니다.</p>
+  <dl>
+    <dt>이름과 IP</dt><dd>PC 목록에서 자기 MAC을 찾아 이름, IP, 서브넷, 게이트웨이, DNS를 바꿉니다. 목록은 엑셀, CSV, JSON으로 만듭니다.</dd>
+    <dt>정품 인증</dt><dd>학교의 볼륨 라이선스 키를 넣어 두면 Windows와 Office에 키를 넣고 인증을 시도합니다. 키는 들어 있지 않습니다.</dd>
+    <dt>고유값(SID)</dt><dd>필요하면 Sysprep으로 새로 만듭니다.</dd>
+    <dt>추가 작업</dt><dd>직접 쓴 PowerShell 스크립트를 이어서 실행할 수 있습니다.</dd>
+  </dl>
+</section>
+
+<section id="image">
+  <h2>이미지로 보관하고 다시 쓰기</h2>
+  <p>잘 맞춰 둔 PC를 파일로 저장해 두면 원본 PC 없이도 복원하거나 배포합니다. 외장 디스크, 공유 폴더(SMB), NFS, SSH에 저장합니다. 이미지는 공식 Clonezilla와 형식이 같습니다.</p>
+  <div class="shots two">
+    <figure><a href="img/save.png"><img src="img/save.png" width="1280" height="960" alt="이미지로 저장하는 화면" loading=lazy></a><figcaption>이미지로 저장하는 화면</figcaption></figure>
+    <figure><a href="img/restore.png"><img src="img/restore.png" width="1280" height="960" alt="이미지에서 복원하는 화면" loading=lazy></a><figcaption>이미지에서 복원하는 화면</figcaption></figure>
+  </div>
+</section>
+
+<section id="clone">
+  <h2>디스크 복제</h2>
+  <p>디스크 두 개를 한 PC에 연결해 옮깁니다. 하드디스크를 작은 SSD로 바꿀 때도 씁니다. 쓰는 부분만 복사하고, 지워질 디스크의 모델과 용량, S/N을 보여 준 뒤 한 번 더 묻습니다.</p>
+  <div class="shots two">
+    <figure><a href="img/disk.png"><img src="img/disk.png" width="1280" height="960" alt="원본과 대상을 고르는 화면" loading=lazy></a><figcaption>원본과 대상을 고르는 화면</figcaption></figure>
+    <figure><a href="img/disk-confirm.png"><img src="img/disk-confirm.png" width="1280" height="960" alt="지워질 디스크를 확인하는 창" loading=lazy></a><figcaption>지워질 디스크를 확인하는 창</figcaption></figure>
+  </div>
+</section>
+
+<section id="check">
+  <h2>PC 검사</h2>
+  <p>메모리, CPU, 디스크에 실제로 부하를 주고 읽어 보며 고장을 찾습니다. 빠르게는 10분 안팎, 꼼꼼하게는 1시간 반에 디스크 전체를 읽는 시간이 더 걸립니다. 디스크에는 쓰지 않으므로 자료가 있는 PC에도 씁니다.</p>
+  <div class="shots two">
+    <figure><a href="img/check.png"><img src="img/check.png" width="1280" height="960" alt="검사할 항목을 고르는 화면" loading=lazy></a><figcaption>검사할 항목을 고르는 화면</figcaption></figure>
+    <figure><a href="img/check-done.png"><img src="img/check-done.png" width="1280" height="960" alt="검사 결과 화면" loading=lazy></a><figcaption>검사 결과 화면</figcaption></figure>
+  </div>
+</section>
+
+<section id="rescue">
+  <h2>복구 도구</h2>
+  <p>USB를 만들 때 고른 도구가 부팅 메뉴에 들어갑니다. Windows PE와 Windows 11 설치는 한국어로 나옵니다.</p>
+  <div class="shots">
+    <figure><a href="img/boot-rescue.png"><img src="img/boot-rescue.png" width="1024" height="768" alt="부팅 메뉴의 복구 도구" loading=lazy></a><figcaption>부팅 메뉴의 복구 도구</figcaption></figure>
+    <figure><a href="img/vendor.png"><img src="img/vendor.png" width="561" height="484" alt="Windows PE의 제조사 도구 창" loading=lazy></a><figcaption>Windows PE의 제조사 도구 창</figcaption></figure>
+    <figure><a href="img/win11.png"><img src="img/win11.png" width="1024" height="768" alt="Windows 11 설치 화면" loading=lazy></a><figcaption>Windows 11 설치 화면</figcaption></figure>
+  </div>
+</section>
+
+<section id="log">
+  <h2>기록</h2>
+  <p>작업이 끝날 때마다 USB의 <code>logs</code> 폴더에 남습니다. 배포에서는 어느 PC가 몇 시에 시작하고 실패하고 끝났는지, 실패한 PC의 커널 기록과 디스크 상태, 랜 속도까지 저장합니다. 메모장으로 열어 볼 수 있고, 인터넷으로 보내지 않습니다.</p>
+</section>
+
+<section id="usb">
+  <h2>USB 만들기와 갱신</h2>
+  <p><code>LabClone-USB.exe</code>가 최신 파일을 받아 굽습니다. 이미 만든 USB를 꽂으면 지우지 않고 검사한 뒤 바뀐 파일만 새로 씁니다.</p>
+  <div class="shots two">
+    <figure><a href="img/usb-work.png"><img src="img/usb-work.png" width="776" height="618" alt="USB를 만드는 화면" loading=lazy></a><figcaption>USB를 만드는 화면</figcaption></figure>
+    <figure><a href="img/usb-made.png"><img src="img/usb-made.png" width="776" height="618" alt="이미 만든 USB를 꽂았을 때의 화면" loading=lazy></a><figcaption>이미 만든 USB를 꽂았을 때의 화면</figcaption></figure>
+  </div>
+</section>
+
+<section class="band">
+  <h2>더 자세히</h2>
+  <p>입력값과 기본값, 거절하는 경우, 판정 기준, 시험 결과는 <a href="features.html">기능명세서</a>에, 따라 하는 순서는 <a href="manual.html">사용설명서</a>에 있습니다.</p>
+  <p class="go"><a class="button" href="download.html">체험판 내려받기</a></p>
+</section>
+
+</main>
+<footer><div>
+  <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a> <a href="license.html">사용 계약</a> <a href="notice.html">오픈소스 고지</a> <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL 소스 내려받기</a> <a href="https://github.com/Chunwol/labclone">GitHub</a> <a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+  <p>Copyright © 2026 임석현 (Chunwol). 랩클론은 Clonezilla, Microsoft, HP와 관련이 없는 별도의 제품입니다.</p>
+</div></footer>
+</body>
+</html>

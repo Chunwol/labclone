@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 자주 묻는 질문 / Q&A
+    url: https://chunwol.github.io/labclone/qna.html
+    about: 이미 답한 질문이 있는지 먼저 찾아보십시오. / Check whether your question has been answered.
+  - name: 구입 문의 / Purchases
+    url: https://chunwol.github.io/labclone/buy.html
+    about: 메일로 받습니다. / By email.

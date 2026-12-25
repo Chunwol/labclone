@@ -1,0 +1,19 @@
+name: Question
+description: Ask about LabClone or report something that does not work. Visible to everyone.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: "**Do not post licence keys, product keys, names, contact details or IP addresses.** For purchases, write to chunwol@kakao.com."
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: If something does not work, tell us what you did and what the screen said.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and PC model
+      placeholder: "1.0.0, HP EliteDesk 800 G6"
