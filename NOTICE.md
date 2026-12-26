@@ -7,6 +7,12 @@
 | [GTK](https://www.gtk.org) | LGPL-2.0-or-later |
 | [stress-ng](https://github.com/ColinIanKing/stress-ng) | GPL-2.0-or-later |
 | [stressapptest](https://github.com/stressapptest/stressapptest) | Apache-2.0 |
+| [Mlucas](https://www.mersenneforum.org/mayer/README.html) | GPL-3.0 |
+| [OpenDCDiag](https://github.com/opendcdiag/opendcdiag) | [Apache-2.0](licenses/Apache-2.0.txt) |
+| [Memtest86+](https://www.memtest.org) | GPL-2.0 |
+| [memtest_vulkan](https://github.com/GpuZelenograd/memtest_vulkan) | [Zlib](licenses/memtest_vulkan.txt) |
+| [Mesa](https://www.mesa3d.org) | MIT |
+| [libevtx](https://github.com/libyal/libevtx) | LGPL-3.0-or-later |
 | [Firefox ESR](https://www.mozilla.org/firefox/enterprise/) | MPL-2.0 |
 | [X.Org](https://www.x.org) | MIT |
 | [evilwm](https://www.6809.org.uk/evilwm/) | AEWM |

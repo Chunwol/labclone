@@ -35,7 +35,7 @@
 <tbody>
 <tr>
 <td>Product</td>
-<td>LabClone 1.1.0</td>
+<td>LabClone 1.2.0</td>
 </tr>
 <tr>
 <td>Purpose</td>
@@ -51,7 +51,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>This document states what version 1.1.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
+<p>This document states what version 1.2.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
 <ul>
 <li><a href="#1-terms-and-parts">1. Terms and parts</a></li>
 <li><a href="#2-feature-list">2. Feature list</a></li>
@@ -400,6 +400,41 @@
 <li>The date is shown at the top left of the screen. After it, features marked "No" in <a href="#2-feature-list">section 2</a> cannot be started. Tasks already running are finished.</li>
 <li>The date is compared with the clock of the PC started from the drive. If a wrong clock blocks you, the message shows the date of that PC.</li>
 </ul>
+<h3 id="35-temperature-and-the-usb-drive">3.5 Temperature and the USB drive</h3>
+<ul>
+<li>Temperatures are shown during work that uses disks or the CPU for a long time. A deployment shows the temperature of each receiving PC, and the log keeps the highest one.</li>
+<li>From 8 °C below the limit, copying takes short rests. The closer to the limit, the longer the rests, and it returns to full speed when the part has cooled down. The sending PC and each receiving PC decide for themselves.</li>
+</ul>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NVMe SSD</td>
+<td>The value given by the disk, or 80 °C</td>
+</tr>
+<tr>
+<td>SATA SSD</td>
+<td>The value given by the disk, or 70 °C</td>
+</tr>
+<tr>
+<td>Hard disk</td>
+<td>60 °C</td>
+</tr>
+<tr>
+<td>CPU</td>
+<td>The value given by the CPU, or 95 °C</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>After starting from the USB drive, the program files are held in memory. If the drive gets hot and drops out, or is pulled out, cloning and deployment go on and the screen says that the drive is gone. Logs written in that time are not saved on the drive.</li>
+<li>A PC with less than 4 GB of memory may not be able to hold them. Leave the drive in until the work is done.</li>
+</ul>
 <h2 id="4-cloning-and-images">4. Cloning and images</h2>
 <h3 id="41-clone-a-disk-f01">4.1 Clone a disk (F01)</h3>
 <p>Copies a whole disk to another disk in the same PC, including the partition layout and boot information. The target can be started right away.</p>
@@ -608,7 +643,7 @@
 <h2 id="5-network-deployment">5. Network deployment</h2>
 <h3 id="51-deploy-to-many-pcs-f07">5.1 Deploy to many PCs (F07)</h3>
 <p>A PC started from the drive becomes the server and sends the same contents to many PCs started from the network.</p>
-<p><img src="../img/deploy.png?v=5f57b953" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
+<p><img src="../img/deploy.png?v=1d7383f4" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -630,8 +665,8 @@
 </tr>
 <tr>
 <td>IP addresses come from</td>
-<td>The router or server of this network / this PC</td>
-<td>This network</td>
+<td>Automatic / this PC / the router or server of this network</td>
+<td>Automatic</td>
 </tr>
 <tr>
 <td>PCs to start from the network</td>
@@ -655,15 +690,22 @@
 </tr>
 </tbody>
 </table></div>
-<p>If this PC assigns the addresses, the server becomes 192.168.77.1. Use this only on a switch that is not connected to any other network.</p>
+<p>IP addresses</p>
+<ul>
+<li>Automatic first asks whether something on the network hands out IP addresses (DHCP). If so, those addresses are used. If not, this PC hands them out. Schools with fixed IP addresses can leave it as it is.</li>
+<li>When this PC hands out addresses, the server is 192.168.77.1. If that address is taken, it tries 192.168.78.1 and so on until it finds a free one. This keeps clear of the fixed addresses of the school.</li>
+<li>Only PCs starting from the network get an address. Requests from other Windows PCs, phones and printers on the same LAN are not answered.</li>
+<li>If you choose this PC while something else already hands out addresses, the server does not start and tells you why.</li>
+</ul>
 <p>Steps</p>
 <ol>
 <li><strong>Prepare.</strong> The source is read and the network boot server starts.</li>
 <li><strong>Wait.</strong> PCs started from the network and PCs connected through <a href="#55-receive-a-deployment-f09">F09</a> appear in the list.</li>
-<li><strong>Send.</strong> The checked PCs receive the contents. Before sending, the <a href="#58-transfer-test-f22">transfer test</a> shows whether the network lets the data through.</li>
+<li><strong>Send.</strong> The checked PCs receive the contents. <code>전체 선택</code> checks every PC and <code>전체 해제</code> clears them. Before sending, the <a href="#58-transfer-test-f22">transfer test</a> shows whether the network lets the data through.</li>
 <li><strong>Set up and finish.</strong> Each PC applies the setup to its Windows and restarts or shuts down. <code>배포 끝내기</code> (End deployment) closes the server.</li>
 </ol>
-<p><img src="../img/deploy-run.png?v=5ee059b0" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
+<p><img src="../img/deploy-run.png?v=acb48dc3" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
+<p>While sending, the top of the screen shows overall progress, time left, data left, total speed, data received and the number of finished PCs. The time left follows the PC expected to finish last.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -798,7 +840,7 @@
 </table></div>
 <p>When a PC fails, the output of the official command, kernel messages, disk health (SMART), network speed and errors, temperature and hardware details are sent to the server and saved in <code>logs</code> under the PC's name. The state of the server at that time is saved too. The result file is rewritten whenever a PC changes state, so it survives if the server loses power.</p>
 <h3 id="53-pcs-with-different-disk-sizes">5.3 PCs with different disk sizes</h3>
-<p><img src="../img/deploy-small.png?v=0fd6299f" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
+<p><img src="../img/deploy-small.png?v=c2ffad72" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -823,7 +865,7 @@
 </table></div>
 <p>You cannot prepare again while a PC is receiving.</p>
 <h3 id="54-deploy-an-image-f08">5.4 Deploy an image (F08)</h3>
-<p><img src="../img/deploy-image.png?v=5b1b6dd4" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
+<p><img src="../img/deploy-image.png?v=40feb172" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
 <p>Deploys an image that holds one whole disk.</p>
 <ol>
 <li>A file as large as the original disk is created in the <code>labclone-disk</code> folder at the image location and the image is unpacked into it. Unused areas take up no space. 1.05 times the used space must be free.</li>
@@ -889,7 +931,7 @@
 </ul>
 <h3 id="58-transfer-test-f22">5.8 Transfer test (F22)</h3>
 <p>Exchanges data with the connected PCs before a deployment to find what the network blocks. Disks are neither read nor written. It takes about 20 seconds for two PCs and a few seconds more for each further PC.</p>
-<p><img src="../img/deploy-test.png?v=91ef4143" width="1280" height="960" alt="Transfer test" loading=lazy></p>
+<p><img src="../img/deploy-test.png?v=bd637d48" width="1280" height="960" alt="Transfer test" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -981,80 +1023,213 @@
 </ol>
 <p>If power is lost, it continues at the next start. If it has not finished after six starts, it gives up and logs the reason. Windows starts normally even if a step fails.</p>
 <h2 id="7-pc-check">7. PC check</h2>
-<p>F14. Tests memory, CPU and disks as chosen, one after another, and reports <code>정상</code> (good), <code>주의</code> (caution) or <code>고장 의심</code> (suspected fault). Nothing is written to the disks. At first everything is selected with the quick setting.</p>
-<p><img src="../img/check-done.png?v=4dbecbc9" width="1280" height="960" alt="Check results" loading=lazy></p>
+<p>F14. Tests the parts of a PC one after another and reports <code>정상</code> (good), <code>주의</code> (caution), <code>고장 의심</code> (suspected fault) or <code>검사 못 함</code> (could not test) for each part. It can check this PC only, or many PCs started over the network at once from the server. Nothing is written to the disks.</p>
+<h3 id="71-checking-this-pc">7.1 Checking this PC</h3>
+<p><img src="../img/check-form.png?v=b4f45d47" width="1280" height="960" alt="Check settings" loading=lazy></p>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Values</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parts</td>
+<td>Past fault records, network, disks (each one separately), memory, CPU, graphics, power, battery, mainboard and fans</td>
+<td>All</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>Quick / Normal / Thorough</td>
+<td>Quick</td>
+</tr>
+<tr>
+<td>Repeat</td>
+<td>Once / Repeat until stopped</td>
+<td>Once</td>
+</tr>
+<tr>
+<td><code>다시 시작해 메모리 전체 검사</code> (restart and test all memory)</td>
+<td>On / Off</td>
+<td>Off</td>
+</tr>
+</tbody>
+</table></div>
+<p>Time needed, disks not included</p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
 <th>Part</th>
-<th>Method</th>
 <th>Quick</th>
+<th>Normal</th>
 <th>Thorough</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Memory</td>
-<td>stressapptest fills free memory, reads it back and compares</td>
-<td>5 minutes</td>
-<td>1 hour</td>
+<td>4 minutes</td>
+<td>20 minutes</td>
+<td>2 hours</td>
 </tr>
 <tr>
 <td>CPU</td>
-<td>stress-ng loads every thread and checks the results</td>
-<td>3 minutes</td>
+<td>4 minutes</td>
+<td>20 minutes</td>
+<td>1 hour 30 minutes</td>
+</tr>
+<tr>
+<td>Graphics</td>
+<td>1 minute</td>
+<td>5 minutes</td>
 <td>30 minutes</td>
 </tr>
 <tr>
-<td>Disk</td>
-<td>Reads the health record (SMART), runs the disk's own test and reads the disk in 1 MB pieces</td>
-<td>Short self-test, 2,000 evenly spaced places</td>
-<td>Long self-test, whole disk</td>
+<td>Power</td>
+<td>1 minute</td>
+<td>5 minutes</td>
+<td>20 minutes</td>
+</tr>
+<tr>
+<td>The rest</td>
+<td>Under a minute</td>
+<td>Under a minute</td>
+<td>A little over 2 minutes</td>
 </tr>
 </tbody>
 </table></div>
-<p>How results are judged</p>
+<p>For disks, Quick reads 2,000 places, Normal 20,000 places and Thorough the whole disk, which takes hours on a large disk.</p>
+<ul>
+<li>The temperature of the CPU, disk, memory and graphics and the remaining time are shown during the check.</li>
+<li>If the PC switches off during a check, the next start from the USB drive tells you which part was being tested.</li>
+<li>With <code>다시 시작해 메모리 전체 검사</code> on, the PC restarts, tests all of its memory before any program is loaded, then comes back and continues with the rest. Quick uses 4 patterns, the others 17. It takes 1 to 5 minutes more.</li>
+<li>Repeat does not stop when a problem appears. It records the round in which it appeared. Run it overnight to find a fault that shows only now and then.</li>
+<li>After the check, <code>직접 확인</code> (check by hand) covers the screen (colours and dead pixels), keyboard, mouse, sound and USB ports. The answers go into the report.</li>
+</ul>
+<p><img src="../img/check-done.png?v=38bcc455" width="1280" height="960" alt="Check results" loading=lazy></p>
+<h3 id="72-methods-and-how-results-are-judged">7.2 Methods and how results are judged</h3>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
 <th>Part</th>
+<th>Method</th>
 <th>Suspected fault</th>
 <th>Caution</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td>Past fault records</td>
+<td>Looks in the system log of the Windows on the disk for hardware errors (WHEA), blue screens, sudden power loss and disk resets</td>
+<td>An uncorrected hardware error. Unreadable disk places. Repeated blue screens that point to the same part</td>
+<td>Corrected errors. The disk did not answer in time. Sudden power loss 3 times or more</td>
+</tr>
+<tr>
 <td>Memory</td>
-<td>A value read back differs. The memory controller has recorded errors</td>
-<td></td>
+<td>Fills, moves and compares free memory. 4 to 16 bit patterns. If chosen, restarts to test the part used by programs as well. Reads the same row repeatedly to see whether its neighbours change (rowhammer). Fills memory, waits and reads it again (Normal and Thorough)</td>
+<td>Any value differs. The memory controller has recorded errors</td>
+<td>Rowhammer changed a value. Less than 70% of the installed memory is usable. Running faster than its rating. 85 °C or more</td>
 </tr>
 <tr>
 <td>CPU</td>
+<td>Repeats matrix, compression and floating-point calculations and compares the results. Multiplies very large numbers on every core and compares them with known answers. Loads each core alone, then all together. Changes the load suddenly</td>
 <td>A wrong result or a stop under load. 100 °C or more</td>
-<td>95 °C or more. Slowed down because of heat</td>
+<td>95 °C or more. Slowed down because of heat. Below 70% of the base speed. One core over 25% slower than others of its kind. A 13th or 14th generation Intel CPU without the voltage fix</td>
 </tr>
 <tr>
-<td>Disk reading</td>
-<td>A place cannot be read. 20 or more places took over 0.5 seconds</td>
-<td>Up to 19 places took over 0.5 seconds</td>
+<td>Disk</td>
+<td>Health record (SMART), self-test, reading in 1 MB pieces, 4 KB response time. Reads unusually slow places a second time. Compares bad sectors and error counts before and after</td>
+<td>The disk predicts its failure. The self-test failed. Unreadable places. 20 or more places took over 0.5 seconds. Error counts rose during the check</td>
+<td>Reallocated sectors. Up to 19 slow places. Places that are slow both times. Cable transfer errors rose. An occasional very late answer. 90% of its life used. Time spent above its limit temperature. A slower link than it supports</td>
 </tr>
 <tr>
-<td>Disk health</td>
-<td>The disk predicts its failure. The self-test failed. Pending or uncorrectable sectors. NVMe critical warning, media errors or little spare area</td>
-<td>Reallocated sectors. Uncorrected read errors. Cable transfer errors. An SSD past 90% of its life</td>
+<td>Graphics</td>
+<td>Fills and reads graphics memory. Runs a 3D load</td>
+<td>A value differs. Graphics stopped under the 3D load</td>
+<td>95 °C or more</td>
 </tr>
 <tr>
-<td>All</td>
-<td>The kernel recorded a hardware error during the test</td>
-<td>The test could not be finished</td>
+<td>Network</td>
+<td>Link speed. Loss of 1.4 KB packets sent 50 times a second. Damaged frames and link drops</td>
+<td>5% or more lost. Damaged frames increased. The link dropped during the check</td>
+<td>0.5% or more lost. A gigabit card linked at 100 Mbps</td>
+</tr>
+<tr>
+<td>Power</td>
+<td>Loads CPU, memory, graphics and disk together and rests, over and over</td>
+<td>A wrong result, or the PC switches off</td>
+<td></td>
+</tr>
+<tr>
+<td>Battery</td>
+<td>Original and present capacity, charge cycles</td>
+<td>Below 40% of the original capacity</td>
+<td>Below 65% of the original capacity</td>
+</tr>
+<tr>
+<td>Mainboard and fans</td>
+<td>Fan speed, voltages, clock and its battery, link width and speed of slots, sound and USB devices, hardware errors left at start-up</td>
+<td>An uncorrected hardware error</td>
+<td>Errors the parts corrected themselves. No fan is turning. A voltage out of range. The clock went back to its start</td>
 </tr>
 </tbody>
 </table></div>
 <ul>
-<li>Reading stops after 100 unreadable places.</li>
-<li>Memory used by the running system (10% of free memory, at least 400 MB) is not tested. Use Memtest86+ in the boot menu for all of it.</li>
-<li>If a PC does not report temperature or SMART, that item is left out.</li>
+<li>Whatever part is being tested, the error records of the CPU, memory and PCIe devices are watched as well. Uncorrected errors count as a suspected fault, corrected ones as caution.</li>
+<li>Corrected errors are wrong values in the CPU cache or memory that were put right, and PCIe signals that arrived damaged and were sent again. The results are still correct, so a test that only reports pass or fail does not show them.</li>
+<li>The tools are stressapptest and stress-ng (memory, load), OpenDCDiag and Mlucas (CPU calculations), memtest_vulkan (graphics memory) and smartctl (disks). Their original output is in the report.</li>
+<li>Reading stops after 100 unreadable places on a disk.</li>
+<li>Windows on a cloned PC also holds the records of the source PC, so only records made under the present PC name are used.</li>
 <li>Manufacturer, model, serial number, CPU, BIOS and memory modules are saved with the result.</li>
+</ul>
+<h3 id="73-checking-many-pcs">7.3 Checking many PCs</h3>
+<p>Change <code>검사할 PC</code> (PC to check) to <code>랜으로 켠 여러 PC</code> (PCs started over the network). This PC becomes the server and PCs started over the network appear in a list. The network settings are the same as in <a href="#51-deploy-to-many-pcs-f07">5.1</a>. It cannot run at the same time as a deployment.</p>
+<p><img src="../img/check-fleet.png?v=fbf2f04b" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
+<ul>
+<li>Check one PC, several, or all of them with <code>전체 선택</code>. Parts, time and repeat are the same as for this PC.</li>
+<li>A PC started over the network first tests all of its memory with 4 patterns, so it appears in the list a little later. PCs with a legacy BIOS show a black screen meanwhile.</li>
+<li>You can start more PCs, or stop only the ones you choose, while others are being checked.</li>
+<li>Click a PC name for the details of that PC.</li>
+<li>The screen of each PC shows its name, progress and the result of each part. At the end the background turns green for good, brown for caution and orange for a suspected fault.</li>
+<li>A PC that switched off and came back during a check is shown as <code>검사하다 꺼짐</code>. One that has been silent for 60 seconds is shown as <code>연결 끊김</code>.</li>
+</ul>
+<h3 id="74-reports">7.4 Reports</h3>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>Report</th>
+<th>Place</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>This PC</td>
+<td><code>logs/&lt;date-time&gt;-check.html</code></td>
+<td>Result and reason for each part, PC details, temperatures, full output of the tools</td>
+</tr>
+<tr>
+<td>Many PCs, one each</td>
+<td><code>logs/&lt;date-time&gt;-check/&lt;PC name&gt;.html</code></td>
+<td>Same as above</td>
+</tr>
+<tr>
+<td>Many PCs, overall</td>
+<td><code>logs/&lt;date-time&gt;-check/index.html</code></td>
+<td>One table with the result and reason for every PC. A name leads to the report of that PC</td>
+</tr>
+</tbody>
+</table></div>
+<p>Reports are written again after each part, so results up to that point remain even if a PC switches off. They open in a web browser and can be printed.</p>
+<h3 id="75-what-cannot-be-tested">7.5 What cannot be tested</h3>
+<ul>
+<li>Memory used by the running system (4% of free memory, at least 400 MB). <code>다시 시작해 메모리 전체 검사</code> tests this part too.</li>
+<li>Graphics on a PC started from the USB drive. Graphics drivers are left off so that the screen works on every PC. Start with <code>고급 옵션</code> &gt; <code>화면이 이상할 때: 그래픽 드라이버 사용</code> in the boot menu, or start that PC over the network and use <a href="#73-checking-many-pcs">the check for many PCs</a>.</li>
+<li>NVIDIA and AMD graphics. Even over the network they need separate firmware and are shown as <code>검사 못 함</code>. Use the tool of the manufacturer in Windows.</li>
+<li>Transfer over wireless LAN. Only whether the card is recognised.</li>
+<li>If a PC does not report temperature or SMART, that item is left out.</li>
 </ul>
 <h2 id="8-boot-menu-and-rescue-tools">8. Boot menu and rescue tools</h2>
 <h3 id="81-boot-menu">8.1 Boot menu</h3>
@@ -1738,7 +1913,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.1.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.2.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>

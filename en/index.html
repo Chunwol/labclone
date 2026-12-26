@@ -57,7 +57,7 @@
       <p class="lead">You see the progress and state of every PC. One that fails tries twice more by itself, then shows the reason on its own screen and on the server. You can retry from either, and there is no need to restart the server or the other PCs.</p>
     </div>
     <div class="pair mat">
-      <figure><figcaption>Sending PC</figcaption><img class="shot" src="../img/deploy-run.png?v=5ee059b0" width="1280" height="960" alt="Deployment screen (example) with name, IP address, disk and progress of each PC" loading=lazy></figure>
+      <figure><figcaption>Sending PC</figcaption><img class="shot" src="../img/deploy-run.png?v=acb48dc3" width="1280" height="960" alt="Deployment screen (example) with name, IP address, disk and progress of each PC" loading=lazy></figure>
       <figure><figcaption>Receiving PC</figcaption><img class="shot" src="../img/pxe.png?v=7ba33a6e" width="1024" height="768" alt="Screen of a PC receiving over the network, with a gauge, the size left and the time left" loading=lazy></figure>
     </div>
     <table class="turns glass">
@@ -65,7 +65,7 @@
       <tbody>
         <tr><th scope="row">Connect</th><td data-l="Sending PC">Choose the disk or a saved image to send.</td><td data-l="Receiving PCs">Start from the network. No drive, no installation.</td></tr>
         <tr><th scope="row">Check</th><td data-l="Sending PC">Check the PCs in the list and the disks to be erased. With a PC list, only the PCs on it are ticked.</td><td data-l="Receiving PCs">Wait, showing their name and the disk to be erased.</td></tr>
-        <tr><th scope="row">Send</th><td data-l="Sending PC">Watch the progress and restart only a PC that failed.</td><td data-l="Receiving PCs">Pass the parts they have on to others. Disk sizes may differ.</td></tr>
+        <tr><th scope="row">Send</th><td data-l="Sending PC">Watch the overall and per-PC progress, time left and disk temperature. Restart only a PC that failed.</td><td data-l="Receiving PCs">Pass the parts they have on to others. Disk sizes may differ.</td></tr>
         <tr><th scope="row">Finish</th><td data-l="Sending PC">The drive keeps a log of when each PC finished.</td><td data-l="Receiving PCs">Windows starts and sets its name and IP address.</td></tr>
       </tbody>
     </table>
@@ -110,14 +110,14 @@
       <p class="lead">The boot menu has tools for testing and repair. They run from the drive; nothing is installed on the PC.</p>
     </div>
     <div class="mat shots">
-      <figure><img class="shot" src="../img/check-done.png?v=4dbecbc9" width="1280" height="960" alt="PC check results" loading=lazy><figcaption>PC check results</figcaption></figure>
+      <figure><img class="shot" src="../img/check-done.png?v=38bcc455" width="1280" height="960" alt="PC check results" loading=lazy><figcaption>PC check results</figcaption></figure>
       <figure><img class="shot" src="../img/pe.png?v=8cda05fa" width="1024" height="768" alt="Windows PE desktop in Korean" loading=lazy><figcaption>Windows PE</figcaption></figure>
       <figure><img class="shot" src="../img/boot-rescue.png?v=e809bb60" width="1024" height="768" alt="Rescue tools in the boot menu" loading=lazy><figcaption>Rescue tools in the boot menu</figcaption></figure>
     </div>
     <table class="turns wide-first glass">
       <thead><tr><th scope="col">When</th><th scope="col">Use</th></tr></thead>
       <tbody>
-        <tr><th scope="row">A PC keeps freezing or is slow</th><td><b>PC check</b> Tests memory, CPU and disks. The data on the disks is not touched.</td></tr>
+        <tr><th scope="row">A PC keeps freezing or is slow</th><td><b>PC check</b> Tests the CPU, memory, disks, graphics, network and battery one by one, on this PC or on many from the server PC. The data on the disks is not touched.</td></tr>
         <tr><th scope="row">Windows does not start</th><td><b>Windows PE</b> Backup, repair and partition tools of Hiren's BootCD PE.</td></tr>
         <tr><th scope="row">You need a failure code</th><td><b>HP and Lenovo diagnostics</b> The official tests start from the boot menu. Dell PCs have theirs built in.</td></tr>
         <tr><th scope="row">PCs need the same BIOS settings</th><td><b>PC maker tools</b> Save the settings of one PC and apply them to others of the same model. For business PCs from HP, Dell and Lenovo.</td></tr>
@@ -153,9 +153,9 @@
   </section>
 
   <section id="all">
-    <h2>All 35 features</h2>
+    <h2>All 36 features</h2>
     <p class="lead">Select a name for the actual screen and a description.</p>
-    <ul class="plan glass"><li><b>Deployment</b><ul><li><a href="tour.html#deploy">Deploy to many PCs</a></li><li><a href="tour.html#choose">Choosing the PCs</a></li><li><a href="tour.html#nettest">Transfer test</a></li><li><a href="tour.html#cast">Choosing how to send</a></li><li><a href="tour.html#netboot">Starting from the network</a></li><li><a href="tour.html#client">The screen of a receiving PC</a></li><li><a href="tour.html#retry">Retrying only the PC that failed</a></li><li><a href="tour.html#sizes">PCs with different disk sizes</a></li><li><a href="tour.html#deploy-image">Deploying a saved image</a></li><li><a href="tour.html#receive">PCs that cannot start from the network</a></li></ul></li><li><b>Cloning and images</b><ul><li><a href="tour.html#disk">Clone a disk</a></li><li><a href="tour.html#shrink">Fitting a smaller disk</a></li><li><a href="tour.html#part">Clone a partition</a></li><li><a href="tour.html#save">Save an image</a></li><li><a href="tour.html#restore">Restore an image</a></li><li><a href="tour.html#images">Manage images</a></li><li><a href="tour.html#direct">Clone directly to another PC</a></li></ul></li><li><b>Setup after cloning</b><ul><li><a href="tour.html#name-ip">PC name and IP address</a></li><li><a href="tour.html#pc-list">PC list and network</a></li><li><a href="tour.html#activate">Activation</a></li><li><a href="tour.html#drivers">Matching drivers</a></li><li><a href="tour.html#sid">New SID</a></li><li><a href="tour.html#script">Run your own script</a></li></ul></li><li><b>Checks and rescue</b><ul><li><a href="tour.html#check">PC check</a></li><li><a href="tour.html#pe">Windows PE</a></li><li><a href="tour.html#vendor">PC maker tools</a></li><li><a href="tour.html#diag">HP and Lenovo diagnostics</a></li><li><a href="tour.html#win11">Windows 11 Education setup</a></li><li><a href="tour.html#linux">SystemRescue, Memtest86+</a></li></ul></li><li><b>The USB drive</b><ul><li><a href="tour.html#make">Create the drive</a></li><li><a href="tour.html#renew">Check, update and renew</a></li><li><a href="tour.html#files">Add your own files</a></li></ul></li><li><b>Safety and logs</b><ul><li><a href="tour.html#protect">Guarding against the wrong disk</a></li><li><a href="tour.html#logs">Logs and finding the cause</a></li><li><a href="tour.html#privacy">Network use and security</a></li></ul></li></ul>
+    <ul class="plan glass"><li><b>Deployment</b><ul><li><a href="tour.html#deploy">Deploy to many PCs</a></li><li><a href="tour.html#choose">Choosing the PCs</a></li><li><a href="tour.html#nettest">Transfer test</a></li><li><a href="tour.html#cast">Choosing how to send</a></li><li><a href="tour.html#netboot">Starting from the network</a></li><li><a href="tour.html#client">The screen of a receiving PC</a></li><li><a href="tour.html#retry">Retrying only the PC that failed</a></li><li><a href="tour.html#sizes">PCs with different disk sizes</a></li><li><a href="tour.html#deploy-image">Deploying a saved image</a></li><li><a href="tour.html#receive">PCs that cannot start from the network</a></li></ul></li><li><b>Cloning and images</b><ul><li><a href="tour.html#disk">Clone a disk</a></li><li><a href="tour.html#shrink">Fitting a smaller disk</a></li><li><a href="tour.html#part">Clone a partition</a></li><li><a href="tour.html#save">Save an image</a></li><li><a href="tour.html#restore">Restore an image</a></li><li><a href="tour.html#images">Manage images</a></li><li><a href="tour.html#direct">Clone directly to another PC</a></li></ul></li><li><b>Setup after cloning</b><ul><li><a href="tour.html#name-ip">PC name and IP address</a></li><li><a href="tour.html#pc-list">PC list and network</a></li><li><a href="tour.html#activate">Activation</a></li><li><a href="tour.html#drivers">Matching drivers</a></li><li><a href="tour.html#sid">New SID</a></li><li><a href="tour.html#script">Run your own script</a></li></ul></li><li><b>Checks and rescue</b><ul><li><a href="tour.html#check">PC check</a></li><li><a href="tour.html#check-fleet">Checking many PCs at once</a></li><li><a href="tour.html#pe">Windows PE</a></li><li><a href="tour.html#vendor">PC maker tools</a></li><li><a href="tour.html#diag">HP and Lenovo diagnostics</a></li><li><a href="tour.html#win11">Windows 11 Education setup</a></li><li><a href="tour.html#linux">SystemRescue, Memtest86+</a></li></ul></li><li><b>The USB drive</b><ul><li><a href="tour.html#make">Create the drive</a></li><li><a href="tour.html#renew">Check, update and renew</a></li><li><a href="tour.html#files">Add your own files</a></li></ul></li><li><b>Safety and logs</b><ul><li><a href="tour.html#protect">Guarding against the wrong disk</a></li><li><a href="tour.html#logs">Logs and finding the cause</a></li><li><a href="tour.html#privacy">Network use and security</a></li></ul></li></ul>
   </section>
 
   <section>
@@ -173,7 +173,7 @@
 <p>Deployment uses a lot of bandwidth, so do it outside class hours. Other PCs that happen to start from the network may appear in the list, so check which PCs are selected before you start. With a PC list, only listed PCs are selected.</p></div></details>
 <details id="how-are-pc-names-and-ip-addresses-set"><summary><span>How are PC names and IP addresses set?</span></summary><div class="answer"><p>Put a list of MAC addresses, IP addresses and PC names on the drive as Excel, CSV or JSON. When the cloned Windows starts for the first time, it finds its MAC address and applies the settings. See the <a href="features.html#101-pc-list">format</a> and an <a href="../examples/pc-list.example.json">example</a>.</p></div></details>
 <details id="what-about-windows-and-office-activation"><summary><span>What about Windows and Office activation?</span></summary><div class="answer"><p>Write your organisation's volume licence keys in <code>keys.env</code>. Each cloned PC installs the keys and tries to activate. LabClone includes no keys and does not bypass activation.</p></div></details>
-<details id="how-much-does-it-cost"><summary><span>How much does it cost?</span></summary><div class="answer"><p><a href="mailto:chunwol@kakao.com">Email us</a> the name of your organisation, the number of PCs and the period you want, and we will reply with the price.</p></div></details></div>
+<details id="can-the-pc-check-prove-that-a-pc-is-broken"><summary><span>Can the PC check prove that a PC is broken?</span></summary><div class="answer"><p>An error is good evidence of a fault. A clean result does not guarantee that there is none. A fault that shows only now and then often needs Thorough and Repeat overnight. If you suspect memory, also turn on <code>다시 시작해 메모리 전체 검사</code> (restart and test all memory).</p></div></details></div>
     </div>
   </section>
 
@@ -189,7 +189,7 @@
       <a href="https://www.6809.org.uk/evilwm/">evilwm</a>,
       <a href="https://www.voidtools.com">Everything</a>,
       <a href="https://github.com/IBM/plex">IBM Plex Sans KR</a></p>
-    <p><a href="notice.html">Licence list</a>, <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.1.0-sources.tar">GPL and LGPL source code</a> (497MB)</p>
+    <p><a href="notice.html">Licence list</a>, <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.2.0-sources.tar">GPL and LGPL source code</a> (497MB)</p>
   </section>
 </main>
 <script src="../room.js?v=d4e0daab"></script>
@@ -199,7 +199,7 @@
   <p class="lead">Try it on two PCs first. If you like it, renew the same drive with the key you buy.</p>
   <div class="keys"><a class="button main" href="download.html">Download the trial</a><a class="button" href="buy.html">How to buy</a><a class="button" href="qna.html#ask">Ask a question</a></div>
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.1.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.2.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>

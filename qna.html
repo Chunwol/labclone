@@ -73,7 +73,10 @@
 <div class="list glass">
 <details id="디스크를-잘못-고르면-어떻게-되나요"><summary><span>디스크를 잘못 고르면 어떻게 되나요?</span></summary><div class="answer"><p>복제나 배포로 지운 자료는 되돌릴 수 없습니다. 그래서 시작하기 전에 지워질 디스크의 모델, 용량, S/N을 보여 주고 한 번 더 묻습니다. 중요한 자료는 미리 백업하세요.</p></div></details>
 <details id="복제가-자꾸-실패하는데-원인은-어디서-보나요"><summary><span>복제가 자꾸 실패하는데 원인은 어디서 보나요?</span></summary><div class="answer"><p>화면에 이유와 할 일이 나옵니다. 자세한 기록은 USB의 <code>logs</code> 폴더에 있고, 무엇을 찾아보면 되는지는 <a href="manual.html#원인-찾기">사용설명서</a>에 있습니다. 디스크 쓰기 오류가 반복되면 그 PC에서 <code>PC 검사</code>를 돌려 보세요.</p></div></details>
-<details id="pc-검사만으로-고장인지-알-수-있나요"><summary><span>PC 검사만으로 고장인지 알 수 있나요?</span></summary><div class="answer"><p>오류가 나오면 고장일 가능성이 큽니다. 반대로 정상이 나왔다고 멀쩡하다는 보장은 없습니다. 메모리는 돌아가고 있는 시스템이 쓰는 부분을 검사하지 못합니다. 메모리가 의심되면 부팅 메뉴의 Memtest86+를 하룻밤 돌려 보세요.</p></div></details>
+<details id="배포-중에-pc를-더-켜도-되나요"><summary><span>배포 중에 PC를 더 켜도 되나요?</span></summary><div class="answer"><p>네. 랜으로 켜거나 USB로 켜서 <code>배포 받기</code>를 고르면 서버의 <code>여러 PC에 배포</code> 화면에 나타납니다. 비트토렌트로 보내는 중이면 <code>받기 시작</code>을 눌러 바로 끼워 넣을 수 있습니다. 멀티캐스트나 브로드캐스트로 보내는 중이면 지금 보내는 것이 끝난 뒤에 받습니다.</p></div></details>
+<details id="여름에-여러-대를-돌리면-ssd가-뜨거워지는데-괜찮나요"><summary><span>여름에 여러 대를 돌리면 SSD가 뜨거워지는데 괜찮나요?</span></summary><div class="answer"><p>복사하는 동안 디스크와 CPU 온도가 화면에 나옵니다. 한계 온도에 가까워지면 그 PC만 쉬어 가며 복사하고, 식으면 원래 속도로 돌아갑니다. 서버 PC에 꽂은 USB가 도중에 끊겨도, 메모리가 4GB 이상이면 하던 배포는 계속됩니다.</p></div></details>
+<details id="pc-검사만으로-고장인지-알-수-있나요"><summary><span>PC 검사만으로 고장인지 알 수 있나요?</span></summary><div class="answer"><p>오류가 나오면 고장일 가능성이 큽니다. 반대로 정상이 나왔다고 멀쩡하다는 보장은 없습니다. 가끔 나는 고장은 <code>꼼꼼하게</code>와 <code>멈출 때까지 되풀이하기</code>로 하룻밤 돌려야 잡힐 때가 많습니다. 메모리가 의심되면 <code>다시 시작해 메모리 전체 검사</code>도 켜 보세요.</p></div></details>
+<details id="제조사-진단은-통과했는데-pc가-계속-이상합니다"><summary><span>제조사 진단은 통과했는데 PC가 계속 이상합니다</span></summary><div class="answer"><p>제조사 진단의 빠른 검사는 짧은 시간에 끝내려고 메모리와 디스크의 일부만 보는 경우가 있습니다. 먼저 제조사 진단에서 가장 긴 검사를 골라 보세요. 랩클론의 PC 검사는 통과와 실패 말고도 CPU, 메모리, PCIe 장치가 스스로 고친 오류, 여러 번 만에 겨우 읽히는 디스크 위치, Windows에 남은 지난 오류까지 보고 <code>주의</code>로 알려 줍니다.</p></div></details>
 <details id="hp가-아닌-pc에서도-되나요"><summary><span>HP가 아닌 PC에서도 되나요?</span></summary><div class="answer"><p>네. 복제, 배포, PC 검사, Windows PE는 제조사와 상관없습니다. 제조사 진단은 HP와 Lenovo 것이 부팅 메뉴에 있고, Dell은 전원을 켜고 <code>F12</code>를 누르면 PC에 든 진단이 나옵니다. BIOS 설정을 다른 PC에 복사하는 <a href="features.html#84-제조사-도구-f21">제조사 도구</a>는 HP, Dell, Lenovo 업무용 모델용입니다.</p></div></details>
 </div></section>
 <section>
@@ -81,7 +84,7 @@
 <div class="list glass">
 <details id="가격은-얼마인가요"><summary><span>가격은 얼마인가요?</span></summary><div class="answer"><p>기관 이름과 PC 대수, 쓰려는 기간을 <a href="mailto:chunwol@kakao.com">메일</a>로 보내 주시면 답장으로 알려 드립니다.</p></div></details>
 <details id="usb마다-키를-사야-하나요"><summary><span>USB마다 키를 사야 하나요?</span></summary><div class="answer"><p>아니요. 기관마다 키 하나면 되고, 그 키로 USB를 몇 개든 만들 수 있습니다. 키나 USB를 다른 기관에 빌려주는 건 안 됩니다.</p></div></details>
-<details id="1년이-지나면-usb를-못-쓰나요"><summary><span>1년이 지나면 USB를 못 쓰나요?</span></summary><div class="answer"><p>복제, 이미지 저장, 배포는 막힙니다. 이미지 복원, PC 검사, 복구 도구는 그대로 쓸 수 있습니다. USB를 Windows PC에 꽂고 프로그램에서 갱신하면 다시 1년을 씁니다. 지우고 새로 만들지 않아도 됩니다.</p></div></details>
+<details id="1년이-지나면-usb를-못-쓰나요"><summary><span>1년이 지나면 USB를 못 쓰나요?</span></summary><div class="answer"><p>복제, 이미지 저장, 배포, 여러 PC 검사는 막힙니다. 이미지 복원, 이 PC 검사, 복구 도구는 그대로 쓸 수 있습니다. USB를 Windows PC에 꽂고 프로그램에서 갱신하면 다시 1년을 씁니다. 지우고 새로 만들지 않아도 됩니다.</p></div></details>
 <details id="새-버전은-어떻게-받나요"><summary><span>새 버전은 어떻게 받나요?</span></summary><div class="answer"><p>쓰던 USB를 꽂고 <code>LabClone-USB.exe</code>를 실행하세요. 새 버전이 있으면 <code>업데이트하고 기한 갱신</code>이 나옵니다. 바뀐 파일만 받습니다.</p></div></details>
 <details id="키를-잃어버렸어요"><summary><span>키를 잃어버렸어요</span></summary><div class="answer"><p>구입할 때 쓴 메일 주소로 <a href="mailto:chunwol@kakao.com">문의</a>해 주세요. Q&amp;A나 GitHub에는 키를 적지 마세요.</p></div></details>
 </div></section>
@@ -110,7 +113,7 @@
   <p class="lead">체험판으로 PC 두 대에 먼저 써 보세요. 구입하시면 그 USB에 키만 넣고 계속 쓰면 됩니다.</p>
   <div class="keys"><a class="button main" href="download.html">체험판 내려받기</a><a class="button" href="buy.html">구입 안내</a><a class="button" href="qna.html#ask">문의하기</a></div>
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.1.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.2.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>
