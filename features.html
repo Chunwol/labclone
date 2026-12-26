@@ -35,7 +35,7 @@
 <tbody>
 <tr>
 <td>제품</td>
-<td>랩클론 (LabClone) 1.3.0</td>
+<td>랩클론 (LabClone) 1.4.0</td>
 </tr>
 <tr>
 <td>용도</td>
@@ -51,7 +51,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>이 문서는 1.3.0이 무엇을 하고, 어떤 값을 받고, 어떤 경우에 거절하거나 멈추는지 적는다. 따라 하는 순서는 <a href="manual.html">사용설명서</a>에 있다.</p>
+<p>이 문서는 1.4.0이 무엇을 하고, 어떤 값을 받고, 어떤 경우에 거절하거나 멈추는지 적는다. 따라 하는 순서는 <a href="manual.html">사용설명서</a>에 있다.</p>
 <ul>
 <li><a href="#1-용어와-구성">1. 용어와 구성</a></li>
 <li><a href="#2-기능-목록">2. 기능 목록</a></li>
@@ -281,6 +281,13 @@
 <td>해당 기능과 같음</td>
 </tr>
 <tr>
+<td>F24</td>
+<td><a href="#65-windows-파일-검사-f24">Windows 파일 검사와 복구</a></td>
+<td>F01, F04, F07의 옵션</td>
+<td>없음</td>
+<td>해당 기능과 같음</td>
+</tr>
+<tr>
 <td>F14</td>
 <td><a href="#7-pc-검사">PC 검사</a></td>
 <td><code>PC 검사</code></td>
@@ -356,7 +363,7 @@
 <li>USB로 켠 PC가 커널 오류로 멈추면, 그 USB로 다시 켰을 때 남은 기록을 <code>logs</code>에 옮기고 화면에 알린다. PC의 펌웨어가 기록을 보관해야 한다.</li>
 </ul>
 <h3 id="33-네트워크와-pc-목록-f15">3.3 네트워크와 PC 목록 (F15)</h3>
-<p><img src="img/settings.png?v=7a5d6b08" width="1280" height="960" alt="설정" loading=lazy></p>
+<p><img src="img/settings.png?v=fccd2797" width="1280" height="960" alt="설정" loading=lazy></p>
 <ul>
 <li>켤 때 USB 맨 위의 <code>pc-list.json</code>을 읽는다. 엑셀과 CSV는 <code>설정</code>에서 골라 읽는다. 형식은 <a href="#101-pc-목록">10.1</a>에 있다.</li>
 <li>목록에 이 PC의 MAC이 있으면 그 IP를 쓰고, 없으면 자동(DHCP)으로 받는다. <code>설정</code>에서 <code>PC 목록에서 찾기</code>, <code>자동으로 받기</code>, <code>직접 넣기</code> 가운데 고를 수 있다.</li>
@@ -438,7 +445,7 @@
 <h2 id="4-복제와-이미지">4. 복제와 이미지</h2>
 <h3 id="41-디스크-복제-f01">4.1 디스크 복제 (F01)</h3>
 <p>디스크 전체를 같은 PC에 연결한 다른 디스크로 옮긴다. 파티션 배치와 부팅 정보까지 옮기므로 대상 디스크로 바로 켤 수 있다.</p>
-<p><img src="img/disk.png?v=48794f42" width="1280" height="960" alt="디스크 복제" loading=lazy></p>
+<p><img src="img/disk.png?v=53fbf7b7" width="1280" height="960" alt="디스크 복제" loading=lazy></p>
 <p>디스크마다 모델, 용량, 연결 방식, S/N, 파티션 배치가 나온다. 막대에서 진한 부분이 실제로 쓰는 양이다.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -493,7 +500,7 @@
 <li>부팅 정보를 쓰고, PC 설정을 골랐으면 대상의 Windows에 넣는다.</li>
 </ol>
 <p>진행 화면에는 전체 진행률, 속도, 지금 파티션의 남은 시간이 나온다. 완료 화면에는 걸린 시간과 PC 설정을 넣었는지가 나온다.</p>
-<p><img src="img/disk-done.png?v=772de25b" width="1280" height="960" alt="복제 완료" loading=lazy></p>
+<p><img src="img/disk-done.png?v=0e0a8463" width="1280" height="960" alt="복제 완료" loading=lazy></p>
 <p>예외</p>
 <ul>
 <li>원본의 내용이 대상에 들어가지 않으면 시작할 수 없고 필요한 크기를 보여 준다.</li>
@@ -501,10 +508,10 @@
 <li>빠른 시작이나 정전으로 꺼진 Windows는 디스크와 레지스트리에 아직 반영되지 않은 기록을 먼저 합친 다음 PC 설정을 넣는다. 원본은 바꾸지 않는다.</li>
 </ul>
 <h3 id="42-파티션-복제-f02">4.2 파티션 복제 (F02)</h3>
-<p><img src="img/part.png?v=c97acd42" width="1280" height="960" alt="파티션 복제" loading=lazy></p>
+<p><img src="img/part.png?v=9dd4aa32" width="1280" height="960" alt="파티션 복제" loading=lazy></p>
 <p>파티션 하나를 다른 파티션으로 옮긴다. 대상 파티션은 미리 있어야 하고 원본과 크기가 같거나 커야 한다. 사용 중인 파티션으로는 옮길 수 없다. 파티션은 줄여서 옮기지 않고, PC 설정도 넣지 않는다. 원본 검사, 끝나면, 건너뛰기, 빈 공간 복사 옵션은 F01과 같다.</p>
 <h3 id="43-이미지로-저장-f03">4.3 이미지로 저장 (F03)</h3>
-<p><img src="img/save.png?v=83e6b9ed" width="1280" height="960" alt="이미지로 저장" loading=lazy></p>
+<p><img src="img/save.png?v=365a8fa6" width="1280" height="960" alt="이미지로 저장" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -563,7 +570,7 @@
 <li>암호를 건 이미지는 gocryptfs로 암호화한다. 복원, 배포, 검사할 때 <code>암호 넣기</code>를 눌러 한 번 열고, 저장 위치의 연결을 끊거나 PC를 끄면 다시 잠긴다. 암호를 잊으면 열 방법이 없다.</li>
 </ul>
 <h3 id="44-이미지에서-복원-f04">4.4 이미지에서 복원 (F04)</h3>
-<p><img src="img/restore.png?v=785b1dcb" width="1280" height="960" alt="이미지에서 복원" loading=lazy></p>
+<p><img src="img/restore.png?v=a42bffbc" width="1280" height="960" alt="이미지에서 복원" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -605,7 +612,7 @@
 <li>파티션만 저장한 이미지는 디스크 전체로 복원할 수 없다. 파티션을 골라야 한다.</li>
 </ul>
 <h3 id="45-이미지-관리-f05">4.5 이미지 관리 (F05)</h3>
-<p><img src="img/images.png?v=f524957d" width="1280" height="960" alt="이미지 관리" loading=lazy></p>
+<p><img src="img/images.png?v=c3590602" width="1280" height="960" alt="이미지 관리" loading=lazy></p>
 <p>이름, 저장한 날, 크기, 든 디스크와 파티션을 보여 준다. <code>검사</code>는 모든 파티션 파일을 읽어 복원할 수 있는지 확인한다. <code>지우기</code>는 한 번 더 묻고, 그 이미지를 배포하려고 푼 파일도 같이 지운다.</p>
 <h3 id="46-작은-디스크에-맞춰-줄이기-f06">4.6 작은 디스크에 맞춰 줄이기 (F06)</h3>
 <p>원본보다 작은 디스크에 옮길 때 쓰지 않는 공간을 줄인다. 켜고 끄는 옵션은 없고, 대상이 작으면 저절로 적용된다.</p>
@@ -643,7 +650,7 @@
 <h2 id="5-네트워크-배포">5. 네트워크 배포</h2>
 <h3 id="51-여러-pc에-배포-f07">5.1 여러 PC에 배포 (F07)</h3>
 <p>USB로 켠 PC가 서버가 되어 랜으로 켠 PC 여러 대에 같은 내용을 보낸다.</p>
-<p><img src="img/deploy.png?v=1d7383f4" width="1280" height="960" alt="배포 설정" loading=lazy></p>
+<p><img src="img/deploy.png?v=913fb0e9" width="1280" height="960" alt="배포 설정" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -704,7 +711,7 @@
 <li><strong>전송.</strong> 체크한 PC에 보낸다. <code>전체 선택</code>과 <code>전체 해제</code>로 한 번에 바꿀 수 있다. 보내기 전에 <a href="#58-전송-시험-f22">전송 시험</a>으로 네트워크를 확인할 수 있다.</li>
 <li><strong>설정과 정리.</strong> 받은 PC는 Windows에 설정을 넣고 다시 시작하거나 꺼진다. <code>배포 끝내기</code>를 누르면 서버를 닫는다.</li>
 </ol>
-<p><img src="img/deploy-run.png?v=acb48dc3" width="1280" height="960" alt="배포 진행" loading=lazy></p>
+<p><img src="img/deploy-run.png?v=5c5bf5a6" width="1280" height="960" alt="배포 진행" loading=lazy></p>
 <p>전송하는 동안 위쪽에 전체 진행률과 남은 시간, 남은 용량, 전체 속도, 받은 용량, 끝난 PC 수가 나온다. 남은 시간은 가장 늦게 끝날 PC를 기준으로 셈한다.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -841,7 +848,7 @@
 </table></div>
 <p>PC가 실패하면 공식 명령의 출력, 커널 기록, 디스크 상태(SMART), 랜 속도와 오류 수, 온도, 사양을 서버로 보내 USB의 <code>logs</code>에 PC 이름으로 저장한다. 같은 때의 서버 상태도 저장한다. 배포 결과 파일은 PC 상태가 바뀔 때마다 고쳐 쓰므로 도중에 서버가 꺼져도 남는다.</p>
 <h3 id="53-디스크-크기가-다른-pc">5.3 디스크 크기가 다른 PC</h3>
-<p><img src="img/deploy-small.png?v=c2ffad72" width="1280" height="960" alt="작은 디스크" loading=lazy></p>
+<p><img src="img/deploy-small.png?v=85a1d182" width="1280" height="960" alt="작은 디스크" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -866,7 +873,7 @@
 </table></div>
 <p>받고 있는 PC가 있으면 다시 준비할 수 없다.</p>
 <h3 id="54-이미지-배포-f08">5.4 이미지 배포 (F08)</h3>
-<p><img src="img/deploy-image.png?v=40feb172" width="1280" height="960" alt="이미지 배포" loading=lazy></p>
+<p><img src="img/deploy-image.png?v=ae001bd2" width="1280" height="960" alt="이미지 배포" loading=lazy></p>
 <p>디스크 하나를 통째로 저장한 이미지를 배포한다.</p>
 <ol>
 <li>저장 위치의 <code>labclone-disk</code> 폴더에 원본 디스크와 같은 크기의 파일을 만들고 이미지를 푼다. 쓰지 않던 부분은 자리를 차지하지 않는다. 쓰던 양의 1.05배가 비어 있어야 한다.</li>
@@ -876,10 +883,10 @@
 <p>멀티캐스트와 브로드캐스트로 보낼 때는 풀지 않고 이미지를 그대로 보낸다.</p>
 <p>저장 위치가 이런 파일을 지원하지 않거나(FAT32, exFAT, 일부 공유 폴더), 빈 공간이 모자라거나, 줄일 수 없는 이미지면 파티션마다 따로 풀어서 준비한다. 훨씬 느리고, 원본보다 작은 디스크로는 보낼 수 없다.</p>
 <h3 id="55-배포-받기-f09">5.5 배포 받기 (F09)</h3>
-<p><img src="img/receive.png?v=94024b05" width="1280" height="960" alt="배포 받기" loading=lazy></p>
+<p><img src="img/receive.png?v=1156523f" width="1280" height="960" alt="배포 받기" loading=lazy></p>
 <p>랜 부팅이 안 되는 PC를 USB로 켜서 F07의 목록에 넣는다. 같은 네트워크의 서버를 찾아 보여 주고, 찾지 못하면 IP를 직접 넣는다. 연결한 뒤의 시작은 서버에서 한다. 실패하면 서버와 이 PC 어느 쪽에서든 다시 시도할 수 있다.</p>
 <h3 id="56-다른-pc로-직접-복제-f10">5.6 다른 PC로 직접 복제 (F10)</h3>
-<p><img src="img/remote-send.png?v=7de3a1fa" width="1280" height="960" alt="직접 복제" loading=lazy></p>
+<p><img src="img/remote-send.png?v=85f9dd0f" width="1280" height="960" alt="직접 복제" loading=lazy></p>
 <p>두 PC를 각각 USB로 켜고 디스크 하나를 랜으로 옮긴다. 보내는 쪽이 <code>준비됐습니다</code>가 된 다음 받는 쪽에서 IP를 넣고 시작한다. 받는 디스크는 원본과 크기가 같거나 커야 하고, PC 설정은 넣지 않는다.</p>
 <h3 id="57-전송-방식">5.7 전송 방식</h3>
 <div class="wide" tabindex="0"><table>
@@ -932,7 +939,7 @@
 </ul>
 <h3 id="58-전송-시험-f22">5.8 전송 시험 (F22)</h3>
 <p>배포하기 전에 연결된 PC와 데이터를 주고받아 네트워크가 막는 것을 찾는다. 디스크는 읽지도 쓰지도 않는다. 두 대에 20초쯤 걸리고, PC가 늘면 한 대에 몇 초씩 더 걸린다.</p>
-<p><img src="img/deploy-test.png?v=bd637d48" width="1280" height="960" alt="전송 시험" loading=lazy></p>
+<p><img src="img/deploy-test.png?v=f8ab7946" width="1280" height="960" alt="전송 시험" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -976,7 +983,7 @@
 <h3 id="62-제품-키와-정품-인증-f12">6.2 제품 키와 정품 인증 (F12)</h3>
 <ul>
 <li><a href="#102-제품-키"><code>keys.env</code></a>에 키가 있으면 Windows는 <code>slmgr /ipk</code>, Office는 <code>ospp.vbs /inpkey</code>와 같은 방법으로 넣고 인증한다. 키가 없으면 원본에 있던 키로 인증만 다시 한다.</li>
-<li>인증은 20초 간격으로 여섯 번까지 시도한다. 실패하면 오류 번호를 기록에 남긴다.</li>
+<li>인증은 20초 간격으로 여섯 번까지 시도한다. 실패하면 오류 번호를 기록에 남기고, 인터넷에 연결되면 다시 시도한다(<a href="#66-처음-켰을-때의-순서">6.6</a>).</li>
 <li>키가 맞는지, 몇 대까지 쓸 수 있는지는 Microsoft 서버나 기관의 KMS 서버가 정한다. 랩클론에는 키가 들어 있지 않다.</li>
 <li>화면에는 키가 있는지만 표시한다. 작업 기록과 복제한 PC의 기록에는 키를 남기지 않는다.</li>
 </ul>
@@ -993,40 +1000,87 @@
 </thead>
 <tbody>
 <tr>
+<td>덮어쓰기 전</td>
+<td>받는 PC에 깔려 있던 Windows에서 지금 쓰는 드라이버를 꺼내 둔다. 그래픽, 소리, 무선 랜 드라이버도 들어간다. 파일이 서명과 맞지 않는 깨진 드라이버는 뺀다. 인터넷이 없어도 된다</td>
+</tr>
+<tr>
 <td>복사가 끝난 직후</td>
-<td>Windows에 들어 있는 저장 장치 드라이버를 모두 부팅할 때 읽게 한다. 이 PC의 저장 장치에 맞는 드라이버가 Windows에 없으면 USB의 드라이버 묶음에서 골라 등록한다</td>
+<td>꺼내 둔 드라이버를 새 Windows에 옮긴다. Windows에 들어 있는 저장 장치 드라이버를 모두 부팅할 때 읽게 한다. 이 PC의 저장 장치에 맞는 드라이버가 Windows에 없으면 USB의 드라이버 묶음에서 골라 등록한다</td>
 </tr>
 <tr>
 <td>처음 켰을 때</td>
-<td>이 PC의 부품 번호에 맞는 드라이버를 설치한다. 랜카드가 여기서 잡힌다</td>
+<td>옮겨 둔 드라이버와 USB에서 이 PC의 부품 번호에 맞춰 고른 드라이버를 설치한다. 설치한 뒤 장치에 오류가 나면 그 드라이버를 지우고 Windows가 다음으로 맞는 것을 쓰게 한다</td>
 </tr>
 <tr>
-<td>마지막</td>
-<td>드라이버가 없는 장치가 남아 있으면 Windows 업데이트에서 받는다. 인터넷이 있어야 한다</td>
+<td>인터넷에 연결되면</td>
+<td>장치마다 Microsoft 업데이트 카탈로그에서 더 새로운 드라이버를 찾아 바꾼다. 드라이버가 없거나 오류가 나는 장치도 여기서 채운다. Windows 업데이트를 꺼 둔 PC에서도 된다. 연결될 때까지 30일 동안 기다린다</td>
 </tr>
 </tbody>
 </table></div>
 <ul>
-<li>드라이버 묶음에는 Intel VMD와 RST, AMD RAID 같은 저장 장치와 Intel, Realtek, Broadcom의 유선 랜카드 드라이버가 있다. 그래픽, 무선 랜, 소리 드라이버는 Windows 업데이트에서 받는다.</li>
-<li>배포할 때는 PC마다 맞는 드라이버만 보낸다.</li>
+<li>꺼낸 드라이버는 받는 PC의 메모리와 서버 USB의 <code>drivers</code> 폴더에 둔다. 같은 드라이버는 한 번만 저장하고 다음 배포에도 쓴다. 자리가 모자라면 폴더를 지워도 된다. USB에 빈자리가 없으면 서버의 메모리에 두며, 이때는 서버를 끄면 사라진다.</li>
+<li>Windows가 없거나 BitLocker로 잠긴 PC에서는 꺼낼 수 없다. 같은 기종에서 챙겨 둔 것이 있으면 그것을 쓴다.</li>
+<li>프린터 드라이버와 펌웨어는 챙기지도 바꾸지도 않는다.</li>
+<li>새 드라이버는 Windows와 같은 기준인 날짜로 비교한다. 부품 번호를 지원하고 이 Windows 버전에 맞는 것만 받는다. 잘 되는 저장 장치와, Windows에 들어 있는 드라이버로 잘 되는 칩셋이나 USB 장치는 그대로 둔다.</li>
+<li>새로 받은 드라이버에서 오류가 나면 지우고 쓰던 것으로 돌아간다. 설치하다가 PC가 두 번 꺼진 드라이버는 다시 설치하지 않는다.</li>
+<li>배포할 때는 PC마다 몇 개를 챙겼는지 목록에 나온다. 챙기는 동안에는 배포를 시작할 수 없다.</li>
+<li>USB의 드라이버 묶음에는 Intel VMD와 RST, AMD RAID 같은 저장 장치와 Intel, Realtek, Broadcom의 유선 랜카드 드라이버가 있다. 배포할 때는 PC마다 맞는 것만 보낸다.</li>
+<li>카탈로그에도 없는 장치는 <code>C:\Windows\Logs\labclone.log</code>에 부품 번호가 남는다.</li>
 <li>맞는 저장 장치 드라이버가 어디에도 없으면 복사가 끝난 뒤 화면에 알린다.</li>
 </ul>
-<h3 id="65-처음-켰을-때의-순서">6.5 처음 켰을 때의 순서</h3>
+<h3 id="65-windows-파일-검사-f24">6.5 Windows 파일 검사 (F24)</h3>
+<p>복제한 Windows에서 깨진 파일을 찾아 고친다. Windows 업데이트를 막아 둔 PC에서도 된다. 기본으로 켜져 있고, 10~20분 걸리는 동안 PC를 쓸 수 있다.</p>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>순서</th>
+<th>검사</th>
+<th>깨진 것이 있으면</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>파일 시스템 (<code>chkdsk /scan</code>)</td>
+<td>다음에 켤 때 고친다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Windows 구성 요소 저장소 (<code>DISM /ScanHealth</code>)</td>
+<td>인터넷에 연결되면 깨진 파일만 Microsoft에서 받아 고친다 (<code>DISM /RestoreHealth /Source /LimitAccess</code>)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Windows 시스템 파일 (<code>sfc /scannow</code>)</td>
+<td>저장소에 있는 정상 파일로 바로 고친다. 저장소까지 깨졌으면 2번을 고친 뒤 다시 한다</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>고칠 파일은 Windows 업데이트가 아니라 Microsoft 기호 서버(<code>msdl.microsoft.com</code>, 파일은 <code>*.blob.core.windows.net</code>)에서 웹으로 받는다. 업데이트를 정책이나 서비스로 막아 두어도 그대로 두고 고친다. 받은 파일은 Windows에 있는 서명 목록과 맞을 때만 쓴다.</li>
+<li>기호 서버에는 실행 파일(<code>exe</code>, <code>dll</code>, <code>sys</code>)만 있다. 언어 파일이나 스크립트가 저장소까지 깨졌으면, 업데이트를 막지 않은 PC에서만 Windows 업데이트로 받아 고친다. 1GB 넘게 받고 30분 넘게 걸리기도 한다. 업데이트를 막아 둔 PC에서는 차단을 풀지 않고 고치지 못한 파일 이름을 기록에 남긴다.</li>
+<li>검사에 필요한 서비스(<code>TrustedInstaller</code>)를 꺼 두었으면 처음 켤 때 풀고 다 끝나면 다시 끈다.</li>
+<li>검사하고 고치는 동안에는 PC가 절전으로 들어가지 않는다. 창이 열려 있으면 화면도 꺼지지 않는다. 인터넷에 연결되기를 기다릴 때는 12시간까지만 깨어 있고, 그 뒤에는 다시 깨어났을 때 이어서 한다.</li>
+<li>결과와 고치지 못한 파일 이름은 <code>C:\Windows\Logs\labclone.log</code>에 남는다. 자세한 기록은 <code>C:\Windows\Logs\CBS\CBS.log</code>에 있다.</li>
+</ul>
+<h3 id="66-처음-켰을-때의-순서">6.6 처음 켰을 때의 순서</h3>
 <ol>
 <li>로그인 화면보다 먼저 실행되어 작업을 예약하고 다시 시작한다.</li>
 <li>F23을 골랐으면 드라이버를 설치한다.</li>
 <li>F13을 골랐으면 Sysprep을 실행하고 다시 시작한다.</li>
-<li>IP와 이름을 바꾸고 다시 시작한다.</li>
+<li>IP와 이름을 바꾸고 다시 시작한다. 로그인한 화면에는 이때부터 <a href="manual.html#복제한-pc-확인하기">진행 창</a>이 뜬다.</li>
 <li><a href="#105-내-파일"><code>firstboot-extra.ps1</code></a>이 있으면 실행한다.</li>
 <li>제품 키를 넣고 인증한다.</li>
-<li>F23을 골랐으면 Windows 업데이트에서 나머지 드라이버를 받는다.</li>
+<li>제품 키와 PC 목록을 지운다.</li>
+<li>F24를 골랐으면 Windows 파일을 검사한다.</li>
+<li>F23을 골랐거나, 인증이 안 됐거나, 8번에서 고치지 못한 것이 있으면 인터넷에 연결되기를 기다린다. 연결되면 5분 안에 시작해 인증, 드라이버, Windows 파일 순서로 처리한다.</li>
 <li>예약 작업과 설정 파일을 지우고 <code>C:\Windows\Logs\labclone.log</code>에 <code>끝</code>을 남긴다.</li>
 </ol>
-<p>중간에 전원이 꺼지면 다음 부팅에서 이어서 한다. 여섯 번을 켜도 끝나지 않으면 그만두고 이유를 기록한다. 어느 단계가 실패해도 Windows는 그대로 켜진다.</p>
+<p>중간에 전원이 꺼지면 다음 부팅에서 이어서 한다. 6번까지는 여섯 번을 켜도 끝나지 않으면 그만두고, 9번은 30일이 지나면 그만둔다. 이유는 기록에 남긴다. 어느 단계가 실패해도 Windows는 그대로 켜진다.</p>
 <h2 id="7-pc-검사">7. PC 검사</h2>
 <p>F14. PC의 부품을 차례로 검사하고 부품마다 <code>정상</code>, <code>주의</code>, <code>고장 의심</code>, <code>검사 못 함</code>으로 알려 준다. 이 PC만 검사할 수도 있고, 랜으로 켠 PC 여러 대를 서버에서 한꺼번에 검사할 수도 있다. 디스크에는 쓰지 않는다.</p>
 <h3 id="71-이-pc-검사">7.1 이 PC 검사</h3>
-<p><img src="img/check-form.png?v=f8a82f74" width="1280" height="960" alt="검사 설정" loading=lazy></p>
+<p><img src="img/check-form.png?v=1d45465d" width="1280" height="960" alt="검사 설정" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1109,7 +1163,7 @@
 <li><code>되풀이</code>는 문제가 나와도 멈추지 않고 몇 바퀴째에 나왔는지 남긴다. 가끔 나는 고장을 찾을 때 하룻밤 돌린다.</li>
 <li>끝난 뒤 <code>직접 확인</code>에서 화면(색, 불량 화소), 키보드, 마우스, 소리, USB 단자를 사람이 확인하고 결과를 보고서에 함께 적는다.</li>
 </ul>
-<p><img src="img/check-done.png?v=918e55cf" width="1280" height="960" alt="검사 결과" loading=lazy></p>
+<p><img src="img/check-done.png?v=6d345857" width="1280" height="960" alt="검사 결과" loading=lazy></p>
 <h3 id="72-검사-방법과-판정">7.2 검사 방법과 판정</h3>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -1190,7 +1244,7 @@
 </ul>
 <h3 id="73-여러-pc-검사">7.3 여러 PC 검사</h3>
 <p><code>검사할 PC</code>를 <code>랜으로 켠 여러 PC</code>로 바꾸면 이 PC가 서버가 되고, 랜으로 켠 PC가 목록에 나온다. 네트워크 설정은 <a href="#51-여러-pc에-배포-f07">5.1</a>과 같다. 배포와 동시에 할 수 없다.</p>
-<p><img src="img/check-fleet.png?v=f33fe60e" width="1280" height="960" alt="여러 PC 검사" loading=lazy></p>
+<p><img src="img/check-fleet.png?v=c99b0284" width="1280" height="960" alt="여러 PC 검사" loading=lazy></p>
 <ul>
 <li>한 대만 고르거나, 여러 대를 고르거나, <code>전체 선택</code>으로 모두 검사한다. 부품, 시간, 되풀이는 이 PC 검사와 같다.</li>
 <li>랜으로 켠 PC는 켜질 때 메모리 전체를 패턴 4가지로 먼저 검사한다. 그만큼 목록에 늦게 나온다. 구형 BIOS PC는 그동안 화면이 까맣다.</li>
@@ -1902,7 +1956,7 @@
 <ul>
 <li>그래픽 화면에는 그 PC에서만 접속할 수 있다.</li>
 <li>배포하는 동안 보내는 내용, PC 목록, 제품 키는 같은 네트워크로 암호화하지 않고 전달된다. 믿을 수 있는 네트워크나 따로 떨어진 스위치에서 배포한다.</li>
-<li><code>keys.env</code>의 키는 USB에 글자 그대로 들어 있다. 복제한 PC에 넣은 설정 파일은 인증까지 끝나면 지운다.</li>
+<li><code>keys.env</code>의 키는 USB에 글자 그대로 들어 있다. 복제한 PC에 넣은 키는 Windows와 Office에 넣은 뒤 설정 파일에서 지운다.</li>
 <li>기록에는 PC의 S/N, MAC, IP가 들어간다. USB에만 저장하고 인터넷으로 보내지 않는다.</li>
 <li><code>LabClone-USB.exe</code>는 <a href="#91-usb-만들기-f19">9.1</a>의 서버에서 파일을 받기만 하고 PC나 사용자의 정보를 보내지 않는다. 등록 키는 그대로 보내지 않고 해시로 바꿔 조회한다. 넣은 키와 체험을 시작한 날짜는 그 PC에 저장한다.</li>
 <li>받은 파일은 SHA256이 맞아야 쓴다. <code>LabClone-USB.exe</code>에는 코드 서명이 없다.</li>
@@ -1923,7 +1977,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html" aria-current=page>기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.3.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html" aria-current=page>기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.4.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>

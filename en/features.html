@@ -35,7 +35,7 @@
 <tbody>
 <tr>
 <td>Product</td>
-<td>LabClone 1.3.0</td>
+<td>LabClone 1.4.0</td>
 </tr>
 <tr>
 <td>Purpose</td>
@@ -51,7 +51,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>This document states what version 1.3.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
+<p>This document states what version 1.4.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
 <ul>
 <li><a href="#1-terms-and-parts">1. Terms and parts</a></li>
 <li><a href="#2-feature-list">2. Feature list</a></li>
@@ -281,6 +281,13 @@
 <td>Same as that feature</td>
 </tr>
 <tr>
+<td>F24</td>
+<td><a href="#65-checking-windows-files-f24">Checking and repairing Windows files</a></td>
+<td>Option of F01, F04 and F07</td>
+<td>Nothing</td>
+<td>Same as that feature</td>
+</tr>
+<tr>
 <td>F14</td>
 <td><a href="#7-pc-check">PC check</a></td>
 <td><code>PC 검사</code></td>
@@ -356,7 +363,7 @@
 <li>If a PC started from the drive stops with a kernel error, the remaining record is moved to <code>logs</code> and announced the next time it starts from the drive. The PC's firmware must be able to keep that record.</li>
 </ul>
 <h3 id="33-network-and-pc-list-f15">3.3 Network and PC list (F15)</h3>
-<p><img src="../img/settings.png?v=7a5d6b08" width="1280" height="960" alt="Settings" loading=lazy></p>
+<p><img src="../img/settings.png?v=fccd2797" width="1280" height="960" alt="Settings" loading=lazy></p>
 <ul>
 <li><code>pc-list.json</code> at the top of the drive is read at startup. Excel and CSV files are opened from the settings screen. See <a href="#101-pc-list">10.1</a>.</li>
 <li>If the list contains this PC's MAC address, its IP address is used. Otherwise the address comes from DHCP. You can choose between looking it up in the list, DHCP and entering it by hand.</li>
@@ -438,7 +445,7 @@
 <h2 id="4-cloning-and-images">4. Cloning and images</h2>
 <h3 id="41-clone-a-disk-f01">4.1 Clone a disk (F01)</h3>
 <p>Copies a whole disk to another disk in the same PC, including the partition layout and boot information. The target can be started right away.</p>
-<p><img src="../img/disk.png?v=48794f42" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
+<p><img src="../img/disk.png?v=53fbf7b7" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
 <p>Each disk shows its model, size, connection, serial number and partition layout. The dark part of the bar is the space in use.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -493,7 +500,7 @@
 <li>Boot information is written. If PC setup was chosen, it is placed in the Windows on the target.</li>
 </ol>
 <p>The progress screen shows total progress, speed and the time left for the current partition. The result shows the time taken and whether the PC setup was added.</p>
-<p><img src="../img/disk-done.png?v=772de25b" width="1280" height="960" alt="Clone finished" loading=lazy></p>
+<p><img src="../img/disk-done.png?v=0e0a8463" width="1280" height="960" alt="Clone finished" loading=lazy></p>
 <p>Exceptions</p>
 <ul>
 <li>If the contents do not fit on the target, the clone cannot start and the required size is shown.</li>
@@ -501,10 +508,10 @@
 <li>When Windows was turned off with Fast Startup or by a power cut, changes still waiting in the disk journal and the registry logs are merged first, and then the PC setup is added. The source is not changed.</li>
 </ul>
 <h3 id="42-clone-a-partition-f02">4.2 Clone a partition (F02)</h3>
-<p><img src="../img/part.png?v=c97acd42" width="1280" height="960" alt="Clone a partition" loading=lazy></p>
+<p><img src="../img/part.png?v=9dd4aa32" width="1280" height="960" alt="Clone a partition" loading=lazy></p>
 <p>Copies one partition to another. The target partition must already exist and be at least as large as the source. Partitions in use cannot be targets. Partitions are not shrunk and no PC setup is added. The options for checking the source, what to do when done, skipping unreadable areas and copying free space are the same as in F01.</p>
 <h3 id="43-save-an-image-f03">4.3 Save an image (F03)</h3>
-<p><img src="../img/save.png?v=83e6b9ed" width="1280" height="960" alt="Save an image" loading=lazy></p>
+<p><img src="../img/save.png?v=365a8fa6" width="1280" height="960" alt="Save an image" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -563,7 +570,7 @@
 <li>A protected image is encrypted with gocryptfs. To restore, deploy or check it, open it once with <code>암호 넣기</code> (Enter password). It is locked again when the location is disconnected or the PC is turned off. A forgotten password cannot be recovered.</li>
 </ul>
 <h3 id="44-restore-an-image-f04">4.4 Restore an image (F04)</h3>
-<p><img src="../img/restore.png?v=785b1dcb" width="1280" height="960" alt="Restore an image" loading=lazy></p>
+<p><img src="../img/restore.png?v=a42bffbc" width="1280" height="960" alt="Restore an image" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -605,7 +612,7 @@
 <li>An image that holds only partitions cannot be restored to a whole disk. Choose a partition.</li>
 </ul>
 <h3 id="45-manage-images-f05">4.5 Manage images (F05)</h3>
-<p><img src="../img/images.png?v=f524957d" width="1280" height="960" alt="Manage images" loading=lazy></p>
+<p><img src="../img/images.png?v=c3590602" width="1280" height="960" alt="Manage images" loading=lazy></p>
 <p>Shows name, date, size and the disks and partitions inside. <code>검사</code> (Check) reads every partition file to see whether it can be restored. <code>지우기</code> (Delete) asks once more and also removes the files that were unpacked to deploy that image.</p>
 <h3 id="46-fit-a-smaller-disk-f06">4.6 Fit a smaller disk (F06)</h3>
 <p>Unused space is trimmed when the target is smaller than the source. There is no switch for it. It applies whenever the target is smaller.</p>
@@ -643,7 +650,7 @@
 <h2 id="5-network-deployment">5. Network deployment</h2>
 <h3 id="51-deploy-to-many-pcs-f07">5.1 Deploy to many PCs (F07)</h3>
 <p>A PC started from the drive becomes the server and sends the same contents to many PCs started from the network.</p>
-<p><img src="../img/deploy.png?v=1d7383f4" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
+<p><img src="../img/deploy.png?v=913fb0e9" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -704,7 +711,7 @@
 <li><strong>Send.</strong> The checked PCs receive the contents. <code>전체 선택</code> checks every PC and <code>전체 해제</code> clears them. Before sending, the <a href="#58-transfer-test-f22">transfer test</a> shows whether the network lets the data through.</li>
 <li><strong>Set up and finish.</strong> Each PC applies the setup to its Windows and restarts or shuts down. <code>배포 끝내기</code> (End deployment) closes the server.</li>
 </ol>
-<p><img src="../img/deploy-run.png?v=acb48dc3" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
+<p><img src="../img/deploy-run.png?v=5c5bf5a6" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
 <p>While sending, the top of the screen shows overall progress, time left, data left, total speed, data received and the number of finished PCs. The time left follows the PC expected to finish last.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -840,7 +847,7 @@
 </table></div>
 <p>When a PC fails, the output of the official command, kernel messages, disk health (SMART), network speed and errors, temperature and hardware details are sent to the server and saved in <code>logs</code> under the PC's name. The state of the server at that time is saved too. The result file is rewritten whenever a PC changes state, so it survives if the server loses power.</p>
 <h3 id="53-pcs-with-different-disk-sizes">5.3 PCs with different disk sizes</h3>
-<p><img src="../img/deploy-small.png?v=c2ffad72" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
+<p><img src="../img/deploy-small.png?v=85a1d182" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -865,7 +872,7 @@
 </table></div>
 <p>You cannot prepare again while a PC is receiving.</p>
 <h3 id="54-deploy-an-image-f08">5.4 Deploy an image (F08)</h3>
-<p><img src="../img/deploy-image.png?v=40feb172" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
+<p><img src="../img/deploy-image.png?v=ae001bd2" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
 <p>Deploys an image that holds one whole disk.</p>
 <ol>
 <li>A file as large as the original disk is created in the <code>labclone-disk</code> folder at the image location and the image is unpacked into it. Unused areas take up no space. 1.05 times the used space must be free.</li>
@@ -875,10 +882,10 @@
 <p>Multicast and broadcast send the image as it is, without unpacking it.</p>
 <p>If the location does not support such files (FAT32, exFAT, some shares), there is not enough space, or the image cannot be shrunk, each partition is unpacked separately instead. It is much slower and cannot send to disks smaller than the original.</p>
 <h3 id="55-receive-a-deployment-f09">5.5 Receive a deployment (F09)</h3>
-<p><img src="../img/receive.png?v=94024b05" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
+<p><img src="../img/receive.png?v=1156523f" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
 <p>Adds a PC that cannot start from the network to the list in F07 by starting it from a USB drive. Servers on the same network are found automatically; otherwise enter the IP address. After that, the server controls starting and trying again.</p>
 <h3 id="56-clone-directly-to-another-pc-f10">5.6 Clone directly to another PC (F10)</h3>
-<p><img src="../img/remote-send.png?v=7de3a1fa" width="1280" height="960" alt="Clone directly" loading=lazy></p>
+<p><img src="../img/remote-send.png?v=85f9dd0f" width="1280" height="960" alt="Clone directly" loading=lazy></p>
 <p>Start both PCs from a drive and copy one disk over the network. Wait until the sending side says <code>준비됐습니다</code> (Ready), then enter its IP address on the receiving side and start. The receiving disk must be at least as large as the source. No PC setup is added.</p>
 <h3 id="57-transfer-methods">5.7 Transfer methods</h3>
 <div class="wide" tabindex="0"><table>
@@ -931,7 +938,7 @@
 </ul>
 <h3 id="58-transfer-test-f22">5.8 Transfer test (F22)</h3>
 <p>Exchanges data with the connected PCs before a deployment to find what the network blocks. Disks are neither read nor written. It takes about 20 seconds for two PCs and a few seconds more for each further PC.</p>
-<p><img src="../img/deploy-test.png?v=bd637d48" width="1280" height="960" alt="Transfer test" loading=lazy></p>
+<p><img src="../img/deploy-test.png?v=f8ab7946" width="1280" height="960" alt="Transfer test" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -975,7 +982,7 @@
 <h3 id="62-product-keys-and-activation-f12">6.2 Product keys and activation (F12)</h3>
 <ul>
 <li>If <a href="#102-product-keys"><code>keys.env</code></a> has a key, it is installed the way <code>slmgr /ipk</code> (Windows) and <code>ospp.vbs /inpkey</code> (Office) do, and then activated. Without a key, the key already in the source is activated again.</li>
-<li>Activation is tried up to six times, 20 seconds apart. If it fails, the error code is logged.</li>
+<li>Activation is tried up to six times, 20 seconds apart. If it fails, the error code is logged and activation is tried again once the PC is online (<a href="#66-order-at-the-first-start">6.6</a>).</li>
 <li>Microsoft's servers or your organisation's KMS server decide whether a key is valid and for how many PCs. LabClone contains no keys.</li>
 <li>The screen only shows whether a key is present. Keys are not written to the task logs or to the log on the cloned PC.</li>
 </ul>
@@ -992,40 +999,87 @@
 </thead>
 <tbody>
 <tr>
+<td>Before the disk is erased</td>
+<td>The drivers in use are taken from the Windows already on the receiving PC, including graphics, sound and Wi-Fi. Damaged drivers, whose files do not match their signature, are left out. No internet access is needed</td>
+</tr>
+<tr>
 <td>Right after copying</td>
-<td>All storage drivers that come with Windows are set to load at startup. If Windows has none for the storage controller of this PC, one is taken from the driver pack on the drive</td>
+<td>The saved drivers are put into the new Windows. All storage drivers that come with Windows are set to load at startup. If Windows has none for the storage controller of this PC, one is taken from the driver pack on the drive</td>
 </tr>
 <tr>
 <td>At the first start</td>
-<td>Drivers matching the hardware of this PC are installed, including the network card</td>
+<td>The saved drivers and those picked from the drive for the hardware of this PC are installed. If a device then reports an error, that driver is removed so that Windows uses the next best match</td>
 </tr>
 <tr>
-<td>At the end</td>
-<td>If devices without a driver remain, Windows Update is searched. This needs internet access</td>
+<td>Once online</td>
+<td>Each device is checked against the Microsoft Update Catalog and gets a newer driver if there is one. Devices without a driver or with an error are covered here too. This works with Windows Update turned off. The PC waits up to 30 days for a connection</td>
 </tr>
 </tbody>
 </table></div>
 <ul>
-<li>The driver pack covers storage (Intel VMD and RST, AMD RAID and others) and wired network cards (Intel, Realtek, Broadcom). Graphics, Wi-Fi and sound drivers come from Windows Update.</li>
-<li>In a deployment each PC is sent only the drivers it needs.</li>
+<li>Saved drivers are kept in the memory of the receiving PC and in the <code>drivers</code> folder on the server's drive. Each driver is stored once and used again in later deployments. You can delete the folder to free space. If the drive is full they are kept in the server's memory and are gone when it is turned off.</li>
+<li>Nothing can be taken from a PC without Windows or one locked with BitLocker. Drivers saved earlier from the same model are used instead, if there are any.</li>
+<li>Printer drivers and firmware are neither saved nor updated.</li>
+<li>Drivers are compared by date, as Windows does. Only drivers that support the hardware ID and this version of Windows are downloaded. Storage controllers that work, and chipset or USB devices that work with the drivers in Windows, are left alone.</li>
+<li>If a new driver causes an error, it is removed and the previous one is used again. A driver is not tried again after the PC has gone down twice while installing it.</li>
+<li>In a deployment the list shows how many drivers were saved for each PC. The deployment cannot start until this is done.</li>
+<li>The driver pack on the drive covers storage (Intel VMD and RST, AMD RAID and others) and wired network cards (Intel, Realtek, Broadcom). In a deployment each PC is sent only what it needs.</li>
+<li>Devices that are not in the catalog either are listed by hardware ID in <code>C:\Windows\Logs\labclone.log</code>.</li>
 <li>If no storage driver matches, this is shown when copying is done.</li>
 </ul>
-<h3 id="65-order-at-the-first-start">6.5 Order at the first start</h3>
+<h3 id="65-checking-windows-files-f24">6.5 Checking Windows files (F24)</h3>
+<p>Finds and repairs damaged files in the cloned Windows, even on PCs where Windows Update is blocked. On by default. It takes 10 to 20 minutes, and the PC can be used meanwhile.</p>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Check</th>
+<th>If something is damaged</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>File system (<code>chkdsk /scan</code>)</td>
+<td>Repaired at the next start</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Windows component store (<code>DISM /ScanHealth</code>)</td>
+<td>Once the PC is online, only the damaged files are downloaded from Microsoft and repaired (<code>DISM /RestoreHealth /Source /LimitAccess</code>)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Windows system files (<code>sfc /scannow</code>)</td>
+<td>Repaired at once from the component store. If the store is damaged too, checked again after step 2 is repaired</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Replacement files come over the web from the Microsoft symbol server (<code>msdl.microsoft.com</code>, with the files on <code>*.blob.core.windows.net</code>), not from Windows Update. A block on updates, by policy or by disabled services, stays in place. A downloaded file is used only if it matches the signature catalogs in Windows.</li>
+<li>The symbol server only has program files (<code>exe</code>, <code>dll</code>, <code>sys</code>). If a language file or script is damaged in the component store too, it is downloaded through Windows Update, but only on PCs where updates are not blocked. This can download more than 1 GB and take more than 30 minutes. Where updates are blocked, the block stays in place and the names of the files that could not be repaired are logged.</li>
+<li>If the service needed for the checks (<code>TrustedInstaller</code>) is disabled, it is enabled at the first start and disabled again at the end.</li>
+<li>The PC does not go to sleep during the check and repair. The screen stays on too while the window is open. While waiting for the internet it stays awake for up to 12 hours; after that the work goes on when the PC wakes up.</li>
+<li>The result and the names of files that could not be repaired are written to <code>C:\Windows\Logs\labclone.log</code>. Details are in <code>C:\Windows\Logs\CBS\CBS.log</code>.</li>
+</ul>
+<h3 id="66-order-at-the-first-start">6.6 Order at the first start</h3>
 <ol>
 <li>The script runs before the sign-in screen, schedules itself and restarts.</li>
 <li>If F23 was chosen, the drivers are installed.</li>
 <li>If F13 was chosen, Sysprep runs and the PC restarts.</li>
-<li>The IP address and name are set and the PC restarts.</li>
+<li>The IP address and name are set and the PC restarts. From here on a <a href="manual.html#checking-a-cloned-pc">progress window</a> is shown to whoever is signed in.</li>
 <li><a href="#105-your-own-files"><code>firstboot-extra.ps1</code></a> runs if present.</li>
 <li>Product keys are installed and activated.</li>
-<li>If F23 was chosen, the remaining drivers come from Windows Update.</li>
+<li>The product keys and the PC list are deleted.</li>
+<li>If F24 was chosen, the Windows files are checked.</li>
+<li>If F23 was chosen, activation failed or step 8 left something to repair, the PC waits for an internet connection. Within 5 minutes of connecting it starts on activation, drivers and Windows files, in that order.</li>
 <li>The scheduled task and the settings are deleted and <code>끝</code> (done) is written to <code>C:\Windows\Logs\labclone.log</code>.</li>
 </ol>
-<p>If power is lost, it continues at the next start. If it has not finished after six starts, it gives up and logs the reason. Windows starts normally even if a step fails.</p>
+<p>If power is lost, it continues at the next start. Steps 1 to 6 are given up after six starts, step 9 after 30 days, and the reason is logged. Windows starts normally even if a step fails.</p>
 <h2 id="7-pc-check">7. PC check</h2>
 <p>F14. Tests the parts of a PC one after another and reports <code>정상</code> (good), <code>주의</code> (caution), <code>고장 의심</code> (suspected fault) or <code>검사 못 함</code> (could not test) for each part. It can check this PC only, or many PCs started over the network at once from the server. Nothing is written to the disks.</p>
 <h3 id="71-checking-this-pc">7.1 Checking this PC</h3>
-<p><img src="../img/check-form.png?v=f8a82f74" width="1280" height="960" alt="Check settings" loading=lazy></p>
+<p><img src="../img/check-form.png?v=1d45465d" width="1280" height="960" alt="Check settings" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1108,7 +1162,7 @@
 <li>Repeat does not stop when a problem appears. It records the round in which it appeared. Run it overnight to find a fault that shows only now and then.</li>
 <li>After the check, <code>직접 확인</code> (check by hand) covers the screen (colours and dead pixels), keyboard, mouse, sound and USB ports. The answers go into the report.</li>
 </ul>
-<p><img src="../img/check-done.png?v=918e55cf" width="1280" height="960" alt="Check results" loading=lazy></p>
+<p><img src="../img/check-done.png?v=6d345857" width="1280" height="960" alt="Check results" loading=lazy></p>
 <h3 id="72-methods-and-how-results-are-judged">7.2 Methods and how results are judged</h3>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -1189,7 +1243,7 @@
 </ul>
 <h3 id="73-checking-many-pcs">7.3 Checking many PCs</h3>
 <p>Change <code>검사할 PC</code> (PC to check) to <code>랜으로 켠 여러 PC</code> (PCs started over the network). This PC becomes the server and PCs started over the network appear in a list. The network settings are the same as in <a href="#51-deploy-to-many-pcs-f07">5.1</a>. It cannot run at the same time as a deployment.</p>
-<p><img src="../img/check-fleet.png?v=f33fe60e" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
+<p><img src="../img/check-fleet.png?v=c99b0284" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
 <ul>
 <li>Check one PC, several, or all of them with <code>전체 선택</code>. Parts, time and repeat are the same as for this PC.</li>
 <li>A PC started over the network first tests all of its memory with 4 patterns, so it appears in the list a little later. PCs with a legacy BIOS show a black screen meanwhile.</li>
@@ -1901,7 +1955,7 @@
 <ul>
 <li>The graphical interface can be reached only from the same PC.</li>
 <li>During a deployment the contents, the PC list and the product keys travel over the network without encryption. Deploy on a network you trust or on a separate switch.</li>
-<li>Keys in <code>keys.env</code> are stored on the drive as plain text. The settings placed on a cloned PC are deleted after activation.</li>
+<li>Keys in <code>keys.env</code> are stored on the drive as plain text. The keys placed on a cloned PC are deleted from its settings once they are installed.</li>
 <li>Logs contain serial numbers, MAC addresses and IP addresses. They are saved only on the drive and never sent over the internet.</li>
 <li><code>LabClone-USB.exe</code> only downloads files from the servers in <a href="#91-create-the-drive-f19">9.1</a> and sends nothing about the PC or its user. Your key is not sent as it is; it is looked up by its hash. The key and the date of the first trial are stored on that PC.</li>
 <li>Downloads are used only if their SHA256 matches. <code>LabClone-USB.exe</code> is not code-signed.</li>
@@ -1921,7 +1975,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.3.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.4.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>
