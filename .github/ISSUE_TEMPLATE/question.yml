@@ -16,4 +16,4 @@ body:
     id: version
     attributes:
       label: 버전과 PC 모델
-      placeholder: "1.0.0, HP EliteDesk 800 G6"
+      placeholder: "1.1.0, HP EliteDesk 800 G6"

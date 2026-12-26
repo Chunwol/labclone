@@ -16,7 +16,7 @@
 <link rel="icon" href="labclone.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin>
-<link rel="stylesheet" href="style.css?v=c74d9a95">
+<link rel="stylesheet" href="style.css?v=5e601657">
 </head>
 <body>
 <div class="wash" aria-hidden="true"></div>
@@ -45,7 +45,7 @@
 <ul>
 <li>화면에서 주황색으로 표시한 디스크는 내용이 모두 지워진다. 시작하기 전에 확인 창이 한 번 더 뜨니 모델과 용량, S/N을 보고 누른다.</li>
 <li>원본 디스크에는 쓰지 않는다.</li>
-<li>원본 PC는 Windows에서 <strong>Shift를 누른 채 <code>시스템 종료</code></strong> 를 눌러 끈다. 그냥 끄면 절전 상태로 남아 복제하지 못할 수 있다.</li>
+<li>원본 PC는 Windows에서 <strong>Shift를 누른 채 <code>시스템 종료</code></strong> 를 눌러 끈다. 그냥 꺼도 복제되고 PC 이름과 IP도 들어가지만, Windows가 절전 상태로 남겨 둔 내용은 버린다.</li>
 <li>원본에 BitLocker가 걸려 있으면 먼저 끈다. 켜진 채로도 복제되지만 디스크를 통째로 옮겨 오래 걸리고, PC 이름과 IP를 바꾸지 못한다.</li>
 <li>같은 디스크를 복제한 뒤 두 개를 한 PC에 꽂은 채 켜지 않는다. Windows가 디스크를 혼동한다.</li>
 </ul>
@@ -56,32 +56,33 @@
 <li><code>Windows의 PC 보호</code> 창이 뜨면 <code>추가 정보</code>, <code>실행</code>을 차례로 누른다. 코드 서명을 하지 않아서 나오는 창이다. 이어서 관리자 권한을 물으면 <code>예</code>를 누른다.</li>
 <li>등록 키를 넣고 <code>다음</code>을 누른다. 한 번 넣으면 다음부터는 저절로 확인한다. 키가 없으면 <code>체험판으로 시작</code>을 누른다. 그 PC에서 7일 동안 USB를 만들 수 있고, 배포는 한 번에 2대까지다. 나머지 기능은 같다. 나중에 키를 받으면 USB를 다시 만들지 않고 <a href="#기한-갱신과-업데이트">기한만 갱신</a>하면 된다.</li>
 </ol>
-<p><img src="img/usb-key.png?v=26d52b87" width="776" height="618" alt="등록 키 넣기" loading=lazy></p>
+<p><img src="img/usb-key.png?v=0503c71e" width="776" height="618" alt="등록 키 넣기" loading=lazy></p>
 <ol start="4">
 <li>USB를 고른다. <strong>LabClone이 들어 있지 않은 USB는 내용이 모두 지워진다.</strong> 이름과 용량을 꼭 확인한다.</li>
 </ol>
-<p><img src="img/usb-disk.png?v=6fd495de" width="776" height="618" alt="USB 고르기" loading=lazy></p>
+<p><img src="img/usb-disk.png?v=254fb08f" width="776" height="618" alt="USB 고르기" loading=lazy></p>
 <ol start="5">
 <li>넣을 도구를 고른다. <code>디스크 복제와 PC 검사</code>는 항상 들어간다. Windows 11 설치를 고르면 최신 한국어 Windows 11을 Microsoft에서 받아 에듀케이션만 뽑아 넣는다. 따로 준비할 파일은 없다. 6.4GB를 받고 다시 압축하므로 처음 한 번은 오래 걸린다.</li>
 </ol>
-<p><img src="img/usb-tools.png?v=f5634b71" width="776" height="618" alt="넣을 도구 고르기" loading=lazy></p>
+<p><img src="img/usb-tools.png?v=8d9312cb" width="776" height="618" alt="넣을 도구 고르기" loading=lazy></p>
 <ol start="6">
 <li>지워질 USB가 맞는지 다시 보고 <code>지우고 만들기</code>를 누른다.</li>
 </ol>
-<p><img src="img/usb-ready.png?v=3813decd" width="776" height="618" alt="확인" loading=lazy></p>
+<p><img src="img/usb-ready.png?v=307f2d1e" width="776" height="618" alt="확인" loading=lazy></p>
 <ol start="7">
 <li><code>USB가 준비됐습니다</code>가 나오면 뽑는다. 쓴 내용을 다시 읽어 확인하는 것까지 끝난 상태다.</li>
 </ol>
 <p>두 번째 USB부터는 받아 둔 파일을 써서 빨리 끝난다.</p>
 <h3 id="기한-갱신과-업데이트">기한 갱신과 업데이트</h3>
 <p>USB는 만들거나 갱신한 날부터 1년(체험판은 7일) 동안 쓰고, 기한은 USB로 켠 화면의 왼쪽 위에 나온다. 기한이 다가오거나 새 버전이 나오면 쓰던 USB를 Windows PC에 꽂고 <code>LabClone-USB.exe</code>를 실행한다. USB를 고르면 할 일을 묻는다.</p>
-<p><img src="img/usb-made.png?v=67ddaf05" width="776" height="618" alt="이미 만든 USB" loading=lazy></p>
+<p><img src="img/usb-made.png?v=7e97fb8e" width="776" height="618" alt="이미 만든 USB" loading=lazy></p>
 <ul>
 <li><code>업데이트하고 기한 갱신</code>은 새 버전이 있을 때만 나온다. 바뀐 파일만 새로 쓴다.</li>
 <li><code>기한만 갱신</code>은 파일을 그대로 두고 기한만 늘린다.</li>
 <li><code>지우고 새로 만들기</code>는 넣을 도구를 바꿀 때 고른다.</li>
 </ul>
 <p>앞의 두 가지는 USB의 파일을 모두 읽어 손상된 곳이 없는지 먼저 검사한다. 손상된 파일이 있으면 다시 받아 고친다. <code>pc-list.json</code>, <code>keys.env</code>, <code>logs</code>, 저장한 이미지처럼 직접 넣은 파일은 건드리지 않는다.</p>
+<p><img src="img/usb-renewed.png?v=ce2bdbcf" width="776" height="618" alt="기한 갱신" loading=lazy></p>
 <h3 id="내-파일-넣기">내 파일 넣기</h3>
 <p>만든 USB를 Windows PC에 꽂으면 <code>LABCLONE</code> 드라이브가 보인다. Windows 11 설치를 넣었으면 <code>WIN11</code>, <code>WIN11-IMAGE</code>도 보인다. 아래 파일은 모두 <code>LABCLONE</code> 드라이브의 맨 위에 넣는다. USB를 여러 개 만들 때는 한 폴더에 모아 두고 도구를 고르는 화면의 <code>내 파일도 넣기</code>에서 그 폴더를 고르면 만들 때 같이 들어간다.</p>
 <h3 id="pc-목록-pc-listjson">PC 목록: <code>pc-list.json</code></h3>
@@ -105,7 +106,9 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>전원을 켜자마자 부팅 메뉴 키를 여러 번 누른다. HP는 <code>F9</code>, Dell과 Lenovo는 <code>F12</code>다.</li>
 <li>목록에서 USB를 고른다.</li>
 </ol>
-<p>30초 동안 아무것도 누르지 않으면 <code>디스크 복제와 PC 검사</code>가 시작된다. <code>복구 도구</code>에는 USB를 만들 때 고른 Windows PE, SystemRescue, HP와 Lenovo 진단, Windows 11 설치가 들어 있다.</p>
+<p><img src="img/boot-menu.png?v=10303731" width="1024" height="768" alt="부팅 메뉴" loading=lazy></p>
+<p>5초 동안 아무것도 누르지 않으면 <code>디스크 복제와 PC 검사</code>가 시작된다. <code>복구와 진단 도구</code>에는 USB를 만들 때 고른 Windows PE, SystemRescue, HP와 Lenovo 진단, Windows 11 설치가 들어 있다.</p>
+<p><img src="img/boot-rescue.png?v=e809bb60" width="1024" height="768" alt="복구 도구 메뉴" loading=lazy></p>
 <p>SystemRescue와 Memtest86+는 Secure Boot를 꺼야 켜진다. 나머지는 켠 채로 쓴다.</p>
 <h2 id="디스크-하나-복제하기">디스크 하나 복제하기</h2>
 <p>원본 디스크와 새 디스크를 한 PC에 같이 연결했을 때 쓴다.</p>
@@ -114,14 +117,14 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li><code>원본</code>과 <code>대상</code>을 하나씩 고른다.</li>
 <li><code>복제 시작</code>을 누르고, 확인 창에서 지워질 디스크가 맞는지 본 다음 <code>지우고 복제</code>를 누른다.</li>
 </ol>
-<p><img src="img/disk.png?v=18924b97" width="1280" height="960" alt="디스크 복제" loading=lazy></p>
+<p><img src="img/disk.png?v=027df3f8" width="1280" height="960" alt="디스크 복제" loading=lazy></p>
 <p>대상이 원본보다 작으면 아래쪽에 <code>대상이 더 작으므로 빈 공간을 줄여서 복제합니다.</code>라고 나온다. 원본에 든 내용이 들어가는 크기면 그대로 시작하면 된다. 들어가지 않으면 최소 몇 GB가 필요한지 알려 준다.</p>
-<p><img src="img/disk-confirm.png?v=a5ecbd3d" width="1280" height="960" alt="복제 확인" loading=lazy></p>
+<p><img src="img/disk-confirm.png?v=b3dbe1ce" width="1280" height="960" alt="복제 확인" loading=lazy></p>
 <p>진행 중에는 전원을 끄거나 디스크를 빼지 않는다.</p>
-<p><img src="img/disk-run.png?v=4eb7102c" width="1280" height="960" alt="복제 진행" loading=lazy></p>
+<p><img src="img/disk-run.png?v=6ad0d52b" width="1280" height="960" alt="복제 진행" loading=lazy></p>
 <p>끝나면 디스크 하나를 분리하고 켠다.</p>
 <p>더 큰 디스크로 옮기면서 Windows 공간도 늘리려면 <code>옵션</code>을 펼쳐 <code>파티션 크기</code>를 <code>대상 디스크가 더 크면 늘리기</code>로 바꾼다. 디스크가 고장 나 읽기 오류가 나면 같은 곳에서 <code>읽을 수 없는 부분은 건너뛰고 계속하기</code>를 켠다.</p>
-<p><img src="img/disk-options.png?v=faed1b01" width="1280" height="960" alt="복제 옵션" loading=lazy></p>
+<p><img src="img/disk-options.png?v=6d48de9f" width="1280" height="960" alt="복제 옵션" loading=lazy></p>
 <h2 id="강의실-pc에-한꺼번에-배포하기">강의실 PC에 한꺼번에 배포하기</h2>
 <p>원본 PC 한 대를 USB로 켜서 서버로 쓰고, 나머지 PC는 랜으로 켠다. USB는 한 개면 된다.</p>
 <h3 id="1-원본-pc-준비">1. 원본 PC 준비</h3>
@@ -130,7 +133,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>원본 PC에 USB를 꽂아 켜고 <code>여러 PC에 배포</code>를 고른다.</li>
 <li><code>디스크</code>에서 원본 디스크를 고른다.</li>
 </ol>
-<p><img src="img/deploy.png?v=368980d8" width="1280" height="960" alt="배포 설정" loading=lazy></p>
+<p><img src="img/deploy.png?v=5f57b953" width="1280" height="960" alt="배포 설정" loading=lazy></p>
 <ol start="4">
 <li><code>IP 주소 할당</code>을 정한다.
    - 강의실 네트워크를 그대로 쓰면 <code>지금 네트워크의 공유기나 서버가 할당</code>
@@ -142,18 +145,20 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p><img src="img/pxe.png?v=7ba33a6e" width="1024" height="768" alt="랜으로 켜서 받고 있는 PC" loading=lazy></p>
 <p>받는 PC에는 이름, 진행률, 남은 용량, 남은 시간이 크게 나온다. 멀리서도 구별되게 기다릴 때는 회색, 받을 때는 파랑, 끝나면 초록, 실패하면 주황이다. <code>Enter</code>를 누르면 자세한 기록이 나온다.</p>
 <p>그대로 두면 저절로 넘어가고, 준비된 PC가 서버 화면에 한 줄씩 나타난다. 랜 부팅이 안 되는 PC는 USB를 하나 더 만들어 켜고 <code>배포 받기</code>를 고르면 같은 목록에 들어온다.</p>
-<p><img src="img/receive.png?v=6f7ba6ab" width="1280" height="960" alt="배포 받기" loading=lazy></p>
+<p><img src="img/receive.png?v=94024b05" width="1280" height="960" alt="배포 받기" loading=lazy></p>
 <h3 id="3-크기가-작은-pc가-있을-때">3. 크기가 작은 PC가 있을 때</h3>
 <p>디스크가 원본보다 작은 PC는 <code>디스크가 원본보다 작습니다.</code>로 표시된다. 다른 PC도 다 연결된 다음 <code>작은 디스크에 맞춰 다시 준비</code>를 누른다. 가장 작은 디스크에 맞춰 줄여서 준비하고, 큰 디스크를 쓰는 PC에서는 Windows 공간이 다시 늘어난다. 받을 PC는 켜 둔 채로 기다리면 된다.</p>
-<p><img src="img/deploy-small.png?v=bfdd2823" width="1280" height="960" alt="작은 디스크" loading=lazy></p>
+<p><img src="img/deploy-small.png?v=0fd6299f" width="1280" height="960" alt="작은 디스크" loading=lazy></p>
 <h3 id="4-배포-시작">4. 배포 시작</h3>
+<p>처음 배포하는 강의실이면 먼저 <code>전송 시험</code>을 누른다. PC마다 받는 속도와 막힌 것이 나오고, 디스크는 건드리지 않는다. 문제가 있으면 할 일이 함께 나온다.</p>
+<p><img src="img/deploy-test.png?v=91ef4143" width="1280" height="960" alt="전송 시험" loading=lazy></p>
 <p>연결된 PC가 다 보이면 <code>배포 시작</code>을 누른다. 그림의 PC는 예시다. PC 목록이 있으면 목록에 없는 PC는 체크가 꺼져 있어 지워지지 않는다. 받을 PC면 직접 체크한다. 체험판은 한 번에 2대까지 보낸다.</p>
-<p><img src="img/deploy-ready.png?v=f196cd43" width="1280" height="960" alt="배포할 PC" loading=lazy></p>
-<p><img src="img/deploy-run.png?v=416f3da0" width="1280" height="960" alt="배포 진행" loading=lazy></p>
+<p><img src="img/deploy-ready.png?v=77765ac0" width="1280" height="960" alt="배포할 PC" loading=lazy></p>
+<p><img src="img/deploy-run.png?v=5ee059b0" width="1280" height="960" alt="배포 진행" loading=lazy></p>
 <p>다 받은 PC는 알아서 다시 켜진다. 모두 <code>완료</code>가 되면 <code>배포 끝내기</code>를 누르고 원본 PC를 끈다.</p>
 <h3 id="5-실패한-pc가-있을-때">5. 실패한 PC가 있을 때</h3>
 <p>다른 PC는 계속 진행되니 서버를 끄지 않는다. 실패한 PC는 먼저 스스로 두 번 더 시도하고, 그래도 안 되면 이유와 함께 <code>다시 시도</code> 버튼이 나온다.</p>
-<p><img src="img/deploy-done.png?v=96951e8a" width="1280" height="960" alt="한 대가 실패한 배포" loading=lazy></p>
+<p><img src="img/deploy-done.png?v=42d0d8b4" width="1280" height="960" alt="한 대가 실패한 배포" loading=lazy></p>
 <p><img src="img/pxe-failed.png?v=62f68061" width="1024" height="768" alt="실패한 PC의 화면" loading=lazy></p>
 <ul>
 <li>실패한 PC의 화면에도 이유와 마지막 기록이 나온다. 그 자리에서 <code>R</code>을 눌러 다시 시도할 수 있다.</li>
@@ -169,15 +174,16 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>외장 디스크를 꽂거나 공유 폴더를 준비한다. 이 USB에는 저장하지 못한다.</li>
 <li><code>이미지로 저장</code>에서 저장 위치를 골라 <code>연결</code>을 누른다. 공유 폴더면 주소와 폴더 이름, 아이디, 비밀번호를 넣는다.</li>
 <li>저장할 디스크를 고르고 이름을 붙인다. 이름에는 영문과 숫자, <code>. _ -</code>만 쓴다.</li>
+<li>다른 사람이 열지 못하게 하려면 <code>이미지에 암호 걸기</code>를 켜고 암호를 넣는다. 암호를 잊으면 열 방법이 없다.</li>
 <li><code>저장 시작</code>을 누른다.</li>
 </ol>
-<p><img src="img/save.png?v=bbec1305" width="1280" height="960" alt="이미지로 저장" loading=lazy></p>
+<p><img src="img/save.png?v=83e6b9ed" width="1280" height="960" alt="이미지로 저장" loading=lazy></p>
 <h3 id="pc-한-대에-복원">PC 한 대에 복원</h3>
 <p><code>이미지에서 복원</code>에서 같은 위치를 연결하고 이미지와 대상 디스크를 고른다. 이미지에서 파티션 하나만 골라 복원할 수도 있다. 대상이 이미지의 원본보다 작아도 든 내용이 들어가면 복원할 수 있다. 이때는 이미지를 저장 위치에 한 번 풀고 줄여서 옮기므로 더 오래 걸린다. 들어가지 않으면 최소 몇 GB가 필요한지 나온다.</p>
-<p><img src="img/restore.png?v=06c292c1" width="1280" height="960" alt="이미지에서 복원" loading=lazy></p>
+<p><img src="img/restore.png?v=785b1dcb" width="1280" height="960" alt="이미지에서 복원" loading=lazy></p>
 <h3 id="여러-pc에-배포">여러 PC에 배포</h3>
 <p><code>여러 PC에 배포</code>에서 <code>보낼 내용</code>을 <code>저장해 둔 이미지</code>로 바꾸고 저장 위치를 연결한 뒤 이미지를 고른다. 처음에는 이미지를 저장 위치에 푸느라 디스크를 바로 보낼 때보다 준비가 오래 걸리고, 원본에서 쓰던 만큼 빈 공간이 있어야 한다. 푼 파일은 남겨 두므로 같은 이미지를 다시 배포할 때는 빨리 끝난다. 이미지를 지우면 같이 지워진다. 그다음은 디스크를 배포할 때와 같다. 작은 디스크를 쓰는 PC가 있을 때도 똑같이 <code>작은 디스크에 맞춰 다시 준비</code>를 누르면 된다.</p>
-<p><img src="img/deploy-image.png?v=2b22040b" width="1280" height="960" alt="이미지 배포" loading=lazy></p>
+<p><img src="img/deploy-image.png?v=5b1b6dd4" width="1280" height="960" alt="이미지 배포" loading=lazy></p>
 <p>이미지를 두는 곳은 NTFS나 ext4로 포맷한 디스크가 좋다. FAT32나 exFAT에서는 배포 준비가 몇 배 오래 걸리고, 원본보다 작은 디스크로는 보낼 수 없다.</p>
 <p>오래된 이미지는 <code>이미지 관리</code>에서 검사하거나 지운다.</p>
 <h2 id="pc-한-대에-랜으로-직접-복제하기">PC 한 대에 랜으로 직접 복제하기</h2>
@@ -187,7 +193,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>화면에 나온 IP를 적어 둔다.</li>
 <li>보내는 PC에 <code>준비됐습니다</code>가 나오면, 받는 PC에서 <code>받는 PC</code>를 고르고 그 IP를 넣어 <code>받기 시작</code>을 누른다.</li>
 </ol>
-<p><img src="img/remote-send.png?v=26f36b03" width="1280" height="960" alt="보내는 PC" loading=lazy></p>
+<p><img src="img/remote-send.png?v=7de3a1fa" width="1280" height="960" alt="보내는 PC" loading=lazy></p>
 <p>받는 쪽을 먼저 시작하면 연결하지 못하고 끝난다. 그때는 <code>다시 시도</code>를 누른다. 받는 디스크는 원본과 크기가 같거나 커야 한다.</p>
 <h2 id="복제한-pc-확인하기">복제한 PC 확인하기</h2>
 <p>복제한 PC를 처음 켜면 이름과 IP를 바꾸느라 한두 번 저절로 다시 시작한다. 검은 창이 잠깐 보였다 사라지는 것도 정상이다. <code>PC 고유값(SID) 새로 만들기</code>를 골랐으면 몇 분 더 걸린다. 바탕 화면이 나온 뒤에도 인증은 뒤에서 계속 진행되니 5분쯤 켜 둔다.</p>
@@ -237,11 +243,12 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p>이미 복제한 PC는 다시 복제하지 않고 Windows 설정에서 직접 바꿔도 된다.</p>
 <h2 id="고장-검사">고장 검사</h2>
 <p><code>PC 검사</code>에서 메모리, CPU, 디스크를 골라 <code>검사 시작</code>을 누른다. <code>빠르게</code>는 10분 안팎이고 <code>꼼꼼하게</code>는 한 시간 반에 디스크 전체를 읽는 시간이 더 걸린다. 디스크에는 쓰지 않으므로 자료가 있는 PC에서도 쓸 수 있다.</p>
-<p><img src="img/check.png?v=17959089" width="1280" height="960" alt="PC 검사" loading=lazy></p>
-<p><img src="img/check-done.png?v=65cae01a" width="1280" height="960" alt="검사 결과" loading=lazy></p>
-<p>결과는 <code>정상</code>, <code>주의</code>, <code>고장 의심</code>으로 나오고 USB의 <code>logs</code> 폴더에도 남는다. 메모리가 의심되면 부팅 메뉴의 <code>진단</code>에서 Memtest86+를 하룻밤 돌려 확인한다. HP PC는 <code>복구 도구</code>의 HP 진단을 쓰면 AS에 필요한 고장 코드를 얻을 수 있다. Lenovo PC는 <code>Lenovo Diagnostics</code>를 쓰고, Dell PC는 전원을 켜자마자 <code>F12</code>를 눌러 <code>Diagnostics</code>를 고른다.</p>
+<p><img src="img/check.png?v=98b46b32" width="1280" height="960" alt="PC 검사" loading=lazy></p>
+<p><img src="img/check-done.png?v=4dbecbc9" width="1280" height="960" alt="검사 결과" loading=lazy></p>
+<p>결과는 <code>정상</code>, <code>주의</code>, <code>고장 의심</code>으로 나오고 USB의 <code>logs</code> 폴더에도 남는다. 메모리가 의심되면 부팅 메뉴의 <code>복구와 진단 도구</code>에서 Memtest86+를 하룻밤 돌려 확인한다. HP PC는 <code>복구와 진단 도구</code>의 HP 진단을 쓰면 AS에 필요한 고장 코드를 얻을 수 있다. Lenovo PC는 <code>Lenovo Diagnostics</code>를 쓰고, Dell PC는 전원을 켜자마자 <code>F12</code>를 눌러 <code>Diagnostics</code>를 고른다.</p>
 <h2 id="windows-pe로-고치기">Windows PE로 고치기</h2>
-<p>Windows가 켜지지 않는 PC에서 쓴다. 부팅 메뉴에서 <code>복구 도구</code>, <code>Windows PE</code>를 고른다. 메모리가 4GB 이상 필요하다.</p>
+<p>Windows가 켜지지 않는 PC에서 쓴다. 부팅 메뉴에서 <code>복구와 진단 도구</code>, <code>Windows PE</code>를 고른다. 메모리가 4GB 이상 필요하다.</p>
+<p><img src="img/pe.png?v=8cda05fa" width="1024" height="768" alt="Windows PE" loading=lazy></p>
 <ul>
 <li>시작 메뉴에 복구, 백업, 파티션, 암호, 바이러스 검사, 하드웨어 검사 프로그램이 종류별로 들어 있다. 화면은 한국어이고, 한국어를 지원하지 않는 프로그램만 영어로 나온다.</li>
 <li><code>pc-list.json</code>에 이 PC가 있으면 IP를 저절로 넣는다. 없으면 자동(DHCP)으로 받는다.</li>
@@ -259,7 +266,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p>부팅 방식이나 디스크 방식이 달라지면 Windows가 켜지지 않을 수 있으니 한 대에 먼저 해 본다.</p>
 <p>웹 사이트 바로 가기나 AI 도구를 넣는 방법은 <a href="features.html#105-내-파일">기능명세서</a>에 있다.</p>
 <h2 id="windows-11-새로-설치하기">Windows 11 새로 설치하기</h2>
-<p><code>복구 도구</code>에서 <code>Windows 11 에듀케이션 설치</code>를 고른다. 설치할 디스크만 고르면 되고, 에디션은 묻지 않는다. 인터넷이 없어도 되고 Microsoft 계정 대신 PC에서 쓸 계정 이름만 넣으면 된다. TPM이나 Secure Boot가 없는 PC에도 설치된다. 다만 CPU가 SSE4.2를 지원하지 않는 아주 오래된 PC에서는 켜지지 않는다.</p>
+<p><code>복구와 진단 도구</code>에서 <code>Windows 11 에듀케이션 설치</code>를 고른다. 설치할 디스크만 고르면 되고, 에디션은 묻지 않는다. 인터넷이 없어도 되고 Microsoft 계정 대신 PC에서 쓸 계정 이름만 넣으면 된다. TPM이나 Secure Boot가 없는 PC에도 설치된다. 다만 CPU가 SSE4.2를 지원하지 않는 아주 오래된 PC에서는 켜지지 않는다.</p>
 <p><img src="img/win11.png?v=dbccc7fb" width="1024" height="768" alt="Windows 11 설치" loading=lazy></p>
 <p>설치한 뒤 <code>설정 &gt; 시스템 &gt; 정품 인증</code>에서 키를 넣는다. <code>keys.env</code>는 복제한 PC에만 적용된다.</p>
 <h2 id="이럴-때는">이럴 때는</h2>
@@ -308,11 +315,11 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <td>SystemRescue와 Memtest86+는 BIOS에서 Secure Boot를 끄고 켠다. 끝나면 다시 켠다.</td>
 </tr>
 <tr>
-<td><code>복구 도구</code>가 메뉴에 없다</td>
+<td><code>복구와 진단 도구</code>가 메뉴에 없다</td>
 <td>USB를 만들 때 도구를 고르지 않았거나 구형 BIOS(Legacy)로 켜졌다. 부팅 목록에서 <code>UEFI</code>가 붙은 USB를 고른다.</td>
 </tr>
 <tr>
-<td><code>원본 Windows가 완전히 꺼지지 않았습니다</code></td>
+<td><code>원본 Windows가 완전히 꺼지지 않았습니다</code>, <code>Windows 파티션을 열지 못해 PC 설정을 넣지 못했습니다</code></td>
 <td>원본을 켜서 Shift를 누른 채 <code>시스템 종료</code>로 끄고 다시 한다.</td>
 </tr>
 <tr>
@@ -344,12 +351,59 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <td><code>설정</code>에서 주소를 직접 넣거나 자동으로 받는다.</td>
 </tr>
 <tr>
-<td>화면이 검거나 그래픽 화면이 안 나온다</td>
-<td>부팅 메뉴에서 <code>Clonezilla (텍스트 메뉴)</code>를 고른다. <code>고급 옵션</code>에는 안전 그래픽 모드가 있다.</td>
+<td>화면이 검거나 이상하게 나온다</td>
+<td>부팅 메뉴의 <code>고급 옵션</code>에서 <code>화면이 이상할 때</code> 두 가지를 차례로 골라 본다.</td>
+</tr>
+<tr>
+<td>켜지다가 멈춘다</td>
+<td><code>Esc</code>를 눌러 어디서 멈췄는지 본다. <code>고급 옵션</code>의 <code>호환 모드</code>로 켜 본다.</td>
+</tr>
+<tr>
+<td>복제한 Windows가 파란 화면(INACCESSIBLE_BOOT_DEVICE)에서 멈춘다</td>
+<td><code>받는 PC에 맞는 드라이버 넣기</code>를 켜고 다시 복제한다.</td>
+</tr>
+<tr>
+<td>Windows 11을 설치할 때 디스크가 나오지 않는다</td>
+<td>USB를 업데이트하지 말고 <code>지우고 새로 만들기</code>로 다시 만든다. 1.1.0부터 설치 프로그램에 저장 장치 드라이버가 들어 있다.</td>
 </tr>
 </tbody>
 </table></div>
-<p>멀티캐스트 배포나 이미지 암호화처럼 그래픽 화면에 없는 기능은 <code>설정</code> 화면 아래의 <code>텍스트 메뉴 열기</code>에서 쓴다. 공식 Clonezilla 메뉴가 그대로 나온다.</p>
+<h3 id="네트워크-스위치-때문에-막힐-때">네트워크 스위치 때문에 막힐 때</h3>
+<p><code>전송 시험</code>을 누르면 어느 것이 막혔는지 PC마다 나온다. 대부분은 스위치 설정을 건드리지 않고 피할 수 있다.</p>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>시험 결과나 증상</th>
+<th>할 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>랜 부팅 응답이 이 PC까지 오지 않습니다</code></td>
+<td>받을 PC를 USB로 켜고 <code>배포 받기</code>를 고른다.</td>
+</tr>
+<tr>
+<td><code>PC끼리 통신이 막혀 있습니다</code></td>
+<td>전송 방식을 <code>멀티캐스트</code>로 바꾼다.</td>
+</tr>
+<tr>
+<td><code>멀티캐스트를 받지 못합니다</code></td>
+<td><code>비트토렌트</code>로 바꾼다. 둘 다 막혔으면 <code>브로드캐스트</code>를 고르고 속도 제한을 100Mbps로 건다.</td>
+</tr>
+<tr>
+<td>보내기 시작하면 연결이 끊긴다</td>
+<td>속도 제한을 100Mbps로 걸고 다시 시험한다.</td>
+</tr>
+<tr>
+<td><code>1Gbps보다 느리게 연결돼 있습니다</code></td>
+<td>랜선이나 스위치 단자를 바꾼다.</td>
+</tr>
+<tr>
+<td>연결 표시등은 켜지는데 아무것도 되지 않는다</td>
+<td>등록된 장치만 쓰게 한 포트다. 전산실에 요청하거나, 따로 떨어진 스위치에 PC를 모으고 <code>이 PC가 할당</code>으로 배포한다.</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="원인-찾기">원인 찾기</h2>
 <p>기록은 USB의 <code>logs</code> 폴더에 날짜 순서로 쌓인다.</p>
 <div class="wide" tabindex="0"><table>
@@ -418,7 +472,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.1.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>

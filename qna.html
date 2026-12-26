@@ -16,7 +16,7 @@
 <link rel="icon" href="labclone.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin>
-<link rel="stylesheet" href="style.css?v=c74d9a95">
+<link rel="stylesheet" href="style.css?v=5e601657">
 </head>
 <body>
 <div class="wash" aria-hidden="true"></div>
@@ -46,7 +46,9 @@
 <div class="list glass">
 <details id="한-대로-100대까지-한꺼번에-복제되나요"><summary><span>한 대로 100대까지 한꺼번에 복제되나요?</span></summary><div class="answer"><p>네. 구입한 키는 대수를 따로 정하지 않았으면 제한이 없습니다. 먼저 받은 PC가 다른 PC에도 나눠 주는 방식이라 대수가 늘어도 그만큼 느려지지 않습니다. 랜으로 켤 때는 PC마다 0.44GB를 서버에서 받아 가니 20~30대씩 나눠서 켜는 게 빠릅니다.</p></div></details>
 <details id="원본-pc-디스크에서-바로-배포할-수-있나요"><summary><span>원본 PC 디스크에서 바로 배포할 수 있나요?</span></summary><div class="answer"><p>네. 원본 PC를 USB로 켜고 <code>여러 PC에 배포</code>를 누르면 <code>보낼 내용</code>이 <code>이 PC의 디스크</code>로 되어 있습니다. 디스크만 고르고 <code>배포 준비</code>를 누르세요. 이미지를 먼저 만들 필요는 없습니다. 원본 PC를 계속 써야 한다면 이미지로 저장해 두고 <code>저장해 둔 이미지</code>로 배포하면 됩니다.</p></div></details>
-<details id="멀티캐스트로도-보낼-수-있나요"><summary><span>멀티캐스트로도 보낼 수 있나요?</span></summary><div class="answer"><p>네. 다만 기본값인 비트토렌트를 권합니다. 먼저 받은 PC가 나눠 주고, 실패한 PC만 다시 받을 수 있습니다. 멀티캐스트와 브로드캐스트는 모든 PC가 동시에 시작해야 하고 가장 느린 PC의 속도에 맞춰집니다. 꼭 필요하면 <code>설정</code> → <code>텍스트 메뉴 열기</code> → <code>네트워크 배포</code>에서 고르세요.</p></div></details>
+<details id="멀티캐스트로도-보낼-수-있나요"><summary><span>멀티캐스트로도 보낼 수 있나요?</span></summary><div class="answer"><p>네. <code>전송 방식</code>에서 비트토렌트, 멀티캐스트, 브로드캐스트 가운데 고릅니다. 보통은 기본값인 비트토렌트가 낫습니다. 먼저 받은 PC가 나눠 주고, 실패한 PC만 바로 다시 받습니다. 멀티캐스트와 브로드캐스트는 모든 PC가 같이 시작하고 가장 느린 PC의 속도에 맞춰집니다. 스위치가 PC끼리의 통신을 막을 때 쓰세요.</p></div></details>
+<details id="스위치-때문에-배포가-막히면-어떻게-하나요"><summary><span>스위치 때문에 배포가 막히면 어떻게 하나요?</span></summary><div class="answer"><p>연결된 PC가 보이면 <code>전송 시험</code>을 눌러 보세요. PC마다 받는 속도와 막힌 것, 할 일이 나옵니다. 랜 부팅이 막혔으면 받을 PC를 USB로 켜고, PC끼리 막혔으면 멀티캐스트로 바꾸고, 보내는 순간 포트가 꺼지면 속도 제한을 거는 식으로 대부분 피할 수 있습니다. 등록된 장치만 쓰게 한 포트(802.1X, 포트 보안)는 전산실에서 열어 줘야 합니다. 증상별 할 일은 <a href="manual.html#네트워크-스위치-때문에-막힐-때">사용설명서</a>에 있습니다.</p></div></details>
+<details id="원본과-기종이-다른-pc에도-복제되나요"><summary><span>원본과 기종이 다른 PC에도 복제되나요?</span></summary><div class="answer"><p>네. <code>받는 PC에 맞는 드라이버 넣기</code>를 켜세요. 저장 장치와 유선 랜카드 드라이버는 USB에 든 것 가운데 맞는 것을 골라 넣고, 그래픽이나 소리 같은 나머지는 Windows 업데이트에서 받습니다.</p></div></details>
 <details id="시간은-얼마나-걸리나요"><summary><span>시간은 얼마나 걸리나요?</span></summary><div class="answer"><p>디스크에 든 용량과 랜 속도에 달렸습니다. 기가비트 랜으로 50GB를 보내면 계산상 7~8분입니다. 받는 디스크가 느리면 더 걸립니다.</p></div></details>
 <details id="원본보다-작은-디스크에도-복제되나요"><summary><span>원본보다 작은 디스크에도 복제되나요?</span></summary><div class="answer"><p>네, 안에 든 내용이 들어가기만 하면 됩니다. 64GB 디스크에서 10GB만 쓰고 있으면 16GB 디스크에도 들어갑니다. 원본은 건드리지 않습니다. NTFS와 ext2~4 파티션을 줄일 수 있고, 안 되는 경우는 <a href="features.html#13-제한">제한</a>에 적어 두었습니다.</p></div></details>
 <details id="한-대가-실패하면-처음부터-다시-해야-하나요"><summary><span>한 대가 실패하면 처음부터 다시 해야 하나요?</span></summary><div class="answer"><p>아니요. 다른 PC는 계속 받고, 실패한 PC만 세 번까지 알아서 시도합니다. 그래도 안 되면 서버와 그 PC 화면에 이유가 나옵니다. 고친 다음 서버에서 <code>다시 시도</code>를 누르거나 그 PC에서 <code>R</code>을 누르세요. 서버를 다시 켤 필요는 없습니다.</p></div></details>
@@ -108,7 +110,7 @@
   <p class="lead">체험판으로 PC 두 대에 먼저 써 보세요. 구입하시면 그 USB에 키만 넣고 계속 쓰면 됩니다.</p>
   <div class="keys"><a class="button main" href="download.html">체험판 내려받기</a><a class="button" href="buy.html">구입 안내</a><a class="button" href="qna.html#ask">문의하기</a></div>
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.0.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.1.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>

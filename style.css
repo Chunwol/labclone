@@ -104,7 +104,7 @@ figcaption { margin-bottom: 12px; color: #312e81; font-weight: 700; }
 .halves > * + * { border-left: 1px solid var(--line); }
 .halves p { margin-top: 10px; color: var(--ink-2); }
 .talk + .halves { margin-top: clamp(28px, 4vw, 48px); }
-pre { margin: 16px 0 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: #f5f7fe; color: #312e81; font: 400 .9063rem/1.7 "IBM Plex Mono", Consolas, "D2Coding", "Malgun Gothic", monospace; white-space: pre-wrap; word-break: break-word; }
+pre { margin: 16px 0 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: #f5f7fe; color: #312e81; font: 400 .9063rem/1.7 "IBM Plex Mono", Consolas, "Malgun Gothic", monospace; white-space: pre-wrap; word-break: break-word; }
 
 ul.points { display: grid; gap: 7px; margin-top: 16px; color: var(--ink-2); line-height: 1.6; }
 ul.points li { position: relative; padding-left: 26px; }
@@ -238,7 +238,7 @@ form label small { color: var(--ink-3); font-size: .9375rem; font-weight: 400; }
 .sheet tr + tr td, .sheet tbody td { border-top: 1px solid var(--line); }
 .mat pre { margin: 0; padding: 20px 22px; border: 0; background: #fff; box-shadow: 0 0 0 1px rgba(30, 41, 92, .08), 0 10px 26px rgba(49, 46, 129, .14); }
 .feature .more { margin-top: 14px; }
-.feature code, .answer code, .doc code, main code { font-family: "IBM Plex Mono", Consolas, "D2Coding", "Malgun Gothic", monospace; font-size: .92em; }
+.feature code, .answer code, .doc code, main code { font-family: "IBM Plex Mono", Consolas, "Malgun Gothic", monospace; font-size: .92em; }
 kbd { padding: 1px 7px; border: 1px solid var(--chip); border-radius: 6px; background: #fff; font: 600 .875em var(--font); }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 36px clamp(28px, 5vw, 72px); align-items: center; }
 .split h2 + p { margin-top: 16px; }

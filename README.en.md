@@ -17,9 +17,9 @@ This repository holds the website, the documents and the release files. LabClone
 3. Choose the USB drive and the tools. The program downloads what it needs, writes it to the drive and reads it back to verify.
 4. Start a PC from the drive. On HP PCs, press `F9` right after turning it on.
 
-| USB maker |
-|---|
-| ![Choose tools](img/usb-tools-en.png) |
+| USB maker | Boot menu |
+|---|---|
+| ![Choose tools](img/usb-tools-en.png) | ![Boot menu](img/boot-menu.png) |
 
 A drive that already has LabClone is not erased. The program checks it, rewrites only the files that changed and extends the date.
 
