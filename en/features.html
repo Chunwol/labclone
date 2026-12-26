@@ -35,7 +35,7 @@
 <tbody>
 <tr>
 <td>Product</td>
-<td>LabClone 1.2.0</td>
+<td>LabClone 1.3.0</td>
 </tr>
 <tr>
 <td>Purpose</td>
@@ -51,7 +51,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>This document states what version 1.2.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
+<p>This document states what version 1.3.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
 <ul>
 <li><a href="#1-terms-and-parts">1. Terms and parts</a></li>
 <li><a href="#2-feature-list">2. Feature list</a></li>
@@ -356,7 +356,7 @@
 <li>If a PC started from the drive stops with a kernel error, the remaining record is moved to <code>logs</code> and announced the next time it starts from the drive. The PC's firmware must be able to keep that record.</li>
 </ul>
 <h3 id="33-network-and-pc-list-f15">3.3 Network and PC list (F15)</h3>
-<p><img src="../img/settings.png?v=40ea2719" width="1280" height="960" alt="Settings" loading=lazy></p>
+<p><img src="../img/settings.png?v=7a5d6b08" width="1280" height="960" alt="Settings" loading=lazy></p>
 <ul>
 <li><code>pc-list.json</code> at the top of the drive is read at startup. Excel and CSV files are opened from the settings screen. See <a href="#101-pc-list">10.1</a>.</li>
 <li>If the list contains this PC's MAC address, its IP address is used. Otherwise the address comes from DHCP. You can choose between looking it up in the list, DHCP and entering it by hand.</li>
@@ -438,7 +438,7 @@
 <h2 id="4-cloning-and-images">4. Cloning and images</h2>
 <h3 id="41-clone-a-disk-f01">4.1 Clone a disk (F01)</h3>
 <p>Copies a whole disk to another disk in the same PC, including the partition layout and boot information. The target can be started right away.</p>
-<p><img src="../img/disk.png?v=027df3f8" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
+<p><img src="../img/disk.png?v=48794f42" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
 <p>Each disk shows its model, size, connection, serial number and partition layout. The dark part of the bar is the space in use.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -1025,7 +1025,7 @@
 <h2 id="7-pc-check">7. PC check</h2>
 <p>F14. Tests the parts of a PC one after another and reports <code>정상</code> (good), <code>주의</code> (caution), <code>고장 의심</code> (suspected fault) or <code>검사 못 함</code> (could not test) for each part. It can check this PC only, or many PCs started over the network at once from the server. Nothing is written to the disks.</p>
 <h3 id="71-checking-this-pc">7.1 Checking this PC</h3>
-<p><img src="../img/check-form.png?v=b4f45d47" width="1280" height="960" alt="Check settings" loading=lazy></p>
+<p><img src="../img/check-form.png?v=f8a82f74" width="1280" height="960" alt="Check settings" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1070,15 +1070,15 @@
 <tbody>
 <tr>
 <td>Memory</td>
-<td>4 minutes</td>
-<td>20 minutes</td>
+<td>5 minutes</td>
+<td>25 minutes</td>
 <td>2 hours</td>
 </tr>
 <tr>
 <td>CPU</td>
-<td>4 minutes</td>
-<td>20 minutes</td>
-<td>1 hour 30 minutes</td>
+<td>5 minutes</td>
+<td>25 minutes</td>
+<td>2 hours</td>
 </tr>
 <tr>
 <td>Graphics</td>
@@ -1103,12 +1103,12 @@
 <p>For disks, Quick reads 2,000 places, Normal 20,000 places and Thorough the whole disk, which takes hours on a large disk.</p>
 <ul>
 <li>The temperature of the CPU, disk, memory and graphics and the remaining time are shown during the check.</li>
-<li>If the PC switches off during a check, the next start from the USB drive tells you which part was being tested.</li>
+<li>If the PC switches off during a check, the next start from the USB drive tells you which part was being tested. If the kernel crashed, the record it left is read and you are told whether the CPU got an address wrong.</li>
 <li>With <code>다시 시작해 메모리 전체 검사</code> on, the PC restarts, tests all of its memory before any program is loaded, then comes back and continues with the rest. Quick uses 4 patterns, the others 17. It takes 1 to 5 minutes more.</li>
 <li>Repeat does not stop when a problem appears. It records the round in which it appeared. Run it overnight to find a fault that shows only now and then.</li>
 <li>After the check, <code>직접 확인</code> (check by hand) covers the screen (colours and dead pixels), keyboard, mouse, sound and USB ports. The answers go into the report.</li>
 </ul>
-<p><img src="../img/check-done.png?v=38bcc455" width="1280" height="960" alt="Check results" loading=lazy></p>
+<p><img src="../img/check-done.png?v=918e55cf" width="1280" height="960" alt="Check results" loading=lazy></p>
 <h3 id="72-methods-and-how-results-are-judged">7.2 Methods and how results are judged</h3>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -1128,20 +1128,20 @@
 </tr>
 <tr>
 <td>Memory</td>
-<td>Fills, moves and compares free memory. 4 to 16 bit patterns. If chosen, restarts to test the part used by programs as well. Reads the same row repeatedly to see whether its neighbours change (rowhammer). Fills memory, waits and reads it again (Normal and Thorough)</td>
+<td>Fills, moves and compares free memory. 4 to 16 bit patterns. Fills it with large calculations and checks them. If chosen, restarts to test the part used by programs as well. Reads the same row repeatedly to see whether its neighbours change (rowhammer). Fills memory, waits and reads it again (Normal and Thorough)</td>
 <td>Any value differs. The memory controller has recorded errors</td>
 <td>Rowhammer changed a value. Less than 70% of the installed memory is usable. Running faster than its rating. 85 °C or more</td>
 </tr>
 <tr>
 <td>CPU</td>
-<td>Repeats matrix, compression and floating-point calculations and compares the results. Multiplies very large numbers on every core and compares them with known answers. Loads each core alone, then all together. Changes the load suddenly</td>
-<td>A wrong result or a stop under load. 100 °C or more</td>
+<td>Repeats matrix, compression and floating-point calculations and compares the results. Multiplies very large numbers on every core and compares them with known answers. Runs each core alone at its highest speed. Lets cores sleep for 0.02 to 20 ms, wakes them and gives them work with known answers. Loads all cores together and changes the load suddenly</td>
+<td>A wrong result or a stop under load. A test tool died for no reason. 100 °C or more</td>
 <td>95 °C or more. Slowed down because of heat. Below 70% of the base speed. One core over 25% slower than others of its kind. A 13th or 14th generation Intel CPU without the voltage fix</td>
 </tr>
 <tr>
 <td>Disk</td>
-<td>Health record (SMART), self-test, reading in 1 MB pieces, 4 KB response time. Reads unusually slow places a second time. Compares bad sectors and error counts before and after</td>
-<td>The disk predicts its failure. The self-test failed. Unreadable places. 20 or more places took over 0.5 seconds. Error counts rose during the check</td>
+<td>Health record (SMART), self-test, reading in 1 MB pieces, 4 KB response time. Reads unusually slow places a second time. All cores read the same places twice and compare them. Compares bad sectors and error counts before and after</td>
+<td>The disk predicts its failure. The self-test failed. Unreadable places. Two reads of the same place differ. 20 or more places took over 0.5 seconds. Error counts rose during the check</td>
 <td>Reallocated sectors. Up to 19 slow places. Places that are slow both times. Cable transfer errors rose. An occasional very late answer. 90% of its life used. Time spent above its limit temperature. A slower link than it supports</td>
 </tr>
 <tr>
@@ -1179,21 +1179,24 @@
 <ul>
 <li>Whatever part is being tested, the error records of the CPU, memory and PCIe devices are watched as well. Uncorrected errors count as a suspected fault, corrected ones as caution.</li>
 <li>Corrected errors are wrong values in the CPU cache or memory that were put right, and PCIe signals that arrived damaged and were sent again. The results are still correct, so a test that only reports pass or fail does not show them.</li>
-<li>The tools are stressapptest and stress-ng (memory, load), OpenDCDiag and Mlucas (CPU calculations), memtest_vulkan (graphics memory) and smartctl (disks). Their original output is in the report.</li>
+<li>Running cores alone and waking them from sleep is meant for CPUs that look healthy while every core is under steady load. A core running alone is at its highest speed with the least voltage to spare.</li>
+<li>If a few cores are wrong and the others get the same calculation right, the result names the cores and says the CPU is faulty. If more than half are wrong, it asks you to reset the BIOS settings first.</li>
+<li>A kernel error during any test is a suspected fault. If the address reported by the CPU differs from the one the instruction points to, the result says that no program error can cause this.</li>
+<li>The tools are y-cruncher, OpenDCDiag and Mlucas (CPU calculations), stressapptest and stress-ng (memory, load), memtest_vulkan (graphics memory), smartctl (disks) and a test written for LabClone. On a drive without y-cruncher only that step is shown as not tested. Update the drive to add it. y-cruncher is free for schools and individuals; business use needs permission from its author. Their original output is in the report.</li>
 <li>Reading stops after 100 unreadable places on a disk.</li>
 <li>Windows on a cloned PC also holds the records of the source PC, so only records made under the present PC name are used.</li>
 <li>Manufacturer, model, serial number, CPU, BIOS and memory modules are saved with the result.</li>
 </ul>
 <h3 id="73-checking-many-pcs">7.3 Checking many PCs</h3>
 <p>Change <code>검사할 PC</code> (PC to check) to <code>랜으로 켠 여러 PC</code> (PCs started over the network). This PC becomes the server and PCs started over the network appear in a list. The network settings are the same as in <a href="#51-deploy-to-many-pcs-f07">5.1</a>. It cannot run at the same time as a deployment.</p>
-<p><img src="../img/check-fleet.png?v=fbf2f04b" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
+<p><img src="../img/check-fleet.png?v=f33fe60e" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
 <ul>
 <li>Check one PC, several, or all of them with <code>전체 선택</code>. Parts, time and repeat are the same as for this PC.</li>
 <li>A PC started over the network first tests all of its memory with 4 patterns, so it appears in the list a little later. PCs with a legacy BIOS show a black screen meanwhile.</li>
 <li>You can start more PCs, or stop only the ones you choose, while others are being checked.</li>
 <li>Click a PC name for the details of that PC.</li>
 <li>The screen of each PC shows its name, progress and the result of each part. At the end the background turns green for good, brown for caution and orange for a suspected fault.</li>
-<li>A PC that switched off and came back during a check is shown as <code>검사하다 꺼짐</code>. One that has been silent for 60 seconds is shown as <code>연결 끊김</code>.</li>
+<li>A PC that switched off and came back during a check is shown as <code>검사하다 꺼짐</code>. One that has been silent for 60 seconds is shown as <code>연결 끊김</code>. If its kernel sent a crash record, or it stays silent for 5 minutes, it changes to <code>검사하다 꺼짐</code> and counts as a suspected fault. It returns to the running check if it is heard from again.</li>
 </ul>
 <h3 id="74-reports">7.4 Reports</h3>
 <div class="wide" tabindex="0"><table>
@@ -1487,6 +1490,11 @@
 <td>0.5 GB</td>
 </tr>
 <tr>
+<td>github.com</td>
+<td>y-cruncher, used by the CPU and memory tests</td>
+<td>0.04 GB</td>
+</tr>
+<tr>
 <td>hp.com</td>
 <td>Driver pack (HP WinPE Driver Pack), used for PCs of any make</td>
 <td>0.09 GB</td>
@@ -1564,7 +1572,7 @@
 <li><strong>Read back and verify.</strong> The new files are read back and compared, and the licence card is replaced.</li>
 </ol>
 <ul>
-<li>LabClone, the driver pack, Windows PE, SystemRescue and the PC maker tools are replaced separately.</li>
+<li>LabClone, the driver pack, y-cruncher, Windows PE, SystemRescue and the PC maker tools are replaced separately.</li>
 <li>Your own files are only checked, never changed. If one differs from when it was added, its name is shown.</li>
 <li>If this is interrupted, run it again to replace the remaining files. Do not start a PC from the drive before that.</li>
 <li>Windows 11 setup files are only checked. To move to a new build, or if they are damaged, erase the drive and create it again.</li>
@@ -1792,7 +1800,7 @@
 </tr>
 <tr>
 <td>PC가 받다가 멈췄습니다(커널 오류) (The PC stopped: kernel error)</td>
-<td>Test the memory and disk of that PC</td>
+<td>Test the CPU, memory and disk of that PC. If the record points strongly to the CPU, the message says so</td>
 </tr>
 <tr>
 <td>받다가 PC가 다시 켜졌습니다 (The PC restarted while receiving)</td>
@@ -1913,7 +1921,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.2.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.3.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>

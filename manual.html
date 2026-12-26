@@ -117,7 +117,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li><code>원본</code>과 <code>대상</code>을 하나씩 고른다.</li>
 <li><code>복제 시작</code>을 누르고, 확인 창에서 지워질 디스크가 맞는지 본 다음 <code>지우고 복제</code>를 누른다.</li>
 </ol>
-<p><img src="img/disk.png?v=027df3f8" width="1280" height="960" alt="디스크 복제" loading=lazy></p>
+<p><img src="img/disk.png?v=48794f42" width="1280" height="960" alt="디스크 복제" loading=lazy></p>
 <p>대상이 원본보다 작으면 아래쪽에 <code>대상이 더 작으므로 빈 공간을 줄여서 복제합니다.</code>라고 나온다. 원본에 든 내용이 들어가는 크기면 그대로 시작하면 된다. 들어가지 않으면 최소 몇 GB가 필요한지 알려 준다.</p>
 <p><img src="img/disk-confirm.png?v=b3dbe1ce" width="1280" height="960" alt="복제 확인" loading=lazy></p>
 <p>진행 중에는 전원을 끄거나 디스크를 빼지 않는다.</p>
@@ -247,13 +247,13 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <h3 id="이-pc만-검사">이 PC만 검사</h3>
 <ol>
 <li>PC를 USB로 켜고 <code>PC 검사</code>를 고른다.</li>
-<li>검사할 부품과 시간을 고른다. <code>빠르게</code>는 15분 안팎이다. 가끔 멈추는 PC는 <code>꼼꼼하게</code>에 <code>멈출 때까지 되풀이하기</code>를 골라 하룻밤 돌린다.</li>
+<li>검사할 부품과 시간을 고른다. <code>빠르게</code>는 15분 안팎이다. 가끔 멈추거나 복사하다 실패하는 PC는 <code>꼼꼼하게</code>에 <code>멈출 때까지 되풀이하기</code>를 골라 하룻밤 돌린다.</li>
 </ol>
-<p><img src="img/check.png?v=e52ce129" width="1280" height="960" alt="PC 검사" loading=lazy></p>
+<p><img src="img/check.png?v=0b560757" width="1280" height="960" alt="PC 검사" loading=lazy></p>
 <ol start="3">
 <li><code>검사 시작</code>을 누른다. 끝나면 부품마다 <code>정상</code>, <code>주의</code>, <code>고장 의심</code>이 이유와 함께 나온다.</li>
 </ol>
-<p><img src="img/check-done.png?v=38bcc455" width="1280" height="960" alt="검사 결과" loading=lazy></p>
+<p><img src="img/check-done.png?v=918e55cf" width="1280" height="960" alt="검사 결과" loading=lazy></p>
 <ol start="4">
 <li><code>직접 확인</code>에서 화면, 키보드, 마우스, 소리, USB 단자를 눌러 보고 결과를 고른다. 보고서에 함께 적힌다.</li>
 </ol>
@@ -263,7 +263,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>검사할 PC를 랜으로 켠다. <a href="#2-받을-pc-켜기">배포할 때</a>와 같다. 켜진 PC가 목록에 나온다. 메모리 전체를 먼저 검사하느라 조금 늦게 나오고, 구형 BIOS PC는 그동안 화면이 까맣다. 끄지 말고 기다린다.</li>
 <li>한 대만 하려면 그 줄의 <code>검사</code>를 누른다. 여러 대면 체크하거나 <code>전체 선택</code>을 누르고 <code>검사 시작</code>을 누른다.</li>
 </ol>
-<p><img src="img/check-fleet.png?v=fbf2f04b" width="1280" height="960" alt="여러 PC 검사" loading=lazy></p>
+<p><img src="img/check-fleet.png?v=f33fe60e" width="1280" height="960" alt="여러 PC 검사" loading=lazy></p>
 <ol start="4">
 <li>PC 이름을 누르면 그 PC의 결과가 자세히 나온다. 학생 PC 화면도 색이 바뀌므로 교실을 돌면서 주황색 PC를 찾아도 된다.</li>
 </ol>
@@ -283,7 +283,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 </tr>
 <tr>
 <td>CPU</td>
-<td>BIOS 설정을 처음 값으로 되돌리고 냉각기를 청소한 다음 다시 검사한다.</td>
+<td>BIOS 설정을 처음 값으로 되돌리고 냉각기를 청소한 다음 다시 검사한다. 같은 코어가 또 틀리면 CPU를 바꾼다. 인텔 13·14세대는 인텔이 보증 기간을 늘렸으니 산 곳에 교환을 문의한다.</td>
 </tr>
 <tr>
 <td>디스크</td>
@@ -394,7 +394,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 </tr>
 <tr>
 <td><code>PC가 받다가 멈췄습니다(커널 오류)</code></td>
-<td>그 PC에서 <code>PC 검사</code>로 메모리와 디스크를 검사한다.</td>
+<td>그 PC에서 <code>PC 검사</code>로 CPU, 메모리, 디스크를 검사한다.</td>
 </tr>
 <tr>
 <td><code>연결 끊김</code></td>
@@ -526,7 +526,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.2.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.3.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>

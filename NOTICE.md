@@ -8,6 +8,7 @@
 | [stress-ng](https://github.com/ColinIanKing/stress-ng) | GPL-2.0-or-later |
 | [stressapptest](https://github.com/stressapptest/stressapptest) | Apache-2.0 |
 | [Mlucas](https://www.mersenneforum.org/mayer/README.html) | GPL-3.0 |
+| [y-cruncher](https://www.numberworld.org/y-cruncher/) (USB를 만들 때 공식 배포처에서 받음 / downloaded from its author when a drive is created) | [무료. 회사 업무는 허락 필요 / Free, commercial use needs permission](https://www.numberworld.org/y-cruncher/license.html) |
 | [OpenDCDiag](https://github.com/opendcdiag/opendcdiag) | [Apache-2.0](licenses/Apache-2.0.txt) |
 | [Memtest86+](https://www.memtest.org) | GPL-2.0 |
 | [memtest_vulkan](https://github.com/GpuZelenograd/memtest_vulkan) | [Zlib](licenses/memtest_vulkan.txt) |
