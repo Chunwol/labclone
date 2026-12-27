@@ -1,8 +1,9 @@
 // 첫 화면의 강의실 그림: 원본 한 대가 40대에 보내고, 한 대가 실패했다가 다시 받는다. 설명용이라 실제 시간과 다르다.
 (() => {
   const en = document.documentElement.lang === 'en', lab = document.getElementById('lab'), say = document.getElementById('say'), box = document.getElementById('seats')
+  if (!lab || !say || !box) return
   const COUNT = 40, WEAK = 11, still = matchMedia('(prefers-reduced-motion: reduce)').matches
-  const keys = Object.fromEntries([...document.querySelectorAll('[data-do]')].map((b) => [b.dataset.do, b]))
+  const keys = Object.fromEntries([...lab.querySelectorAll('[data-do]')].map((b) => [b.dataset.do, b]))
   const text = en ? {
     ready: 'The source PC is ready. The other 40 are waiting on the network.',
     send: 'Sending. PCs that already have a part pass it on to the others.',
@@ -21,11 +22,14 @@
   const seats = Array.from({ length: COUNT }, (_, i) => { const node = document.createElement('i'); node.textContent = i + 1; box.append(node); return { node, i } })
   let timer = 0, failed = false, cut = false
   const paint = (seat) => { seat.node.dataset.s = seat.state; seat.node.style.setProperty('--p', `${seat.p}%`) }
+  const setActive = (active) => {
+    for (const name in keys) keys[name].setAttribute('aria-selected', name === active ? 'true' : 'false')
+  }
   const enable = (...names) => { for (const name in keys) keys[name].disabled = !names.includes(name) }
   const reset = () => {
     clearInterval(timer); timer = 0; failed = false; cut = false
     for (const seat of seats) { Object.assign(seat, { state: 'wait', p: 0, hold: 0, speed: 1.5 + ((seat.i * 7) % 11) * .09 }); paint(seat) }
-    enable('start'); say.textContent = text.ready
+    enable('start'); setActive('start'); say.textContent = text.ready
   }
   const victim = () => seats.filter((one) => one.state === 'get' && one.i !== WEAK && one.p < 80)[7]
   const step = () => {
@@ -40,14 +44,13 @@
       if (seat.p === 100) seat.state = 'on'
       paint(seat)
     }
-    if (seats.every((seat) => seat.state === 'on')) { clearInterval(timer); timer = 0; enable('reset'); say.textContent = text.done }
+    if (seats.every((seat) => seat.state === 'on')) { clearInterval(timer); timer = 0; enable('reset'); setActive('reset'); say.textContent = text.done }
     else keys.cut.disabled = cut || !victim()
   }
   const acts = {
     start() {
-      const spot = box.getBoundingClientRect(); window.ripple?.(spot.left + spot.width / 2, spot.bottom)
-      enable('cut', 'reset'); say.textContent = text.send
-      if (still) { for (const seat of seats) { seat.state = 'on'; seat.p = 100; paint(seat) } enable('reset'); say.textContent = text.done; return }
+      enable('cut', 'reset'); setActive('start'); say.textContent = text.send
+      if (still) { for (const seat of seats) { seat.state = 'on'; seat.p = 100; paint(seat) } enable('reset'); setActive('reset'); say.textContent = text.done; return }
       for (const seat of seats) { seat.state = 'get'; paint(seat) }
       timer = setInterval(step, 90)
     },
@@ -55,7 +58,7 @@
       const seat = victim()
       if (!seat) return
       Object.assign(seat, { state: 'fault', p: 0, hold: 22, off: true, speed: seat.speed * 1.5 }); paint(seat); cut = true
-      keys.cut.disabled = true; say.textContent = text.cut(seat.i + 1)
+      keys.cut.disabled = true; setActive('cut'); say.textContent = text.cut(seat.i + 1)
     },
     reset,
   }
