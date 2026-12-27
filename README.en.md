@@ -13,7 +13,7 @@ This repository holds the website, the documents and the release files. LabClone
 ## Getting started
 
 1. Download [LabClone-USB.exe](https://github.com/Chunwol/labclone/releases/latest/download/LabClone-USB.exe) and run it on Windows 10 or 11.
-2. Enter your licence key. If you do not have one, press `Start the trial`: 7 days, 50 PCs per deployment. [How to buy](https://chunwol.github.io/labclone/en/buy.html)
+2. Enter your licence key. If you do not have one, press `Start the trial`: 30 days, 50 PCs per deployment. [How to buy](https://chunwol.github.io/labclone/en/buy.html)
 3. Choose the USB drive and the tools. The program downloads what it needs, writes it to the drive and reads it back to verify.
 4. Start a PC from the drive. On HP PCs, press `F9` right after turning it on.
 
@@ -36,7 +36,7 @@ The other screens are in the [manual](https://chunwol.github.io/labclone/en/manu
 
 ## Licence
 
-- LabClone: [license agreement](LICENSE). All rights reserved. Organisations with a licence key may use it, and the trial runs for 7 days.
+- LabClone: [license agreement](LICENSE). All rights reserved. Organisations with a licence key may use it, and the trial runs for 30 days.
 - Programs it ships with: each keeps its own licence. See [NOTICE.md](NOTICE.md) for the list and where to get the source.
 
 Contact: chunwol@kakao.com

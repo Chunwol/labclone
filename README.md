@@ -11,7 +11,7 @@
 ## 시작하기
 
 1. [LabClone-USB.exe](https://github.com/Chunwol/labclone/releases/latest/download/LabClone-USB.exe)를 받아 Windows 10이나 11에서 실행한다.
-2. 등록 키를 넣는다. 키가 없으면 `체험판으로 시작`을 누른다. 7일 동안, 배포 한 번에 50대까지 쓸 수 있다. [구입 안내](https://chunwol.github.io/labclone/buy.html)
+2. 등록 키를 넣는다. 키가 없으면 `체험판으로 시작`을 누른다. 30일 동안, 배포 한 번에 50대까지 쓸 수 있다. [구입 안내](https://chunwol.github.io/labclone/buy.html)
 3. USB와 넣을 도구를 고른다. 필요한 파일은 프로그램이 받아서 굽고, 다시 읽어 확인한다.
 4. PC를 이 USB로 켠다. HP는 전원을 켜고 `F9`를 누른다.
 
@@ -34,7 +34,7 @@
 
 ## 라이선스
 
-- 랩클론: [사용 계약](LICENSE). 모든 권리를 보유하며, 등록 키를 받은 기관이 쓸 수 있고 체험판은 7일이다.
+- 랩클론: [사용 계약](LICENSE). 모든 권리를 보유하며, 등록 키를 받은 기관이 쓸 수 있고 체험판은 30일이다.
 - 함께 들어 있는 프로그램: 각자의 라이선스를 따른다. 목록과 소스 받는 곳은 [NOTICE.md](NOTICE.md)에 있다.
 
 문의: chunwol@kakao.com
