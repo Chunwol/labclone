@@ -184,7 +184,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Start it from the drive and choose <code>여러 PC에 배포</code> (Deploy to many PCs).</li>
 <li>Choose the source under <code>디스크</code> (Disk).</li>
 </ol>
-<p><img src="../img/deploy.png?v=913fb0e9" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
+<p><img src="../img/deploy.png?v=bb8dae3d" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
 <ol start="4">
 <li>Leave <code>IP 주소 할당</code> (who assigns IP addresses) on <code>자동</code> (Automatic). If something on the network hands out addresses, it is used. If not, as in schools with fixed IP addresses, this PC hands them out. Only PCs starting from the network get one, from a separate range, so the addresses of other PCs are not disturbed.</li>
 <li>Press <code>배포 준비</code> (Prepare). This takes a few minutes.</li>
@@ -203,7 +203,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p>In a room where you have not deployed before, press <code>전송 시험</code> (Transfer test) first. It shows the speed of each PC and what is blocked, without touching the disks. If there is a problem, it also says what to do.</p>
 <p><img src="../img/deploy-test.png?v=f8ab7946" width="1280" height="960" alt="Transfer test" loading=lazy></p>
 <p>When all PCs are listed, press <code>배포 시작</code> (Start). If you use a PC list, PCs that are not on it are not ticked and will not be erased. Tick them yourself if they should receive the clone. For PCs that keep their old name and IP address, check the values shown. If a PC shows <code>다른 PC와 이름이 같음</code> (same name as another PC), give it a new name in the PC list. A trial sends to up to 50 PCs at a time. The PCs in the pictures are examples.</p>
-<p><img src="../img/deploy-ready.png?v=ce471250" width="1280" height="960" alt="PCs ready" loading=lazy></p>
+<p><img src="../img/deploy-ready.png?v=97bc2ae6" width="1280" height="960" alt="PCs ready" loading=lazy></p>
 <p><img src="../img/deploy-run.png?v=5c5bf5a6" width="1280" height="960" alt="Deploying" loading=lazy></p>
 <p>Tick the PCs one by one, or use <code>전체 선택</code> (Select all) and <code>전체 해제</code> (Clear all). While sending, the top shows overall progress, time left, data left and total speed, and each row shows the speed and disk temperature of that PC.</p>
 <p>SSDs run hot in summer. A PC close to its limit temperature takes short rests while copying and its temperature turns orange. It has not stopped, so leave it alone. Open a window or clear the space beside the case and it speeds up again.</p>
@@ -235,7 +235,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p><img src="../img/restore.png?v=a42bffbc" width="1280" height="960" alt="Restore from an image" loading=lazy></p>
 <h3 id="deploy-to-many-pcs">Deploy to many PCs</h3>
 <p>In <code>여러 PC에 배포</code>, change <code>보낼 내용</code> (What to send) to <code>저장해 둔 이미지</code> (A saved image), connect the location and choose the image. The first time, the image has to be unpacked at its location. This takes longer than sending a disk and needs as much free space as was used on the original disk. The unpacked file is kept, so the next deployment of the same image is quick. Deleting the image deletes it too. The rest works the same as deploying a disk, including fitting smaller disks.</p>
-<p><img src="../img/deploy-image.png?v=ae001bd2" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
+<p><img src="../img/deploy-image.png?v=8e84981b" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
 <p>Keep images on a disk formatted with NTFS or ext4. On FAT32 or exFAT, preparing takes several times longer and smaller disks cannot be used.</p>
 <p>Check or delete old images in <code>이미지 관리</code> (Manage images).</p>
 <h2 id="cloning-directly-to-one-pc-over-the-network">Cloning directly to one PC over the network</h2>
