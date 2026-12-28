@@ -1566,7 +1566,7 @@
 <td>None</td>
 </tr>
 <tr>
-<td>Read the whole drive back after writing</td>
+<td>Full check</td>
 <td>On: reads back everything that was written. Off: reads back part of it</td>
 <td>Off</td>
 </tr>
@@ -1598,7 +1598,7 @@
 </tr>
 <tr>
 <td>Read back and verify</td>
-<td>Reads the drive back and compares it: the first 64 KB of every file, plus 64 KB in every 4 MB of large files. With <code>Read the whole drive back after writing</code> it reads everything. The partition table is written last, so a drive that was stopped before that looks empty</td>
+<td>Reads the drive back and compares it: the first 64 KB of every file, plus 64 KB in every 4 MB of large files. With <code>Full check</code> it reads everything. The partition table is written last, so a drive that was stopped before that looks empty</td>
 </tr>
 </tbody>
 </table></div>
@@ -1682,7 +1682,7 @@
 </tbody>
 </table></div>
 <h3 id="92-update-and-renew-f20">9.2 Update and renew (F20)</h3>
-<p><img src="../img/usb-made-en.png?v=88277346" width="764" height="611" alt="A drive that already has LabClone" loading=lazy></p>
+<p><img src="../img/usb-made-en.png?v=4b0eb7c5" width="764" height="611" alt="A drive that already has LabClone" loading=lazy></p>
 <p>If you choose a drive made with LabClone, it is not erased. You choose one of these.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -1711,13 +1711,13 @@
 </tbody>
 </table></div>
 <ol>
-<li><strong>Check.</strong> Every file in the <a href="#103-files-on-the-drive">list</a> made when the drive was created is compared by size and hash. The first 32 KB of each file is read, plus 32 KB in every 4 MB of large files. With <code>Read the whole drive when checking</code> it reads everything.</li>
+<li><strong>Check.</strong> Every file in the <a href="#103-files-on-the-drive">list</a> made when the drive was created is compared by size and hash. The first 32 KB of each file is read, plus 32 KB in every 4 MB of large files. With <code>Full check</code> it reads everything.</li>
 <li><strong>Prepare files.</strong> Damaged files are downloaded and, for an update, the sets that have a new version. Skipped if there are none.</li>
 <li><strong>Write.</strong> The files are replaced and files that no longer exist in the new version are deleted.</li>
 <li><strong>Read back and verify.</strong> The new files are read back and compared, and the licence card is replaced.</li>
 </ol>
 <ul>
-<li>Damage in the parts that are not read shows up only when the whole drive is read.</li>
+<li>Damage in the parts that are not read shows up only with <code>Full check</code>.</li>
 <li>Windows rewrites the boot configuration files (<code>bcd</code>) of any connected drive while it is updating itself. Files changed this way are not reported as damaged.</li>
 <li>Drives made with 1.6.1 or older do not have the values for the partial check, so they are read in full the first time. The values are saved then, and later checks read only part of each file.</li>
 <li>LabClone, the driver pack, y-cruncher, Windows PE, SystemRescue and the PC maker tools are replaced separately.</li>

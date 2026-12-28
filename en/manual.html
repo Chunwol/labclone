@@ -123,20 +123,20 @@
 </ol>
 <p><img src="../img/usb-tools-en.png?v=2719f132" width="764" height="611" alt="Choose tools" loading=lazy></p>
 <ol start="6">
-<li>Check the drive once more and press <code>Erase and create</code>. After writing, the start of each file is read back to confirm it was written correctly. Turn on <code>Read the whole drive back after writing</code> to read everything, which takes about 10 more minutes with all tools. Use it for a new drive or one you do not trust.</li>
+<li>Check the drive once more and press <code>Erase and create</code>. After writing, the start of each file is read back to confirm it was written correctly. Turn on <code>Full check</code> to read everything, which takes about 10 more minutes with all tools. Use it for a new drive or one you do not trust.</li>
 <li>When <code>Your USB drive is ready</code> appears, unplug the drive. It has already been read back and verified.</li>
 </ol>
 <p>If you chose several drives, they all get the same contents. When their sizes differ, everything is made to fit the smallest, and the rest of the larger drives stays unused. If one drive is faulty and fails, the others are still finished, and the last page shows which one failed and why.</p>
 <p>Downloaded files are used again for the next drive.</p>
 <h3 id="renewing-and-updating">Renewing and updating</h3>
 <p>A drive works for one year (30 days for a trial) from the day it was created or renewed. The date is shown at the top left of the program on the drive. When it gets close, or when a new version comes out, plug the drive into a Windows PC and run <code>LabClone-USB.exe</code>. After you choose the drive, it asks what to do. If you choose several, they are done one after another.</p>
-<p><img src="../img/usb-made-en.png?v=88277346" width="764" height="611" alt="A drive that already has LabClone" loading=lazy></p>
+<p><img src="../img/usb-made-en.png?v=4b0eb7c5" width="764" height="611" alt="A drive that already has LabClone" loading=lazy></p>
 <ul>
 <li><code>Update and renew</code> appears only when there is a new version. It rewrites only what changed.</li>
 <li><code>Renew only</code> keeps the files and extends the date.</li>
 <li><code>Erase and start over</code> is for changing the tools.</li>
 </ul>
-<p>The first two begin by checking the files on the drive. Only the start of each file is read, so this is quick. Turn on <code>Read the whole drive when checking</code> to read everything. Drives made with 1.6.1 or older are read in full the first time. Damaged files are downloaded again and repaired. Your own files, such as <code>pc-list.json</code>, <code>keys.env</code>, <code>logs</code> and saved images, are left alone.</p>
+<p>The first two begin by checking the files on the drive. Only the start of each file is read, so this is quick. Turn on <code>Full check</code> to read everything. Drives made with 1.6.1 or older are read in full the first time. Damaged files are downloaded again and repaired. Your own files, such as <code>pc-list.json</code>, <code>keys.env</code>, <code>logs</code> and saved images, are left alone.</p>
 <h3 id="adding-your-own-files">Adding your own files</h3>
 <p>On a Windows PC the drive appears as <code>LABCLONE</code>. If you included Windows 11, <code>WIN11</code> and <code>WIN11-IMAGE</code> appear too. The files below go in the top folder of <code>LABCLONE</code>. If you are going to create several drives, keep them in one folder and select it with <code>Add my own files</code> on the page where you choose the tools.</p>
 <h3 id="pc-list-pc-listjson">PC list: <code>pc-list.json</code></h3>
