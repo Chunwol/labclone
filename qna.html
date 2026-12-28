@@ -37,7 +37,7 @@
 <details id="체험판은-어떻게-시작하나요"><summary><span>체험판은 어떻게 시작하나요?</span></summary><div class="answer"><p><a href="download.html">내려받기</a>에서 <code>LabClone-USB.exe</code>를 받아 실행하고 <code>체험판으로 시작</code>을 누르세요. 가입이나 신청은 없습니다. 30일 동안 모든 기능을 쓸 수 있고, 배포만 한 번에 50대까지입니다.</p></div></details>
 <details id="체험-기간은-언제부터-세나요"><summary><span>체험 기간은 언제부터 세나요?</span></summary><div class="answer"><p>USB는 만들거나 갱신한 날부터 30일 동안 쓸 수 있습니다. 체험판으로 USB를 만들고 갱신하는 건 PC마다 처음 시작한 날부터 30일입니다. 더 오래 써 봐야 하면 <a href="mailto:chunwol@kakao.com">메일</a>로 알려 주세요.</p></div></details>
 <details id="실행하니-windows의-pc-보호-창이-떠요"><summary><span>실행하니 <code>Windows의 PC 보호</code> 창이 떠요</span></summary><div class="answer"><p>코드 서명이 없는 프로그램이라 뜨는 창입니다. <code>추가 정보</code>, <code>실행</code>을 차례로 누르면 됩니다. 받은 파일이 맞는지 확인하려면 <a href="download.html">내려받기</a> 아래쪽의 SHA256 값과 비교해 보세요.</p></div></details>
-<details id="usb는-어떤-걸-준비하면-되나요"><summary><span>USB는 어떤 걸 준비하면 되나요?</span></summary><div class="answer"><p>기본만 넣으면 2GB, 도구를 전부 넣으면 16GB가 필요합니다. USB 3.0 이상이 좋습니다. 처음 쓰는 USB는 안에 든 내용이 모두 지워지니 미리 옮겨 두세요.</p></div></details>
+<details id="usb는-어떤-걸-준비하면-되나요"><summary><span>USB는 어떤 걸 준비하면 되나요?</span></summary><div class="answer"><p>기본만 넣으면 2GB, 도구를 전부 넣으면 16GB가 필요합니다. USB 3.0 이상이 좋습니다. 여러 개를 꽂으면 한꺼번에 만들 수 있습니다. 처음 쓰는 USB는 안에 든 내용이 모두 지워지니 미리 옮겨 두세요.</p></div></details>
 <details id="인터넷이-안-되는-곳에서도-쓸-수-있나요"><summary><span>인터넷이 안 되는 곳에서도 쓸 수 있나요?</span></summary><div class="answer"><p>네. 인터넷은 USB를 만들거나 갱신할 때만 필요합니다. 복제, 배포, 검사, Windows 11 설치는 인터넷 없이 됩니다.</p></div></details>
 <details id="mac이나-리눅스에서도-usb를-만들-수-있나요"><summary><span>Mac이나 리눅스에서도 USB를 만들 수 있나요?</span></summary><div class="answer"><p>USB를 만드는 프로그램은 Windows 10과 11에서만 돌아갑니다. 만든 USB는 운영체제와 상관없이 64비트 PC에서 켜집니다. Apple 칩을 쓰는 Mac은 안 됩니다.</p></div></details>
 </div></section>
@@ -61,7 +61,8 @@
 <details id="학교-네트워크에서-써도-괜찮나요"><summary><span>학교 네트워크에서 써도 괜찮나요?</span></summary><div class="answer"><p>네. 기본 설정은 지금 쓰는 공유기나 서버가 주는 IP를 그대로 받아 쓰기 때문에 다른 PC에 영향을 주지 않습니다. <code>이 PC가 할당</code>은 다른 네트워크와 떨어진 스위치에서만 고르세요.</p>
 <p>배포하는 동안에는 랜을 많이 쓰니 수업이 없을 때 하는 게 좋습니다. 같은 네트워크에서 랜으로 켠 다른 PC도 목록에 뜰 수 있습니다. 시작하기 전에 체크된 PC를 꼭 확인하세요. PC 목록을 넣어 두면 목록에 있는 PC만 체크됩니다.</p></div></details>
 <details id="무선-랜이나-노트북도-되나요"><summary><span>무선 랜이나 노트북도 되나요?</span></summary><div class="answer"><p>배포는 유선 랜으로만 됩니다. 랜 단자가 없는 노트북은 USB로 켜서 이미지를 복원하세요.</p></div></details>
-<details id="bitlocker가-켜진-pc도-복제되나요"><summary><span>BitLocker가 켜진 PC도 복제되나요?</span></summary><div class="answer"><p>복제는 됩니다. 대신 디스크 전체를 복사해서 오래 걸리고, 작은 디스크로 줄이거나 PC 이름과 IP를 바꾸는 건 안 됩니다. 원본에서 BitLocker를 먼저 끄는 게 좋습니다.</p></div></details>
+<details id="bitlocker가-켜진-pc도-복제되나요"><summary><span>BitLocker가 켜진 PC도 복제되나요?</span></summary><div class="answer"><p>네. 원본 PC의 Windows에 로그인해서 USB에 있는 <code>BitLocker-off</code>를 실행하세요. PC가 다시 시작될 때 USB로 켜면 풀려 있어서 다른 디스크와 똑같이 복제하고 배포할 수 있습니다. 복구 키를 몰라도 되고, 원본의 BitLocker는 다음에 Windows를 켜면 저절로 다시 켜집니다.</p>
+<p>Windows에 들어갈 수 없으면 화면에서 복구 키 48자리를 넣어 풀면 됩니다. Windows 비밀번호나 PIN으로는 풀 수 없습니다. 풀지 않고 복제하면 디스크 전체를 복사해서 오래 걸리고, 받은 PC가 켜질 때 복구 키를 묻습니다.</p></div></details>
 <details id="리눅스가-설치된-pc도-되나요"><summary><span>리눅스가 설치된 PC도 되나요?</span></summary><div class="answer"><p>네. ext2~4, XFS, Btrfs, F2FS는 쓰는 만큼만 복사하고, 다른 파일 시스템은 전체를 복사합니다. 이름과 IP를 바꾸는 기능은 Windows에서만 됩니다.</p></div></details>
 </div></section>
 <section>
@@ -118,7 +119,7 @@
   <p class="lead">체험판으로 먼저 써 보세요. 한 번에 50대까지 배포됩니다. 구입하시면 그 USB에 키만 넣고 계속 쓰면 됩니다.</p>
   <div class="keys"><a class="button main" href="download.html">체험판 내려받기</a><a class="button" href="buy.html">구입 안내</a><a class="button" href="qna.html#ask">문의하기</a></div>
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.6.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.6.1-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>

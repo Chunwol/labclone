@@ -46,11 +46,11 @@
 <li>화면에서 주황색으로 표시한 디스크는 내용이 모두 지워진다. 시작하기 전에 확인 창이 한 번 더 뜨니 모델과 용량, S/N을 보고 누른다.</li>
 <li>원본 디스크에는 쓰지 않는다.</li>
 <li>원본 PC는 Windows에서 <strong>Shift를 누른 채 <code>시스템 종료</code></strong> 를 눌러 끈다. 그냥 꺼도 복제되고 PC 이름과 IP도 들어가지만, Windows가 절전 상태로 남겨 둔 내용은 버린다.</li>
-<li>원본에 BitLocker가 걸려 있으면 먼저 끈다. 켜진 채로도 복제되지만 디스크를 통째로 옮겨 오래 걸리고, PC 이름과 IP를 바꾸지 못한다.</li>
+<li>원본에 BitLocker가 걸려 있으면 <a href="#원본에-bitlocker가-걸려-있을-때">먼저 푼다</a>. 걸린 채로도 복제되지만 디스크를 통째로 옮겨 오래 걸리고, 다른 PC에서 켜면 복구 키를 묻고, PC 이름과 IP를 바꾸지 못한다.</li>
 <li>같은 디스크를 복제한 뒤 두 개를 한 PC에 꽂은 채 켜지 않는다. Windows가 디스크를 혼동한다.</li>
 </ul>
 <h2 id="usb-만들기">USB 만들기</h2>
-<p>Windows 10이나 11 PC와 USB 한 개가 필요하다. 등록 키가 없으면 체험판으로 만든다. USB 용량은 기본 구성이면 2GB, 도구를 모두 넣으면 16GB다.</p>
+<p>Windows 10이나 11 PC와 USB가 필요하다. USB는 여러 개를 한 번에 만들 수 있다. 등록 키가 없으면 체험판으로 만든다. USB 용량은 기본 구성이면 2GB, 도구를 모두 넣으면 16GB다.</p>
 <ol>
 <li><a href="https://github.com/Chunwol/labclone/releases/latest/download/LabClone-USB.exe">LabClone-USB.exe</a>를 받아 빈 폴더에 두고 실행한다. 받은 파일을 같은 곳의 <code>LabClone-files</code> 폴더에 모아 두므로, 도구를 모두 넣으려면 그 드라이브에 42GB쯤 비어 있어야 한다. 27GB만 비어 있어도 만들 수 있지만 USB에 쓰는 데 훨씬 오래 걸린다.</li>
 <li><code>Windows의 PC 보호</code> 창이 뜨면 <code>추가 정보</code>, <code>실행</code>을 차례로 누른다. 코드 서명을 하지 않아서 나오는 창이다. 이어서 관리자 권한을 물으면 <code>예</code>를 누른다.</li>
@@ -58,9 +58,9 @@
 </ol>
 <p><img src="img/usb-key.png?v=3a33a3b6" width="764" height="612" alt="등록 키 넣기" loading=lazy></p>
 <ol start="4">
-<li>USB를 고른다. <strong>LabClone이 들어 있지 않은 USB는 내용이 모두 지워진다.</strong> 이름과 용량을 꼭 확인한다.</li>
+<li>USB를 고른다. 여러 개를 고르면 한꺼번에 만든다. <strong>LabClone이 들어 있지 않은 USB는 내용이 모두 지워진다.</strong> 이름과 용량을 꼭 확인한다.</li>
 </ol>
-<p><img src="img/usb-disk.png?v=254fb08f" width="776" height="618" alt="USB 고르기" loading=lazy></p>
+<p><img src="img/usb-disk.png?v=c4f41f33" width="776" height="618" alt="USB 고르기" loading=lazy></p>
 <ol start="5">
 <li>넣을 도구를 고른다. <code>디스크 복제와 PC 검사</code>는 항상 들어간다. Windows 11 설치를 고르면 최신 한국어 Windows 11을 Microsoft에서 받아 에듀케이션만 뽑아 넣는다. 따로 준비할 파일은 없다. 6.4GB를 받고 다시 압축하므로 처음 한 번은 오래 걸린다.</li>
 </ol>
@@ -68,14 +68,15 @@
 <ol start="6">
 <li>지워질 USB가 맞는지 다시 보고 <code>지우고 만들기</code>를 누른다.</li>
 </ol>
-<p><img src="img/usb-ready.png?v=307f2d1e" width="776" height="618" alt="확인" loading=lazy></p>
+<p><img src="img/usb-ready.png?v=30f236be" width="776" height="618" alt="확인" loading=lazy></p>
 <ol start="7">
 <li><code>USB가 준비됐습니다</code>가 나오면 뽑는다. 쓴 내용을 다시 읽어 확인하는 것까지 끝난 상태다.</li>
 </ol>
 <p><img src="img/usb-end.png?v=c05e93ec" width="776" height="618" alt="완료" loading=lazy></p>
-<p>두 번째 USB부터는 받아 둔 파일을 써서 빨리 끝난다.</p>
+<p>여러 개를 골랐으면 모두 같은 내용이 들어간다. 크기가 다르면 가장 작은 USB에 맞추고, 큰 USB의 남는 자리는 쓰지 않는다. 하나가 고장 나서 실패해도 나머지는 끝까지 만들고, 마지막 화면에 실패한 USB와 이유가 나온다.</p>
+<p>받아 둔 파일은 다음 USB를 만들 때 다시 쓴다.</p>
 <h3 id="기한-갱신과-업데이트">기한 갱신과 업데이트</h3>
-<p>USB는 만들거나 갱신한 날부터 1년(체험판은 30일) 동안 쓰고, 기한은 USB로 켠 화면의 왼쪽 위에 나온다. 기한이 다가오거나 새 버전이 나오면 쓰던 USB를 Windows PC에 꽂고 <code>LabClone-USB.exe</code>를 실행한다. USB를 고르면 할 일을 묻는다.</p>
+<p>USB는 만들거나 갱신한 날부터 1년(체험판은 30일) 동안 쓰고, 기한은 USB로 켠 화면의 왼쪽 위에 나온다. 기한이 다가오거나 새 버전이 나오면 쓰던 USB를 Windows PC에 꽂고 <code>LabClone-USB.exe</code>를 실행한다. USB를 고르면 할 일을 묻는다. 여러 개를 고르면 하나씩 차례로 한다.</p>
 <p><img src="img/usb-made.png?v=7e97fb8e" width="776" height="618" alt="이미 만든 USB" loading=lazy></p>
 <ul>
 <li><code>업데이트하고 기한 갱신</code>은 새 버전이 있을 때만 나온다. 바뀐 파일만 새로 쓴다.</li>
@@ -126,13 +127,26 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p>끝나면 디스크 하나를 분리하고 켠다.</p>
 <p>더 큰 디스크로 옮기면서 Windows 공간도 늘리려면 <code>옵션</code>을 펼쳐 <code>파티션 크기</code>를 <code>대상 디스크가 더 크면 늘리기</code>로 바꾼다. 디스크가 고장 나 읽기 오류가 나면 같은 곳에서 <code>읽을 수 없는 부분은 건너뛰고 계속하기</code>를 켠다.</p>
 <p><img src="img/disk-options.png?v=5814fe76" width="1280" height="960" alt="복제 옵션" loading=lazy></p>
+<h2 id="원본에-bitlocker가-걸려-있을-때">원본에 BitLocker가 걸려 있을 때</h2>
+<p>원본을 고르면 그 아래에 <code>BitLocker가 걸려 있습니다</code>라고 나온다. 푸는 방법은 두 가지이고, 어느 쪽으로 풀어도 원본 디스크는 바뀌지 않는다.</p>
+<p><img src="img/bitlocker.png?v=1f2f04be" width="1024" height="768" alt="BitLocker 안내" loading=lazy></p>
+<p>Windows에 로그인할 수 있으면 복구 키가 없어도 된다.</p>
+<ol>
+<li>원본 PC를 Windows로 켜고 관리자 계정으로 로그인한다.</li>
+<li>USB를 꽂고 <code>LABCLONE</code> 드라이브에 있는 <code>BitLocker-off</code>를 실행한다.</li>
+<li><code>확인</code>을 누르면 PC가 다시 시작된다. 이때 <a href="#usb로-켜기">USB로 켠다</a>.</li>
+<li>원본을 고르면 <code>BitLocker를 풀어서 읽습니다</code>라고 나온다. 그대로 복제하거나 배포한다.</li>
+</ol>
+<p>드라이브를 해독하는 것이 아니라 잠깐 멈추는 것이라 바로 끝난다. Windows 드라이브의 BitLocker는 다음에 Windows를 켜면 저절로 다시 켜진다. 3번에서 USB가 아니라 Windows로 켜졌으면 처음부터 다시 한다. D:처럼 따로 잠근 드라이브는 저절로 켜지지 않으니 제어판의 BitLocker에서 <code>보호 다시 시작</code>을 누른다.</p>
+<p>Windows에 들어갈 수 없으면 <code>복구 키로 풀기</code>를 누르고 숫자 48자리를 넣는다. 줄표는 빼고 넣어도 된다. Microsoft 계정을 쓰는 PC는 휴대폰으로 <a href="https://aka.ms/myrecoverykey">aka.ms/myrecoverykey</a>에 들어가면 키를 볼 수 있다. 넣은 키는 저장하지 않는다. Windows 비밀번호나 PIN으로는 풀 수 없다.</p>
+<p>풀어서 복제한 PC에는 BitLocker가 꺼져 있다. 쓰려면 그 PC에서 새로 켠다.</p>
 <h2 id="강의실-pc에-한꺼번에-배포하기">강의실 PC에 한꺼번에 배포하기</h2>
 <p>원본 PC 한 대를 USB로 켜서 서버로 쓰고, 나머지 PC는 랜으로 켠다. USB는 한 개면 된다.</p>
 <h3 id="1-원본-pc-준비">1. 원본 PC 준비</h3>
 <ol>
 <li>원본 PC를 Shift를 누른 채 <code>시스템 종료</code>로 끈다.</li>
 <li>원본 PC에 USB를 꽂아 켜고 <code>여러 PC에 배포</code>를 고른다.</li>
-<li><code>디스크</code>에서 원본 디스크를 고른다.</li>
+<li><code>디스크</code>에서 원본 디스크를 고른다. BitLocker가 걸려 있다고 나오면 <a href="#원본에-bitlocker가-걸려-있을-때">먼저 푼다</a>.</li>
 </ol>
 <p><img src="img/deploy.png?v=bb8dae3d" width="1280" height="960" alt="배포 설정" loading=lazy></p>
 <ol start="4">
@@ -441,6 +455,14 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <td>원본을 켜서 Shift를 누른 채 <code>시스템 종료</code>로 끄고 다시 한다.</td>
 </tr>
 <tr>
+<td><code>BitLocker가 걸려 있습니다</code></td>
+<td><a href="#원본에-bitlocker가-걸려-있을-때">원본에 BitLocker가 걸려 있을 때</a>를 따라 푼다.</td>
+</tr>
+<tr>
+<td>복제한 PC가 켜질 때 BitLocker 복구 키를 묻는다</td>
+<td>풀지 않은 원본을 복제한 것이다. 원본을 풀고 다시 복제한다.</td>
+</tr>
+<tr>
 <td><code>대상 디스크에 쓰지 못했습니다</code></td>
 <td>케이블을 다시 꽂고 시도한다. 되풀이되면 디스크를 바꾼다.</td>
 </tr>
@@ -590,7 +612,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.6.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.6.1-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>
