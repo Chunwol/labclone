@@ -36,7 +36,7 @@
 <tbody>
 <tr>
 <td>Product</td>
-<td>LabClone 1.4.0</td>
+<td>LabClone 1.5.0</td>
 </tr>
 <tr>
 <td>Purpose</td>
@@ -52,7 +52,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>This document states what version 1.4.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
+<p>This document states what version 1.5.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
 <ul>
 <li><a href="#1-terms-and-parts">1. Terms and parts</a></li>
 <li><a href="#2-feature-list">2. Feature list</a></li>
@@ -143,7 +143,7 @@
 <tbody>
 <tr>
 <td>PC that creates the drive</td>
-<td>Windows 10 or 11, administrator rights, internet. 27 GB of free space for all tools</td>
+<td>Windows 10 or 11, administrator rights, internet. 42 GB of free space for all tools (27 GB for the downloads, the rest only while the drive is being made)</td>
 </tr>
 <tr>
 <td>USB drive</td>
@@ -977,8 +977,42 @@
 <p>At its first start, the cloned Windows looks up the MAC address of its wired network card in the <a href="#101-pc-list">PC list</a> and sets its name, IP address, subnet, gateway and DNS.</p>
 <ul>
 <li>It keeps looking for 2 minutes until the network driver is ready.</li>
-<li>If the MAC address is not in the list, the name is not changed.</li>
+<li>If the MAC address is not in the list, the name is not changed, except on PCs that keep their old name and IP address as described below.</li>
 <li>If the IP address, subnet or gateway is missing, DHCP is used, so that a fixed address copied from the source cannot cause a conflict.</li>
+</ul>
+<p>When deploying or restoring an image, choose under <code>PC 이름과 IP</code> (PC name and IP address) what goes into the new Windows.</p>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>Values used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PC 목록대로, 목록에 없는 PC는 쓰던 그대로</code> (from the list, others keep theirs)</td>
+<td>PCs on the list get the listed values, the others what they had. Default for deployments with a PC list</td>
+</tr>
+<tr>
+<td><code>PC 목록대로</code> (from the list)</td>
+<td>Only PCs on the list are changed. The others get the same name as the source</td>
+</tr>
+<tr>
+<td><code>받는 PC가 쓰던 그대로</code> (keep what the PC had)</td>
+<td>Every PC gets back what it had, even if there is a PC list. Default for deployments without a PC list</td>
+</tr>
+<tr>
+<td><code>원본과 같게</code> (same as the source)</td>
+<td>Nothing is changed. Default for restoring an image</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two choices that use the list appear only when there is a PC list. When restoring an image, <code>이 디스크에서</code> (on this disk) is shown instead of <code>받는 PC가</code>. Values a PC had are handled like this.</p>
+<ul>
+<li>Before the disk is overwritten, the name, IP address, subnet, gateway and DNS are read from the Windows on that PC. A PC that used DHCP stays on DHCP.</li>
+<li>The deployment screen shows the values read from each PC. A name or IP address that another PC also has is shown in yellow, and again when you press <code>배포 시작</code> (Start). This happens in rooms that were cloned before without changing the names.</li>
+<li>The values are kept in <code>pc-list-saved.json</code> at the top of the drive. A PC that lost its Windows in a failed deployment still gets its own name and IP address when you deploy again. The format is the same as the <a href="#101-pc-list">PC list</a>, so you can also choose the file in the settings.</li>
+<li>Nothing can be read from a PC locked by BitLocker or without Windows. If no earlier values exist either, the screen says so.</li>
 </ul>
 <h3 id="62-product-keys-and-activation-f12">6.2 Product keys and activation (F12)</h3>
 <ul>
@@ -1503,19 +1537,24 @@
 <td>Gets the list of files for the latest version, downloads them and checks size and SHA256</td>
 </tr>
 <tr>
+<td>Prepare files (last part)</td>
+<td>Builds the exact contents of the drive in a temporary file on the PC (<code>LabClone-files\usb.vhdx</code>), including the boot code for legacy BIOS. The file is deleted at the end</td>
+</tr>
+<tr>
 <td>Clear the drive</td>
-<td>Creates new partitions and formats them. The drive is erased only after the step above has finished</td>
+<td>Removes the partitions on the drive. This happens only after everything above has finished</td>
 </tr>
 <tr>
 <td>Write</td>
-<td>Copies the files</td>
+<td>Writes the temporary file to the drive from start to end, 4 MB at a time, so many small files no longer slow it down</td>
 </tr>
 <tr>
 <td>Read back and verify</td>
-<td>Reads everything back from the drive, compares it and writes the boot code for legacy BIOS</td>
+<td>Reads everything back from the drive and compares it. The partition table is written last, so a drive that was stopped before that looks empty</td>
 </tr>
 </tbody>
 </table></div>
+<p>The amount, speed and remaining time are shown while downloading, writing and verifying. If there is no room for the temporary file, or <code>LabClone-files</code> is not on an NTFS drive, files are written to the USB drive one by one, which takes much longer.</p>
 <ul>
 <li>The disk Windows is installed on is never listed. If the drive is unplugged or swapped during preparation, the program stops without erasing.</li>
 <li>You cannot go on if the drive is smaller than the chosen tools need.</li>
@@ -1763,6 +1802,10 @@
 </thead>
 <tbody>
 <tr>
+<td><code>pc-list-saved.json</code></td>
+<td>Names and IP addresses read from the receiving PCs. LabClone creates it (<a href="#61-name-and-ip-f11">6.1</a>)</td>
+</tr>
+<tr>
 <td><code>pc-list.json</code>, <code>keys.env</code></td>
 <td><a href="#101-pc-list">10.1</a>, <a href="#102-product-keys">10.2</a></td>
 </tr>
@@ -1976,7 +2019,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.4.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.5.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>
