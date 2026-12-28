@@ -67,24 +67,24 @@
 </ol>
 <p><img src="img/usb-tools.png?v=8d9312cb" width="776" height="618" alt="넣을 도구 고르기" loading=lazy></p>
 <ol start="6">
-<li>지워질 USB가 맞는지 다시 보고 <code>지우고 만들기</code>를 누른다.</li>
+<li>지워질 USB가 맞는지 다시 보고 <code>지우고 만들기</code>를 누른다. 다 쓰면 파일의 앞부분을 다시 읽어 제대로 써졌는지 확인한다. <code>다 쓴 뒤 USB를 전부 읽어서 확인</code>을 켜면 끝까지 읽어 확인하고, 도구를 모두 넣었으면 10분쯤 더 걸린다. 처음 쓰는 USB이거나 상태가 의심스러우면 켠다.</li>
 </ol>
-<p><img src="img/usb-ready.png?v=30f236be" width="776" height="618" alt="확인" loading=lazy></p>
+<p><img src="img/usb-ready.png?v=3a48cf43" width="776" height="618" alt="확인" loading=lazy></p>
 <ol start="7">
-<li><code>USB가 준비됐습니다</code>가 나오면 뽑는다. 쓴 내용을 다시 읽어 확인하는 것까지 끝난 상태다.</li>
+<li><code>USB가 준비됐습니다</code>가 나오면 뽑는다. 다시 읽어 확인하는 것까지 끝난 상태다.</li>
 </ol>
 <p><img src="img/usb-end.png?v=c05e93ec" width="776" height="618" alt="완료" loading=lazy></p>
 <p>여러 개를 골랐으면 모두 같은 내용이 들어간다. 크기가 다르면 가장 작은 USB에 맞추고, 큰 USB의 남는 자리는 쓰지 않는다. 하나가 고장 나서 실패해도 나머지는 끝까지 만들고, 마지막 화면에 실패한 USB와 이유가 나온다.</p>
 <p>받아 둔 파일은 다음 USB를 만들 때 다시 쓴다.</p>
 <h3 id="기한-갱신과-업데이트">기한 갱신과 업데이트</h3>
 <p>USB는 만들거나 갱신한 날부터 1년(체험판은 30일) 동안 쓰고, 기한은 USB로 켠 화면의 왼쪽 위에 나온다. 기한이 다가오거나 새 버전이 나오면 쓰던 USB를 Windows PC에 꽂고 <code>LabClone-USB.exe</code>를 실행한다. USB를 고르면 할 일을 묻는다. 여러 개를 고르면 하나씩 차례로 한다.</p>
-<p><img src="img/usb-made.png?v=7e97fb8e" width="776" height="618" alt="이미 만든 USB" loading=lazy></p>
+<p><img src="img/usb-made.png?v=21268f58" width="776" height="618" alt="이미 만든 USB" loading=lazy></p>
 <ul>
 <li><code>업데이트하고 기한 갱신</code>은 새 버전이 있을 때만 나온다. 바뀐 파일만 새로 쓴다.</li>
 <li><code>기한만 갱신</code>은 파일을 그대로 두고 기한만 늘린다.</li>
 <li><code>지우고 새로 만들기</code>는 넣을 도구를 바꿀 때 고른다.</li>
 </ul>
-<p>앞의 두 가지는 USB의 파일을 모두 읽어 손상된 곳이 없는지 먼저 검사한다. 손상된 파일이 있으면 다시 받아 고친다. <code>pc-list.json</code>, <code>keys.env</code>, <code>logs</code>, 저장한 이미지처럼 직접 넣은 파일은 건드리지 않는다.</p>
+<p>앞의 두 가지는 먼저 USB의 파일을 검사한다. 파일마다 앞부분만 읽으므로 금방 끝난다. 끝까지 읽어 검사하려면 <code>USB를 전부 읽어서 검사</code>를 켠다. 1.6.1까지 만든 USB는 처음 한 번만 전부 읽는다. 손상된 파일이 있으면 다시 받아 고친다. <code>pc-list.json</code>, <code>keys.env</code>, <code>logs</code>, 저장한 이미지처럼 직접 넣은 파일은 건드리지 않는다.</p>
 <p><img src="img/usb-renewed.png?v=ce2bdbcf" width="776" height="618" alt="기한 갱신" loading=lazy></p>
 <h3 id="내-파일-넣기">내 파일 넣기</h3>
 <p>만든 USB를 Windows PC에 꽂으면 <code>LABCLONE</code> 드라이브가 보인다. Windows 11 설치를 넣었으면 <code>WIN11</code>, <code>WIN11-IMAGE</code>도 보인다. 아래 파일은 모두 <code>LABCLONE</code> 드라이브의 맨 위에 넣는다. USB를 여러 개 만들 때는 한 폴더에 모아 두고 도구를 고르는 화면의 <code>내 파일도 넣기</code>에서 그 폴더를 고르면 만들 때 같이 들어간다.</p>
@@ -613,7 +613,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.6.1-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.6.2-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>
