@@ -734,10 +734,10 @@
 <ol>
 <li><strong>Prepare.</strong> The network boot server starts first, then the source is read. The receiving PCs can be started from the network while the source is being read.</li>
 <li><strong>Wait.</strong> PCs started from the network and PCs connected through <a href="#55-receive-a-deployment-f09">F09</a> appear in the list.</li>
-<li><strong>Send.</strong> The checked PCs receive the contents. <code>전체 선택</code> checks every PC and <code>전체 해제</code> clears them. Before sending, the <a href="#58-transfer-test-f22">transfer test</a> shows whether the network lets the data through.</li>
+<li><strong>Send.</strong> The checked PCs receive the contents. <code>전체 선택</code> (Select all) checks every PC and <code>전체 해제</code> (Clear all) clears them, as does the box in the table header. You can click anywhere in a row to check it, and Shift+click changes every PC from the last one you clicked. Before sending, the <a href="#58-transfer-test-f22">transfer test</a> shows whether the network lets the data through.</li>
 <li><strong>Set up and finish.</strong> Each PC applies the setup to its Windows and restarts or shuts down. <code>배포 끝내기</code> (End deployment) closes the server.</li>
 </ol>
-<p><img src="../img/deploy-run.png?v=7bd8befe" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
+<p><img src="../img/deploy-run.png?v=bb1e7065" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
 <p>While sending, the top of the screen shows overall progress, time left, data left, total speed, data received and the number of finished PCs. The time left follows the PC expected to finish last.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -826,7 +826,7 @@
 <ul>
 <li>With a PC list, only listed PCs are checked. Without one, every connected PC is checked. You can change this.</li>
 <li>PCs started during preparation appear in the list, and you can already choose the PCs and disks. Their screens show <code>보내는 PC가 준비하는 중</code> (the sending PC is preparing) and the progress. <code>배포 시작</code> (Start) becomes available when preparation ends.</li>
-<li>If a PC has several disks, one is chosen in this order: a disk that had Windows, an SSD, a smaller disk. You can change it for each PC in the list. Disks that are not chosen are left alone. USB disks and write-protected disks are left out.</li>
+<li>If a PC has several disks, one is chosen in this order: a disk that had Windows, an SSD, a smaller disk. You can change it for each PC in the list. Disks that are not chosen are left alone. If other PCs have the same set of disks, LabClone asks whether to change them too. USB disks and write-protected disks are left out.</li>
 <li>If the disk chosen this way is smaller than the source, LabClone does not move on to another disk by itself, so that a disk with data is not erased. Choose the other disk in the list if you want to use it.</li>
 <li>For PCs with several disks, the confirmation shown by <code>배포 시작</code> names the disk that will be erased, for up to five of them.</li>
 <li>If the licence has a number of PCs, only that many can be started in one deployment. Trying a failed PC again does not count twice.</li>
@@ -874,7 +874,7 @@
 </table></div>
 <p>When a PC fails, the output of the official command, kernel messages, disk health (SMART), network speed and errors, temperature and hardware details are sent to the server and saved in <code>logs</code>, in one folder per deployment. The state of the server at that time is saved too. Logs of PCs that did not fail are available as well: <code>기록</code> (Log) in the row of a PC shows its log, and <code>모든 PC의 기록 모으기</code> (Collect the logs of all PCs) fetches them from every connected PC and saves them on the drive. The result file is rewritten whenever a PC changes state, so it survives if the server loses power.</p>
 <h3 id="53-pcs-with-different-disk-sizes">5.3 PCs with different disk sizes</h3>
-<p><img src="../img/deploy-small.png?v=356c01fe" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
+<p><img src="../img/deploy-small.png?v=181632fb" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1304,7 +1304,7 @@
 </ul>
 <h3 id="73-checking-many-pcs">7.3 Checking many PCs</h3>
 <p>Change <code>검사할 PC</code> (PC to check) to <code>랜으로 켠 여러 PC</code> (PCs started over the network). This PC becomes the server and PCs started over the network appear in a list. The network settings are the same as in <a href="#51-deploy-to-many-pcs-f07">5.1</a>. It cannot run at the same time as a deployment.</p>
-<p><img src="../img/check-fleet.png?v=c99b0284" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
+<p><img src="../img/check-fleet.png?v=5553980c" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
 <ul>
 <li>Check one PC, several, or all of them with <code>전체 선택</code>. Parts, time and repeat are the same as for this PC.</li>
 <li>A PC started over the network first tests all of its memory with 4 patterns, so it appears in the list a little later. PCs with a legacy BIOS show a black screen meanwhile.</li>

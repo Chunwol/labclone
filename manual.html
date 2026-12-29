@@ -162,16 +162,16 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p>그대로 두면 저절로 넘어가고, 켜진 PC가 서버 화면에 한 줄씩 나타난다. 원본을 아직 읽는 중이면 받는 PC에는 <code>보내는 PC가 준비하는 중</code>이 나온다. 켜 둔 채로 기다리면 된다. 랜 부팅이 안 되는 PC는 USB를 하나 더 만들어 켜고 <code>배포 받기</code>를 고르면 같은 목록에 들어온다.</p>
 <p><img src="img/receive.png?v=1156523f" width="1280" height="960" alt="배포 받기" loading=lazy></p>
 <h3 id="3-디스크가-여러-개이거나-작은-pc가-있을-때">3. 디스크가 여러 개이거나 작은 PC가 있을 때</h3>
-<p>디스크가 여러 개인 PC는 Windows가 있던 디스크를 먼저 고른다. 다른 디스크에 받으려면 그 PC 줄의 <code>디스크</code>에서 바꾼다. 고르지 않은 디스크는 지우지 않는다. <code>배포 시작</code>을 누르면 디스크가 여러 개인 PC와 지울 디스크가 다섯 대까지 한 번 더 나오니 맞는지 본다.</p>
+<p>디스크가 여러 개인 PC는 Windows가 있던 디스크를 먼저 고른다. 다른 디스크에 받으려면 그 PC 줄의 <code>받을 디스크</code>에서 바꾼다. 디스크 구성이 같은 PC가 더 있으면 같이 바꿀지 묻는다. 고르지 않은 디스크는 지우지 않는다. <code>배포 시작</code>을 누르면 디스크가 여러 개인 PC와 지울 디스크가 다섯 대까지 한 번 더 나오니 맞는지 본다.</p>
 <p>디스크가 원본보다 작은 PC는 <code>디스크가 원본보다 작습니다.</code>로 표시된다. 다른 PC도 다 연결된 다음 <code>작은 디스크에 맞춰 다시 준비</code>를 누른다. 가장 작은 디스크에 맞춰 줄여서 준비하고, 큰 디스크를 쓰는 PC에서는 Windows 공간이 다시 늘어난다. 받을 PC는 켜 둔 채로 기다리면 된다.</p>
-<p><img src="img/deploy-small.png?v=356c01fe" width="1280" height="960" alt="작은 디스크" loading=lazy></p>
+<p><img src="img/deploy-small.png?v=181632fb" width="1280" height="960" alt="작은 디스크" loading=lazy></p>
 <h3 id="4-배포-시작">4. 배포 시작</h3>
 <p>처음 배포하는 강의실이면 먼저 <code>전송 시험</code>을 누른다. PC마다 받는 속도와 막힌 것이 나오고, 디스크는 건드리지 않는다. 문제가 있으면 할 일이 함께 나온다.</p>
 <p><img src="img/deploy-test.png?v=f8ab7946" width="1280" height="960" alt="전송 시험" loading=lazy></p>
 <p>연결된 PC가 다 보이면 <code>배포 시작</code>을 누른다. 그림의 PC는 예시다. PC 목록이 있으면 목록에 없는 PC는 체크가 꺼져 있어 지워지지 않는다. 받을 PC면 직접 체크한다. 원래 이름과 IP를 쓰는 PC에는 읽어 온 값이 나오니 맞는지 본다. <code>다른 PC와 이름이 같음</code>이 나온 PC는 PC 목록에 적어 새로 정한다.</p>
-<p><img src="img/deploy-ready.png?v=e7642f00" width="1280" height="960" alt="배포할 PC" loading=lazy></p>
-<p><img src="img/deploy-run.png?v=7bd8befe" width="1280" height="960" alt="배포 진행" loading=lazy></p>
-<p>받을 PC는 하나씩 체크하거나 <code>전체 선택</code>, <code>전체 해제</code>로 한 번에 고른다. 보내는 동안 위쪽에 전체 진행률, 남은 시간, 남은 용량, 전체 속도가 나오고 PC마다 속도와 디스크 온도가 나온다.</p>
+<p><img src="img/deploy-ready.png?v=5b0a1307" width="1280" height="960" alt="배포할 PC" loading=lazy></p>
+<p><img src="img/deploy-run.png?v=bb1e7065" width="1280" height="960" alt="배포 진행" loading=lazy></p>
+<p>받을 PC는 줄을 눌러 하나씩 체크하거나 <code>전체 선택</code>, <code>전체 해제</code>로 한 번에 고른다. 몇 대만 이어서 고르려면 첫 PC를 누르고 Shift를 누른 채 마지막 PC를 누른다. 보내는 동안 위쪽에 전체 진행률, 남은 시간, 남은 용량, 전체 속도가 나오고 PC마다 속도와 디스크 온도가 나온다.</p>
 <p>여름에 여러 대를 돌리면 SSD가 뜨거워진다. 한계 온도에 가까워진 PC는 스스로 쉬어 가며 복사하고 온도가 주황색으로 바뀐다. 멈춘 것이 아니니 그대로 둔다. 창문을 열거나 본체 옆을 비워 주면 다시 빨라진다.</p>
 <p>다 받은 PC는 알아서 다시 켜진다. 모두 <code>완료</code>가 되면 <code>배포 끝내기</code>를 누르고 원본 PC를 끈다.</p>
 <h3 id="5-실패한-pc가-있을-때">5. 실패한 PC가 있을 때</h3>
@@ -340,7 +340,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>검사할 PC를 랜으로 켠다. <a href="#2-받을-pc-켜기">배포할 때</a>와 같다. 켜진 PC가 목록에 나온다. 메모리 전체를 먼저 검사하느라 조금 늦게 나오고, 구형 BIOS PC는 그동안 화면이 까맣다. 끄지 말고 기다린다.</li>
 <li>한 대만 하려면 그 줄의 <code>검사</code>를 누른다. 여러 대면 체크하거나 <code>전체 선택</code>을 누르고 <code>검사 시작</code>을 누른다.</li>
 </ol>
-<p><img src="img/check-fleet.png?v=c99b0284" width="1280" height="960" alt="여러 PC 검사" loading=lazy></p>
+<p><img src="img/check-fleet.png?v=5553980c" width="1280" height="960" alt="여러 PC 검사" loading=lazy></p>
 <ol start="4">
 <li>PC 이름을 누르면 그 PC의 결과가 자세히 나온다. 학생 PC 화면도 색이 바뀌므로 교실을 돌면서 주황색 PC를 찾아도 된다.</li>
 </ol>

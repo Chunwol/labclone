@@ -211,16 +211,16 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p>It continues by itself, and each PC appears on the server screen once it has started. If the source is still being read, the receiving PC shows <code>보내는 PC가 준비하는 중</code> (the sending PC is preparing). Leave it on. For a PC that cannot start from the network, create another USB drive, start from it and choose <code>배포 받기</code> (Receive a deployment). It joins the same list.</p>
 <p><img src="../img/receive.png?v=1156523f" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
 <h3 id="3-if-some-pcs-have-several-disks-or-a-smaller-disk">3. If some PCs have several disks or a smaller disk</h3>
-<p>On a PC with several disks, the disk that had Windows is chosen first. To use another one, change it under <code>디스크</code> (Disk) in the row of that PC. Disks that are not chosen are not erased. When you press <code>배포 시작</code> (Start), up to five PCs with several disks are listed again with the disk to be erased, so check them.</p>
+<p>On a PC with several disks, the disk that had Windows is chosen first. To use another one, change it under <code>받을 디스크</code> (Receiving disk) in the row of that PC. If other PCs have the same set of disks, LabClone asks whether to change them too. Disks that are not chosen are not erased. When you press <code>배포 시작</code> (Start), up to five PCs with several disks are listed again with the disk to be erased, so check them.</p>
 <p>PCs whose disk is too small are marked <code>디스크가 원본보다 작습니다.</code> (The disk is smaller than the source). Wait until all PCs are connected, then press <code>작은 디스크에 맞춰 다시 준비</code> (Prepare again to fit the smaller disk). The source is prepared to fit the smallest disk, and on PCs with larger disks Windows grows back to fill the space. Leave the receiving PCs on while you wait.</p>
-<p><img src="../img/deploy-small.png?v=356c01fe" width="1280" height="960" alt="A smaller disk" loading=lazy></p>
+<p><img src="../img/deploy-small.png?v=181632fb" width="1280" height="960" alt="A smaller disk" loading=lazy></p>
 <h3 id="4-start">4. Start</h3>
 <p>In a room where you have not deployed before, press <code>전송 시험</code> (Transfer test) first. It shows the speed of each PC and what is blocked, without touching the disks. If there is a problem, it also says what to do.</p>
 <p><img src="../img/deploy-test.png?v=f8ab7946" width="1280" height="960" alt="Transfer test" loading=lazy></p>
 <p>When all PCs are listed, press <code>배포 시작</code> (Start). If you use a PC list, PCs that are not on it are not ticked and will not be erased. Tick them yourself if they should receive the clone. For PCs that keep their old name and IP address, check the values shown. If a PC shows <code>다른 PC와 이름이 같음</code> (same name as another PC), give it a new name in the PC list. The PCs in the pictures are examples.</p>
-<p><img src="../img/deploy-ready.png?v=e7642f00" width="1280" height="960" alt="PCs ready" loading=lazy></p>
-<p><img src="../img/deploy-run.png?v=7bd8befe" width="1280" height="960" alt="Deploying" loading=lazy></p>
-<p>Tick the PCs one by one, or use <code>전체 선택</code> (Select all) and <code>전체 해제</code> (Clear all). While sending, the top shows overall progress, time left, data left and total speed, and each row shows the speed and disk temperature of that PC.</p>
+<p><img src="../img/deploy-ready.png?v=5b0a1307" width="1280" height="960" alt="PCs ready" loading=lazy></p>
+<p><img src="../img/deploy-run.png?v=bb1e7065" width="1280" height="960" alt="Deploying" loading=lazy></p>
+<p>Click a row to tick a PC, or use <code>전체 선택</code> (Select all) and <code>전체 해제</code> (Clear all). To tick several in a row, click the first and Shift+click the last. While sending, the top shows overall progress, time left, data left and total speed, and each row shows the speed and disk temperature of that PC.</p>
 <p>SSDs run hot in summer. A PC close to its limit temperature takes short rests while copying and its temperature turns orange. It has not stopped, so leave it alone. Open a window or clear the space beside the case and it speeds up again.</p>
 <p>Each PC restarts by itself when it is done. When all of them show <code>완료</code> (Done), press <code>배포 끝내기</code> (Finish) and turn off the source PC.</p>
 <h3 id="5-if-a-pc-fails">5. If a PC fails</h3>
@@ -389,7 +389,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Start the PCs from the network, as for <a href="#2-start-the-receiving-pcs">a deployment</a>. They appear in the list. Each PC first tests all of its memory, so this takes a little longer; PCs with a legacy BIOS show a black screen meanwhile. Do not turn them off.</li>
 <li>For one PC, press <code>검사</code> (Check) in its row. For several, tick them or press <code>전체 선택</code> (Select all), then press <code>검사 시작</code>.</li>
 </ol>
-<p><img src="../img/check-fleet.png?v=c99b0284" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
+<p><img src="../img/check-fleet.png?v=5553980c" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
 <ol start="4">
 <li>Click a PC name for its details. The screens of the PCs change colour too, so you can walk around the room and look for orange ones.</li>
 </ol>
