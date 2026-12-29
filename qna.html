@@ -71,7 +71,7 @@
 <details id="pc-이름과-ip는-어떻게-정하나요"><summary><span>PC 이름과 IP는 어떻게 정하나요?</span></summary><div class="answer"><p>MAC, IP, PC 이름을 적은 목록을 USB에 넣어 두세요. 엑셀, CSV, JSON 모두 됩니다. 복제한 Windows가 처음 켜질 때 자기 MAC을 찾아서 바꿉니다. <a href="examples/pc-list.example.json">예시 파일</a>과 <a href="features.html#101-pc-목록">형식 설명</a>이 있습니다.</p></div></details>
 <details id="windows와-office-정품-인증은-어떻게-되나요"><summary><span>Windows와 Office 정품 인증은 어떻게 되나요?</span></summary><div class="answer"><p>학교나 회사의 볼륨 라이선스 키를 <code>keys.env</code>에 적어 두면 PC마다 키를 넣고 인증을 시도합니다. 키는 들어 있지 않고, 인증을 우회하는 기능도 없습니다.</p></div></details>
 <details id="처음-켰을-때-뜨는-랩클론-창은-뭔가요"><summary><span>처음 켰을 때 뜨는 랩클론 창은 뭔가요?</span></summary><div class="answer"><p>드라이버를 맞추고 Windows 파일을 검사하는 동안 어디까지 했는지 보여 주는 창입니다. 창을 닫아도 일은 계속되고, <code>멈추기</code>를 누르면 다음에 켤 때 이어서 합니다. 다 끝나면 다시 나오지 않습니다.</p></div></details>
-<details id="sid를-새로-만들어야-하나요"><summary><span>SID를 새로 만들어야 하나요?</span></summary><div class="answer"><p>대부분은 그대로 써도 됩니다. 도메인이나 관리 서버가 SID로 PC를 구분할 때만 <code>PC 고유값(SID) 새로 만들기</code>를 켜세요. 처음 켤 때 몇 분 더 걸립니다.</p></div></details>
+<details id="sid를-새로-만들어야-하나요"><summary><span>SID를 새로 만들어야 하나요?</span></summary><div class="answer"><p>여러 PC에 복제할 때는 새로 만드는 것이 기본입니다. <code>PC 고유값(SID) 새로 만들기</code>가 켜져 있고, 처음 켤 때 몇 분 더 걸립니다. 쓰던 PC의 디스크만 바꾸는 것이면 끄세요.</p></div></details>
 <details id="복제한-pc에-랩클론이-남나요"><summary><span>복제한 PC에 랩클론이 남나요?</span></summary><div class="answer"><p>처음 켤 때 쓰는 설정 파일과 예약 작업은 끝나면 지워집니다. <code>C:\Windows\Logs\labclone.log</code> 기록 파일만 남습니다.</p></div></details>
 </div></section>
 <section>
