@@ -11,7 +11,7 @@
 ## 시작하기
 
 1. [LabClone-USB.exe](https://github.com/Chunwol/labclone/releases/latest/download/LabClone-USB.exe)를 받아 Windows 10이나 11에서 실행한다.
-2. 등록 키를 넣는다. 키가 없으면 `체험판으로 시작`을 누른다. 30일 동안, 배포 한 번에 50대까지 쓸 수 있다. [구입 안내](https://chunwol.github.io/labclone/buy.html)
+2. 학교, 공공기관, 비영리 단체, 개인은 `비영리목적 무료`의 `시작`을 누른다. 기한과 PC 대수에 제한이 없다. 학교와 기관은 쓰기 전에 [메일로 알려야](https://chunwol.github.io/labclone/#users) 한다. 그 밖에는 등록 키를 넣는다. [비용과 등록 키](https://chunwol.github.io/labclone/buy.html)
 3. USB와 넣을 도구를 고른다. 필요한 파일은 프로그램이 받아서 굽고, 다시 읽어 확인한다.
 4. PC를 이 USB로 켠다. HP는 전원을 켜고 `F9`를 누른다.
 
@@ -19,7 +19,7 @@
 |---|---|
 | ![넣을 도구 고르기](img/usb-tools.png) | ![부팅 메뉴](img/boot-menu.png) |
 
-이미 만든 USB를 꽂으면 지우지 않고 검사한 뒤, 바뀐 파일만 새로 쓰고 기한을 늘린다.
+이미 만든 USB를 꽂으면 지우지 않고 검사한 뒤, 바뀐 파일만 새로 쓴다.
 
 ![이미 만든 USB](img/usb-made.png)
 
@@ -34,9 +34,9 @@
 
 ## 라이선스
 
-- 랩클론: [사용 계약](LICENSE). 모든 권리를 보유하며, 등록 키를 받은 기관이 쓸 수 있고 체험판은 30일이다.
+- 랩클론: [사용 계약](LICENSE). 모든 권리를 보유하며, 비영리 목적이면 무료로 쓸 수 있고 그 밖에는 등록 키가 필요하다.
 - 함께 들어 있는 프로그램: 각자의 라이선스를 따른다. 목록과 소스 받는 곳은 [NOTICE.md](NOTICE.md)에 있다.
 
-문의: chunwol@kakao.com
+문의: chunwol@kakao.com. 학교, 공공기관, 비영리 단체는 쓰기 전에 기관 이름, 쓰는 곳, 규모를 알려야 한다. 알린 기관은 이름과 규모가 [홈페이지 목록](https://chunwol.github.io/labclone/#users)에 올라간다.
 
 만든 사람: 컴퓨터공학부 임석현

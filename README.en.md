@@ -13,7 +13,7 @@ This repository holds the website, the documents and the release files. LabClone
 ## Getting started
 
 1. Download [LabClone-USB.exe](https://github.com/Chunwol/labclone/releases/latest/download/LabClone-USB.exe) and run it on Windows 10 or 11.
-2. Enter your licence key. If you do not have one, press `Start the trial`: 30 days, 50 PCs per deployment. [How to buy](https://chunwol.github.io/labclone/en/buy.html)
+2. Schools, public institutions, non-profit organisations and individuals press `Start` next to `Free for non-commercial use`. There is no limit on time or number of PCs. Schools and organisations must [tell us by email](https://chunwol.github.io/labclone/en/#users) before they start. Anyone else enters a licence key. [Cost and licence keys](https://chunwol.github.io/labclone/en/buy.html)
 3. Choose the USB drive and the tools. The program downloads what it needs, writes it to the drive and reads it back to verify.
 4. Start a PC from the drive. On HP PCs, press `F9` right after turning it on.
 
@@ -21,7 +21,7 @@ This repository holds the website, the documents and the release files. LabClone
 |---|---|
 | ![Choose tools](img/usb-tools-en.png) | ![Boot menu](img/boot-menu.png) |
 
-A drive that already has LabClone is not erased. The program checks it, rewrites only the files that changed and extends the date.
+A drive that already has LabClone is not erased. The program checks it, rewrites only the files that changed.
 
 ![A drive that already has LabClone](img/usb-made-en.png)
 
@@ -36,9 +36,9 @@ The other screens are in the [manual](https://chunwol.github.io/labclone/en/manu
 
 ## Licence
 
-- LabClone: [license agreement](LICENSE). All rights reserved. Organisations with a licence key may use it, and the trial runs for 30 days.
+- LabClone: [license agreement](LICENSE). All rights reserved. Free for non-commercial use; any other use needs a licence key.
 - Programs it ships with: each keeps its own licence. See [NOTICE.md](NOTICE.md) for the list and where to get the source.
 
-Contact: chunwol@kakao.com
+Contact: chunwol@kakao.com. Schools, public institutions and non-profit organisations must email their name, where they will use LabClone and its size before they start. Their name and size are listed on the [website](https://chunwol.github.io/labclone/en/#users).
 
 Made by Seokhyeon Im, Department of Computer Engineering

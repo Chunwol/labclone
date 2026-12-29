@@ -23,7 +23,7 @@
 </head>
 <body>
 <a class="skip" href="manual.html#main">Skip to content</a>
-<header class="top"><div><a class="name" href="./"><img src="../labclone.png" width="26" height="26" alt="">LabClone</a><nav aria-label="Main"><a href="tour.html">Features</a><a href="manual.html" aria-current=page>Manual</a><a href="buy.html">Buy</a><a href="qna.html">Q&amp;A</a><a class="lang" href="../manual.html" lang="ko">한국어</a><a href="download.html" class="try">Trial</a></nav></div></header>
+<header class="top"><div><a class="name" href="./"><img src="../labclone.png" width="26" height="26" alt="">LabClone</a><nav aria-label="Main"><a href="tour.html">Features</a><a href="manual.html" aria-current=page>Manual</a><a href="buy.html">Cost</a><a href="qna.html">Q&amp;A</a><a class="lang" href="../manual.html" lang="ko">한국어</a><a href="download.html" class="try">Download</a></nav></div></header>
 <main id="main" class="doc">
 <h1 id="manual">Manual</h1>
 <p>How to use the USB drive to clone and repair the PCs in a classroom. The <a href="features.html">feature reference</a> explains what each function does and where its limits are.</p>
@@ -111,9 +111,9 @@
 <ol>
 <li>Download <a href="https://github.com/Chunwol/labclone/releases/latest/download/LabClone-USB.exe">LabClone-USB.exe</a>, put it in an empty folder and run it. Downloaded files are kept in the <code>LabClone-files</code> folder next to it. Choosing every tool needs about 42 GB of free space there. With only 27 GB it still works, but writing the drive takes much longer.</li>
 <li>If <code>Windows protected your PC</code> appears, choose <code>More info</code>, then <code>Run anyway</code>. It appears because the program is not code signed. Then allow administrator access.</li>
-<li>Enter your licence key and press <code>Next</code>. It is checked automatically from then on. If you do not have a key, press <code>Start the trial</code>. You can create drives on that PC for 30 days, and a deployment goes to up to 50 PCs at a time. Everything else is the same. When you get a key later, <a href="#renewing-and-updating">renew the drive</a> instead of creating it again.</li>
+<li>Schools, public institutions, non-profit organisations and individuals press <code>Start</code> next to <code>Free for non-commercial use</code>. There is no limit on time or number of PCs. Schools and organisations must choose <code>Tell us by email</code> and send their name, where they will use LabClone and its size <strong>before they start</strong>. Their name and size are then listed on the website. If you received a licence key, enter it and press <code>Next</code>. It is checked automatically from then on, and the program on the drive shows the name of your organisation. Company work and paid work on other people's PCs need a key. The full terms are in the <a href="license.html">licence agreement</a>.</li>
 </ol>
-<p><img src="../img/usb-key-en.png?v=cad1f6d0" width="764" height="612" alt="Enter the key" loading=lazy></p>
+<p><img src="../img/usb-key-en.png?v=cad1f6d0" width="764" height="612" alt="Free for non-commercial use, or a licence key" loading=lazy></p>
 <ol start="4">
 <li>Choose the USB drive. If you choose several, they are created together. <strong>A drive without LabClone is erased completely.</strong> Check the name and size.</li>
 </ol>
@@ -129,14 +129,14 @@
 <p>If you chose several drives, they all get the same contents. When their sizes differ, everything is made to fit the smallest, and the rest of the larger drives stays unused. If one drive is faulty and fails, the others are still finished, and the last page shows which one failed and why.</p>
 <p>Downloaded files are used again for the next drive.</p>
 <h3 id="renewing-and-updating">Renewing and updating</h3>
-<p>A drive works for one year (30 days for a trial) from the day it was created or renewed. The date is shown at the top left of the program on the drive. When it gets close, or when a new version comes out, plug the drive into a Windows PC and run <code>LabClone-USB.exe</code>. After you choose the drive, it asks what to do. If you choose several, they are done one after another.</p>
+<p>Do this when a new version comes out, when you want to check the files on the drive, or to change the name shown on the screen. Plug the drive into a Windows PC and run <code>LabClone-USB.exe</code>. After you choose the drive, it asks what to do. If you choose several, they are done one after another.</p>
 <p><img src="../img/usb-made-en.png?v=4b0eb7c5" width="764" height="611" alt="A drive that already has LabClone" loading=lazy></p>
 <ul>
 <li><code>Update and renew</code> appears only when there is a new version. It rewrites only what changed.</li>
-<li><code>Renew only</code> keeps the files and extends the date.</li>
+<li><code>Renew only</code> keeps the files and replaces only the licence with the one chosen on the first page.</li>
 <li><code>Erase and start over</code> is for changing the tools.</li>
 </ul>
-<p>The first two begin by checking the files on the drive. Only the start of each file is read, so this is quick. Turn on <code>Full check</code> to read everything. Drives made with 1.6.1 or older are read in full the first time. Damaged files are downloaded again and repaired. Your own files, such as <code>pc-list.json</code>, <code>keys.env</code>, <code>logs</code> and saved images, are left alone.</p>
+<p>The first two begin by checking the files on the drive. Only the start of each file is read, so this is quick. Turn on <code>Full check</code> to read everything. For drives made with 1.6.1 or older, the first check only looks at file sizes and whether the files can be read, so turn on <code>Full check</code> to check their contents. Damaged files are downloaded again and repaired. Your own files, such as <code>pc-list.json</code>, <code>keys.env</code>, <code>logs</code> and saved images, are left alone.</p>
 <h3 id="adding-your-own-files">Adding your own files</h3>
 <p>On a Windows PC the drive appears as <code>LABCLONE</code>. If you included Windows 11, <code>WIN11</code> and <code>WIN11-IMAGE</code> appear too. The files below go in the top folder of <code>LABCLONE</code>. If you are going to create several drives, keep them in one folder and select it with <code>Add my own files</code> on the page where you choose the tools.</p>
 <h3 id="pc-list-pc-listjson">PC list: <code>pc-list.json</code></h3>
@@ -217,7 +217,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <h3 id="4-start">4. Start</h3>
 <p>In a room where you have not deployed before, press <code>전송 시험</code> (Transfer test) first. It shows the speed of each PC and what is blocked, without touching the disks. If there is a problem, it also says what to do.</p>
 <p><img src="../img/deploy-test.png?v=f8ab7946" width="1280" height="960" alt="Transfer test" loading=lazy></p>
-<p>When all PCs are listed, press <code>배포 시작</code> (Start). If you use a PC list, PCs that are not on it are not ticked and will not be erased. Tick them yourself if they should receive the clone. For PCs that keep their old name and IP address, check the values shown. If a PC shows <code>다른 PC와 이름이 같음</code> (same name as another PC), give it a new name in the PC list. A trial sends to up to 50 PCs at a time. The PCs in the pictures are examples.</p>
+<p>When all PCs are listed, press <code>배포 시작</code> (Start). If you use a PC list, PCs that are not on it are not ticked and will not be erased. Tick them yourself if they should receive the clone. For PCs that keep their old name and IP address, check the values shown. If a PC shows <code>다른 PC와 이름이 같음</code> (same name as another PC), give it a new name in the PC list. The PCs in the pictures are examples.</p>
 <p><img src="../img/deploy-ready.png?v=97bc2ae6" width="1280" height="960" alt="PCs ready" loading=lazy></p>
 <p><img src="../img/deploy-run.png?v=5c5bf5a6" width="1280" height="960" alt="Deploying" loading=lazy></p>
 <p>Tick the PCs one by one, or use <code>전체 선택</code> (Select all) and <code>전체 해제</code> (Clear all). While sending, the top shows overall progress, time left, data left and total speed, and each row shows the speed and disk temperature of that PC.</p>
@@ -474,16 +474,8 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <td>The drive may be faulty. Use another one.</td>
 </tr>
 <tr>
-<td><code>사용 기한이 끝났습니다</code> (the licence period has ended)</td>
-<td>Plug the drive into a Windows PC and <a href="#renewing-and-updating">renew it</a> with <code>LabClone-USB.exe</code>. Restoring images and testing hardware still work. If the date in the message is wrong, set the clock in the BIOS of that PC.</td>
-</tr>
-<tr>
-<td><code>이 PC의 날짜가 이 USB를 만들거나 마지막으로 쓴 날보다 이릅니다</code> (the PC's date is earlier than the day this drive was created or last used)</td>
-<td>Set the clock in the BIOS of that PC and restart. If the date is right, the drive was used before on a PC whose clock was ahead: <a href="#renewing-and-updating">renew it</a>.</td>
-</tr>
-<tr>
-<td><code>이 USB는 배포 한 번에 50대까지 보낼 수 있습니다</code> (this drive sends to 50 PCs at a time)</td>
-<td>This is a trial. Tick no more than 50 PCs, or renew the drive with a purchased key.</td>
+<td><code>사용 기한이 끝났습니다</code> (the licence period has ended), <code>이 PC의 날짜가 … 이릅니다</code> (the date of this PC is too early), <code>이 USB로는 한 번에 50대까지 할 수 있습니다</code> (this drive sends to 50 PCs at a time)</td>
+<td>Only drives made with 1.6.2 or older show these. Plug the drive into a Windows PC and <a href="#renewing-and-updating">update it</a> with <code>LabClone-USB.exe</code>.</td>
 </tr>
 <tr>
 <td>The drive is not in the boot list</td>
@@ -659,7 +651,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.6.2-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.7.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>

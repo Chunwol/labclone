@@ -23,7 +23,7 @@
 </head>
 <body>
 <a class="skip" href="features.html#main">Skip to content</a>
-<header class="top"><div><a class="name" href="./"><img src="../labclone.png" width="26" height="26" alt="">LabClone</a><nav aria-label="Main"><a href="tour.html">Features</a><a href="manual.html">Manual</a><a href="buy.html">Buy</a><a href="qna.html">Q&amp;A</a><a class="lang" href="../features.html" lang="ko">한국어</a><a href="download.html" class="try">Trial</a></nav></div></header>
+<header class="top"><div><a class="name" href="./"><img src="../labclone.png" width="26" height="26" alt="">LabClone</a><nav aria-label="Main"><a href="tour.html">Features</a><a href="manual.html">Manual</a><a href="buy.html">Cost</a><a href="qna.html">Q&amp;A</a><a class="lang" href="../features.html" lang="ko">한국어</a><a href="download.html" class="try">Download</a></nav></div></header>
 <main id="main" class="doc">
 <h1 id="feature-specification">Feature specification</h1>
 <div class="wide" tabindex="0"><table>
@@ -36,7 +36,7 @@
 <tbody>
 <tr>
 <td>Product</td>
-<td>LabClone 1.6.2</td>
+<td>LabClone 1.7.0</td>
 </tr>
 <tr>
 <td>Purpose</td>
@@ -52,7 +52,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>This document states what version 1.6.2 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
+<p>This document states what version 1.7.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
 <ul>
 <li><a href="#1-terms-and-parts">1. Terms and parts</a></li>
 <li><a href="#2-feature-list">2. Feature list</a></li>
@@ -100,7 +100,7 @@
 </tr>
 <tr>
 <td>Licence card</td>
-<td>A signed file with a name and an end date. The program gets it with your key and puts it on the drive</td>
+<td>A signed file with the name of the organisation. The program gets it when the drive is created and puts it on the drive</td>
 </tr>
 </tbody>
 </table></div>
@@ -164,7 +164,6 @@
 </tbody>
 </table></div>
 <h2 id="2-feature-list">2. Feature list</h2>
-<p>"After the date" tells whether the feature still works on a drive whose licence has ended.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -172,7 +171,6 @@
 <th>Feature</th>
 <th>Where</th>
 <th>What is erased</th>
-<th>After the date</th>
 </tr>
 </thead>
 <tbody>
@@ -181,175 +179,150 @@
 <td><a href="#41-clone-a-disk-f01">Clone a disk</a></td>
 <td><code>디스크 복제</code></td>
 <td>Target disk</td>
-<td>No</td>
 </tr>
 <tr>
 <td>F02</td>
 <td><a href="#42-clone-a-partition-f02">Clone a partition</a></td>
 <td><code>파티션 복제</code></td>
 <td>Target partition</td>
-<td>No</td>
 </tr>
 <tr>
 <td>F03</td>
 <td><a href="#43-save-an-image-f03">Save an image</a></td>
 <td><code>이미지로 저장</code></td>
 <td>Nothing</td>
-<td>No</td>
 </tr>
 <tr>
 <td>F04</td>
 <td><a href="#44-restore-an-image-f04">Restore an image</a></td>
 <td><code>이미지에서 복원</code></td>
 <td>Target disk or partition</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>F05</td>
 <td><a href="#45-manage-images-f05">Check and delete images</a></td>
 <td><code>이미지 관리</code></td>
 <td>The chosen image</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>F06</td>
 <td><a href="#46-fit-a-smaller-disk-f06">Fit a smaller disk</a></td>
 <td>Automatic in F01, F04 and F07</td>
 <td>Target disk</td>
-<td>Same as that feature</td>
 </tr>
 <tr>
 <td>F25</td>
 <td><a href="#47-unlock-bitlocker-f25">Unlock BitLocker</a></td>
 <td>Source of F01, F02, F03, F07 and F10</td>
 <td>Nothing</td>
-<td>Same as that feature</td>
 </tr>
 <tr>
 <td>F07</td>
 <td><a href="#51-deploy-to-many-pcs-f07">Deploy to many PCs</a></td>
 <td><code>여러 PC에 배포</code></td>
 <td>Disks of the receiving PCs</td>
-<td>No</td>
 </tr>
 <tr>
 <td>F08</td>
 <td><a href="#54-deploy-an-image-f08">Deploy an image</a></td>
 <td><code>여러 PC에 배포</code></td>
 <td>Disks of the receiving PCs</td>
-<td>No</td>
 </tr>
 <tr>
 <td>F09</td>
 <td><a href="#55-receive-a-deployment-f09">Receive a deployment</a></td>
 <td><code>배포 받기</code></td>
 <td>Disk of this PC</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>F10</td>
 <td><a href="#56-clone-directly-to-another-pc-f10">Clone directly to another PC</a></td>
 <td><code>다른 PC로 직접 복제</code></td>
 <td>Disk of the receiving PC</td>
-<td>No</td>
 </tr>
 <tr>
 <td>F11</td>
 <td><a href="#61-name-and-ip-f11">Set PC name and IP</a></td>
 <td>Option of F01, F04 and F07</td>
 <td>Nothing</td>
-<td>Same as that feature</td>
 </tr>
 <tr>
 <td>F12</td>
 <td><a href="#62-product-keys-and-activation-f12">Product keys and activation</a></td>
 <td>Option of F01, F04 and F07</td>
 <td>Nothing</td>
-<td>Same as that feature</td>
 </tr>
 <tr>
 <td>F13</td>
 <td><a href="#63-new-sid-f13">New SID</a></td>
 <td>Option of F01, F04 and F07</td>
 <td>Nothing</td>
-<td>Same as that feature</td>
 </tr>
 <tr>
 <td>F22</td>
 <td><a href="#58-transfer-test-f22">Transfer test</a></td>
 <td><code>여러 PC에 배포</code></td>
 <td>Nothing</td>
-<td>Same as that feature</td>
 </tr>
 <tr>
 <td>F23</td>
 <td><a href="#64-drivers-f23">Matching drivers</a></td>
 <td>Option of F01, F04 and F07</td>
 <td>Nothing</td>
-<td>Same as that feature</td>
 </tr>
 <tr>
 <td>F24</td>
 <td><a href="#65-checking-windows-files-f24">Checking and repairing Windows files</a></td>
 <td>Option of F01, F04 and F07</td>
 <td>Nothing</td>
-<td>Same as that feature</td>
 </tr>
 <tr>
 <td>F14</td>
 <td><a href="#7-pc-check">PC check</a></td>
 <td><code>PC 검사</code></td>
 <td>Nothing</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>F15</td>
 <td><a href="#33-network-and-pc-list-f15">Network settings</a></td>
 <td><code>설정</code></td>
 <td>Nothing</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>F16</td>
 <td><a href="#82-windows-pe-f16">Windows PE</a></td>
 <td>Boot menu, <code>복구와 진단 도구</code></td>
 <td>Nothing</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>F17</td>
 <td><a href="#83-windows-11-education-setup-f17">Windows 11 Education setup</a></td>
 <td>Boot menu, <code>복구와 진단 도구</code></td>
 <td>The chosen disk</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>F18</td>
 <td><a href="#81-boot-menu">SystemRescue, HP and Lenovo diagnostics, Memtest86+</a></td>
 <td>Boot menu</td>
 <td>Nothing</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>F19</td>
 <td><a href="#91-create-the-drive-f19">Create the drive</a></td>
 <td><code>LabClone-USB.exe</code></td>
 <td>The chosen USB drive</td>
-<td>Needs a valid key or trial</td>
 </tr>
 <tr>
 <td>F20</td>
 <td><a href="#92-update-and-renew-f20">Check, update and renew the drive</a></td>
 <td><code>LabClone-USB.exe</code></td>
 <td>Nothing</td>
-<td>Needs a valid key</td>
 </tr>
 <tr>
 <td>F21</td>
 <td><a href="#84-pc-maker-tools-f21">PC maker tools</a></td>
 <td>Windows PE desktop</td>
 <td>Nothing. <code>적용</code> changes the BIOS settings</td>
-<td>Yes</td>
 </tr>
 </tbody>
 </table></div>
@@ -377,30 +350,40 @@
 <li>If the list contains this PC's MAC address, its IP address is used. Otherwise the address comes from DHCP. You can choose between looking it up in the list, DHCP and entering it by hand.</li>
 <li>Before a fixed address is set, the program checks whether another device already uses it. If so, the address is not set and you are told.</li>
 </ul>
-<h3 id="34-licence-and-dates">3.4 Licence and dates</h3>
+<h3 id="34-licence">3.4 Licence</h3>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
 <th></th>
-<th>Trial</th>
-<th>Purchased</th>
+<th>Free for non-commercial use</th>
+<th>Licence key</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td>For</td>
+<td>Schools, public institutions, non-profit organisations and individuals</td>
+<td>Companies, for-profit academies, internet cafes and anyone paid to work on other people's PCs. Also organisations that want their name on the screen</td>
+</tr>
+<tr>
 <td>Start</td>
-<td>Press <code>Start the trial</code>. Nothing to apply for</td>
+<td>Organisations tell us by email first. Then press <code>Start</code> next to <code>Free for non-commercial use</code></td>
 <td>Enter the key you received</td>
 </tr>
 <tr>
 <td>Works for</td>
-<td>30 days from when the drive is created or renewed</td>
-<td>1 year from when the drive is created or renewed, but not beyond the end of the contract</td>
+<td>No end date</td>
+<td>Until the end of the contract. No end date unless one was agreed</td>
 </tr>
 <tr>
 <td>Deployment</td>
-<td>50 PCs at a time</td>
+<td>No limit</td>
 <td>The agreed number. No limit unless one was agreed</td>
+</tr>
+<tr>
+<td>Top left of the program on the drive</td>
+<td><code>비영리목적 무료</code> (free for non-commercial use)</td>
+<td>The name of the organisation, and the end date if there is one</td>
 </tr>
 <tr>
 <td>Everything else</td>
@@ -410,11 +393,11 @@
 </tbody>
 </table></div>
 <ul>
-<li>On one PC, trial drives can be created or renewed for 30 days from the first trial.</li>
-<li>The key is checked over the internet when a drive is created or renewed. PCs started from the drive need no internet.</li>
-<li>The date is shown at the top left of the screen. After it, features marked "No" in <a href="#2-feature-list">section 2</a> cannot be started. Tasks already running are finished.</li>
-<li>The date is compared with the clock of the PC started from the drive. If a wrong clock blocks you, the message shows the date of that PC.</li>
-<li>If the PC's date is earlier than the day the drive was created or last used, the same features are blocked. The last day of use is kept in <code>labclone\last-use.txt</code>, and renewing the drive (F20) clears it. It is not recorded when the drive was started to RAM.</li>
+<li>Schools, public institutions and non-profit organisations must email the name of the organisation, where they will use LabClone and its size to chunwol@kakao.com before they start. Their name and size are listed on the <a href="https://chunwol.github.io/labclone/en/#users">website</a>. Individuals do not need to do this.</li>
+<li>The licence is checked over the internet when a drive is created or renewed. PCs started from the drive need no internet.</li>
+<li>After the end date, <code>비영리목적 무료</code> is shown instead of the name. No feature is blocked.</li>
+<li>The date is compared with the clock of the PC started from the drive.</li>
+<li>The full terms are in the <a href="license.html">licence agreement</a>.</li>
 </ul>
 <h3 id="35-temperature-and-the-usb-drive">3.5 Temperature and the USB drive</h3>
 <ul>
@@ -1547,7 +1530,7 @@
 <tbody>
 <tr>
 <td>Licence</td>
-<td>Start the trial, or a 25-character key</td>
+<td><code>Free for non-commercial use</code>, or a 25-character key</td>
 <td>The key entered last time</td>
 </tr>
 <tr>
@@ -1696,12 +1679,12 @@
 <tr>
 <td>Update and renew</td>
 <td>When there is a new version</td>
-<td>Checks the drive, replaces changed files, extends the date</td>
+<td>Checks the drive, replaces changed files and the licence card</td>
 </tr>
 <tr>
 <td>Renew only</td>
 <td>Always</td>
-<td>Checks the drive, repairs damaged files, extends the date</td>
+<td>Checks the drive, repairs damaged files, replaces the licence card</td>
 </tr>
 <tr>
 <td>Erase and start over</td>
@@ -1719,7 +1702,8 @@
 <ul>
 <li>Damage in the parts that are not read shows up only with <code>Full check</code>.</li>
 <li>Windows rewrites the boot configuration files (<code>bcd</code>) of any connected drive while it is updating itself. Files changed this way are not reported as damaged.</li>
-<li>Drives made with 1.6.1 or older do not have the values for the partial check, so they are read in full the first time. The values are saved then, and later checks read only part of each file.</li>
+<li>Drives made with 1.6.1 or older do not have the values for the partial check. The first time, only the size of each file and whether it can be read are checked, and only files under 32 KB are compared in full. The values are saved then and compared from the next time on. To check the contents of an old drive, turn on <code>Full check</code>.</li>
+<li>An update does not rewrite files whose contents are the same in the new version.</li>
 <li>LabClone, the driver pack, y-cruncher, Windows PE, SystemRescue and the PC maker tools are replaced separately.</li>
 <li>Your own files are only checked, never changed. If one differs from when it was added, its name is shown.</li>
 <li>If this is interrupted, run it again to replace the remaining files. Do not start a PC from the drive before that.</li>
@@ -2055,7 +2039,7 @@
 <li>During a deployment the contents, the PC list and the product keys travel over the network without encryption. Deploy on a network you trust or on a separate switch.</li>
 <li>Keys in <code>keys.env</code> are stored on the drive as plain text. The keys placed on a cloned PC are deleted from its settings once they are installed.</li>
 <li>Logs contain serial numbers, MAC addresses and IP addresses. They are saved only on the drive and never sent over the internet.</li>
-<li><code>LabClone-USB.exe</code> only downloads files from the servers in <a href="#91-create-the-drive-f19">9.1</a> and sends nothing about the PC or its user. Your key is not sent as it is; it is looked up by its hash. The key and the date of the first trial are stored on that PC.</li>
+<li><code>LabClone-USB.exe</code> only downloads files from the servers in <a href="#91-create-the-drive-f19">9.1</a> and sends nothing about the PC or its user. Your key is not sent as it is; it is looked up by its hash. The key is stored on that PC.</li>
 <li>Downloads are used only if their SHA256 matches. <code>LabClone-USB.exe</code> is not code-signed.</li>
 </ul>
 <h2 id="13-limits">13. Limits</h2>
@@ -2074,7 +2058,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.6.2-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.7.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>
