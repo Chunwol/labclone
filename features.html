@@ -22,7 +22,7 @@
 <div class="wash" aria-hidden="true"></div>
 <canvas class="wave" data-wave data-intensity="0.45" aria-hidden="true"></canvas>
 <a class="skip" href="features.html#main">본문으로 가기</a>
-<header class="top"><div><a class="name" href="./"><img src="labclone.png" width="26" height="26" alt="">랩클론</a><nav aria-label="홈페이지 메뉴"><a href="tour.html">기능</a><a href="manual.html">설명서</a><a href="buy.html">구입</a><a href="qna.html">Q&amp;A</a><a class="lang" href="en/features.html" lang="en">English</a><a href="download.html" class="try">체험판</a></nav></div></header>
+<header class="top"><div><a class="name" href="./"><img src="labclone.png" width="26" height="26" alt="">랩클론</a><nav aria-label="홈페이지 메뉴"><a href="tour.html">기능</a><a href="manual.html">설명서</a><a href="buy.html">비용</a><a href="qna.html">Q&amp;A</a><a class="lang" href="en/features.html" lang="en">English</a><a href="download.html" class="try">내려받기</a></nav></div></header>
 <main id="main" class="doc glass">
 <h1 id="기능명세서">기능명세서</h1>
 <div class="wide" tabindex="0"><table>
@@ -35,7 +35,7 @@
 <tbody>
 <tr>
 <td>제품</td>
-<td>랩클론 (LabClone) 1.6.2</td>
+<td>랩클론 (LabClone) 1.7.0</td>
 </tr>
 <tr>
 <td>용도</td>
@@ -51,7 +51,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>이 문서는 1.6.2가 무엇을 하고, 어떤 값을 받고, 어떤 경우에 거절하거나 멈추는지 적는다. 따라 하는 순서는 <a href="manual.html">사용설명서</a>에 있다.</p>
+<p>이 문서는 1.7.0이 무엇을 하고, 어떤 값을 받고, 어떤 경우에 거절하거나 멈추는지 적는다. 따라 하는 순서는 <a href="manual.html">사용설명서</a>에 있다.</p>
 <ul>
 <li><a href="#1-용어와-구성">1. 용어와 구성</a></li>
 <li><a href="#2-기능-목록">2. 기능 목록</a></li>
@@ -99,7 +99,7 @@
 </tr>
 <tr>
 <td>등록증</td>
-<td>이름과 기한이 적힌 서명된 파일. USB를 만들 때 등록 키로 받아 USB에 넣는다</td>
+<td>사용 기관의 이름이 적힌 서명된 파일. USB를 만들 때 받아 USB에 넣는다</td>
 </tr>
 </tbody>
 </table></div>
@@ -163,7 +163,6 @@
 </tbody>
 </table></div>
 <h2 id="2-기능-목록">2. 기능 목록</h2>
-<p><code>기한 뒤</code>는 등록증의 기한이 끝난 USB에서 되는지를 뜻한다.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -171,7 +170,6 @@
 <th>기능</th>
 <th>위치</th>
 <th>지워지는 것</th>
-<th>기한 뒤</th>
 </tr>
 </thead>
 <tbody>
@@ -180,175 +178,150 @@
 <td><a href="#41-디스크-복제-f01">디스크 복제</a></td>
 <td><code>디스크 복제</code></td>
 <td>대상 디스크</td>
-<td>안 됨</td>
 </tr>
 <tr>
 <td>F02</td>
 <td><a href="#42-파티션-복제-f02">파티션 복제</a></td>
 <td><code>파티션 복제</code></td>
 <td>대상 파티션</td>
-<td>안 됨</td>
 </tr>
 <tr>
 <td>F03</td>
 <td><a href="#43-이미지로-저장-f03">이미지로 저장</a></td>
 <td><code>이미지로 저장</code></td>
 <td>없음</td>
-<td>안 됨</td>
 </tr>
 <tr>
 <td>F04</td>
 <td><a href="#44-이미지에서-복원-f04">이미지에서 복원</a></td>
 <td><code>이미지에서 복원</code></td>
 <td>대상 디스크나 파티션</td>
-<td>됨</td>
 </tr>
 <tr>
 <td>F05</td>
 <td><a href="#45-이미지-관리-f05">이미지 검사와 삭제</a></td>
 <td><code>이미지 관리</code></td>
 <td>고른 이미지</td>
-<td>됨</td>
 </tr>
 <tr>
 <td>F06</td>
 <td><a href="#46-작은-디스크에-맞춰-줄이기-f06">작은 디스크에 맞춰 줄이기</a></td>
 <td>F01, F04, F07에서 자동</td>
 <td>대상 디스크</td>
-<td>해당 기능과 같음</td>
 </tr>
 <tr>
 <td>F25</td>
 <td><a href="#47-bitlocker-풀기-f25">BitLocker 풀기</a></td>
 <td>F01, F02, F03, F07, F10의 원본</td>
 <td>없음</td>
-<td>해당 기능과 같음</td>
 </tr>
 <tr>
 <td>F07</td>
 <td><a href="#51-여러-pc에-배포-f07">여러 PC에 배포</a></td>
 <td><code>여러 PC에 배포</code></td>
 <td>받는 PC의 디스크</td>
-<td>안 됨</td>
 </tr>
 <tr>
 <td>F08</td>
 <td><a href="#54-이미지-배포-f08">이미지 배포</a></td>
 <td><code>여러 PC에 배포</code></td>
 <td>받는 PC의 디스크</td>
-<td>안 됨</td>
 </tr>
 <tr>
 <td>F09</td>
 <td><a href="#55-배포-받기-f09">배포 받기</a></td>
 <td><code>배포 받기</code></td>
 <td>이 PC의 디스크</td>
-<td>됨</td>
 </tr>
 <tr>
 <td>F10</td>
 <td><a href="#56-다른-pc로-직접-복제-f10">다른 PC로 직접 복제</a></td>
 <td><code>다른 PC로 직접 복제</code></td>
 <td>받는 PC의 디스크</td>
-<td>안 됨</td>
 </tr>
 <tr>
 <td>F22</td>
 <td><a href="#58-전송-시험-f22">전송 시험</a></td>
 <td><code>여러 PC에 배포</code></td>
 <td>없음</td>
-<td>해당 기능과 같음</td>
 </tr>
 <tr>
 <td>F11</td>
 <td><a href="#61-이름과-ip-f11">PC 이름과 IP 바꾸기</a></td>
 <td>F01, F04, F07의 옵션</td>
 <td>없음</td>
-<td>해당 기능과 같음</td>
 </tr>
 <tr>
 <td>F12</td>
 <td><a href="#62-제품-키와-정품-인증-f12">제품 키와 정품 인증</a></td>
 <td>F01, F04, F07의 옵션</td>
 <td>없음</td>
-<td>해당 기능과 같음</td>
 </tr>
 <tr>
 <td>F13</td>
 <td><a href="#63-고유값-f13">고유값(SID) 새로 만들기</a></td>
 <td>F01, F04, F07의 옵션</td>
 <td>없음</td>
-<td>해당 기능과 같음</td>
 </tr>
 <tr>
 <td>F23</td>
 <td><a href="#64-드라이버-f23">드라이버 맞추기</a></td>
 <td>F01, F04, F07의 옵션</td>
 <td>없음</td>
-<td>해당 기능과 같음</td>
 </tr>
 <tr>
 <td>F24</td>
 <td><a href="#65-windows-파일-검사-f24">Windows 파일 검사와 복구</a></td>
 <td>F01, F04, F07의 옵션</td>
 <td>없음</td>
-<td>해당 기능과 같음</td>
 </tr>
 <tr>
 <td>F14</td>
 <td><a href="#7-pc-검사">PC 검사</a></td>
 <td><code>PC 검사</code></td>
 <td>없음</td>
-<td>됨</td>
 </tr>
 <tr>
 <td>F15</td>
 <td><a href="#33-네트워크와-pc-목록-f15">네트워크 설정</a></td>
 <td><code>설정</code></td>
 <td>없음</td>
-<td>됨</td>
 </tr>
 <tr>
 <td>F16</td>
 <td><a href="#82-windows-pe-f16">Windows PE</a></td>
 <td>부팅 메뉴 <code>복구와 진단 도구</code></td>
 <td>없음</td>
-<td>됨</td>
 </tr>
 <tr>
 <td>F17</td>
 <td><a href="#83-windows-11-에듀케이션-설치-f17">Windows 11 에듀케이션 설치</a></td>
 <td>부팅 메뉴 <code>복구와 진단 도구</code></td>
 <td>고른 디스크</td>
-<td>됨</td>
 </tr>
 <tr>
 <td>F18</td>
 <td><a href="#81-부팅-메뉴">SystemRescue, HP와 Lenovo 진단, Memtest86+</a></td>
 <td>부팅 메뉴</td>
 <td>없음</td>
-<td>됨</td>
 </tr>
 <tr>
 <td>F19</td>
 <td><a href="#91-usb-만들기-f19">USB 만들기</a></td>
 <td><code>LabClone-USB.exe</code></td>
 <td>고른 USB</td>
-<td>새 키나 체험판 필요</td>
 </tr>
 <tr>
 <td>F20</td>
-<td><a href="#92-업데이트와-기한-갱신-f20">USB 검사, 업데이트, 기한 갱신</a></td>
+<td><a href="#92-업데이트와-등록-갱신-f20">USB 검사, 업데이트, 등록 갱신</a></td>
 <td><code>LabClone-USB.exe</code></td>
 <td>없음</td>
-<td>새 키 필요</td>
 </tr>
 <tr>
 <td>F21</td>
 <td><a href="#84-제조사-도구-f21">제조사 도구</a></td>
 <td>Windows PE 바탕 화면</td>
 <td>없음. <code>적용</code>은 BIOS 설정을 바꾼다</td>
-<td>됨</td>
 </tr>
 </tbody>
 </table></div>
@@ -376,30 +349,40 @@
 <li>목록에 이 PC의 MAC이 있으면 그 IP를 쓰고, 없으면 자동(DHCP)으로 받는다. <code>설정</code>에서 <code>PC 목록에서 찾기</code>, <code>자동으로 받기</code>, <code>직접 넣기</code> 가운데 고를 수 있다.</li>
 <li>고정 IP를 넣기 전에 같은 주소를 쓰는 장치가 있는지 확인한다. 있으면 넣지 않고 알린다.</li>
 </ul>
-<h3 id="34-등록과-기한">3.4 등록과 기한</h3>
+<h3 id="34-등록">3.4 등록</h3>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
 <th></th>
-<th>체험판</th>
-<th>구입</th>
+<th>비영리목적 무료</th>
+<th>등록 키</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td>쓰는 곳</td>
+<td>학교, 공공기관, 비영리 단체, 개인</td>
+<td>회사, 영리 학원, PC방, 돈을 받고 남의 PC를 작업하는 곳. 화면에 이름을 넣고 싶은 기관</td>
+</tr>
+<tr>
 <td>시작</td>
-<td><code>체험판으로 시작</code>을 누른다. 신청할 것은 없다</td>
-<td>받은 등록 키를 넣는다</td>
+<td>기관은 메일로 알린 뒤, 개인은 바로 <code>비영리목적 무료</code>의 <code>시작</code>을 누른다</td>
+<td>받은 키를 넣는다</td>
 </tr>
 <tr>
 <td>기한</td>
-<td>USB를 만들거나 갱신한 날부터 30일</td>
-<td>USB를 만들거나 갱신한 날부터 1년. 계약 종료일을 넘지 않는다</td>
+<td>없음</td>
+<td>계약 종료일. 정하지 않았으면 없음</td>
 </tr>
 <tr>
 <td>배포</td>
-<td>한 번에 50대까지</td>
+<td>제한 없음</td>
 <td>계약한 대수. 따로 정하지 않으면 제한 없음</td>
+</tr>
+<tr>
+<td>USB로 켠 화면의 왼쪽 위</td>
+<td><code>비영리목적 무료</code></td>
+<td>사용 기관 이름. 기한이 있으면 날짜도 나온다</td>
 </tr>
 <tr>
 <td>나머지 기능</td>
@@ -409,11 +392,11 @@
 </tbody>
 </table></div>
 <ul>
-<li>한 PC에서는 체험을 처음 시작한 날부터 30일 동안 체험판으로 USB를 만들거나 갱신할 수 있다.</li>
-<li>키는 USB를 만들거나 갱신할 때 인터넷으로 확인한다. USB로 켠 PC에는 인터넷이 필요 없다.</li>
-<li>기한은 USB로 켠 화면의 왼쪽 위에 나온다. 기한이 끝나면 <a href="#2-기능-목록">2장</a>의 <code>기한 뒤</code>가 <code>안 됨</code>인 기능을 새로 시작할 수 없다. 이미 시작한 작업은 끝까지 한다.</li>
-<li>날짜는 USB로 켠 PC의 시계로 판단한다. 시계가 틀려 막히면 화면에 그 PC의 날짜를 같이 보여 준다.</li>
-<li>PC의 날짜가 USB를 만들거나 마지막으로 쓴 날보다 이르면 기한이 끝난 것과 같은 기능이 막힌다. 마지막으로 쓴 날은 <code>labclone\last-use.txt</code>에 남고, F20으로 기한을 갱신하면 지워진다. RAM에 올려서 시작하면 남기지 않는다.</li>
+<li>학교, 공공기관, 비영리 단체는 쓰기 전에 기관 이름, 쓰는 곳, 규모를 메일(chunwol@kakao.com)로 알려야 한다. 알린 기관은 이름과 규모가 <a href="https://chunwol.github.io/labclone/#users">홈페이지 목록</a>에 올라간다. 개인은 알리지 않아도 된다.</li>
+<li>등록은 USB를 만들거나 갱신할 때 인터넷으로 확인한다. USB로 켠 PC에는 인터넷이 필요 없다.</li>
+<li>등록증의 기한이 지나면 기관 이름 대신 <code>비영리목적 무료</code>가 나온다. 기능은 막히지 않는다.</li>
+<li>날짜는 USB로 켠 PC의 시계로 판단한다.</li>
+<li>자세한 조건은 <a href="license.html">사용 계약</a>에 있다.</li>
 </ul>
 <h3 id="35-온도와-usb">3.5 온도와 USB</h3>
 <ul>
@@ -1547,7 +1530,7 @@
 <tbody>
 <tr>
 <td>등록</td>
-<td>체험판으로 시작, 또는 25자리 키</td>
+<td><code>비영리목적 무료</code>, 또는 25자리 키</td>
 <td>전에 넣은 키</td>
 </tr>
 <tr>
@@ -1681,7 +1664,7 @@
 </tr>
 </tbody>
 </table></div>
-<h3 id="92-업데이트와-기한-갱신-f20">9.2 업데이트와 기한 갱신 (F20)</h3>
+<h3 id="92-업데이트와-등록-갱신-f20">9.2 업데이트와 등록 갱신 (F20)</h3>
 <p><img src="img/usb-made.png?v=9b1cf5c9" width="776" height="618" alt="이미 만든 USB" loading=lazy></p>
 <p>랩클론으로 만든 USB를 고르면 지우지 않고 다음 가운데 고른다.</p>
 <div class="wide" tabindex="0"><table>
@@ -1694,14 +1677,14 @@
 </thead>
 <tbody>
 <tr>
-<td>업데이트하고 기한 갱신</td>
+<td>업데이트하고 등록 갱신</td>
 <td>새 버전이 있을 때</td>
-<td>검사, 바뀐 파일만 교체, 기한 갱신</td>
+<td>검사, 바뀐 파일만 교체, 등록증 교체</td>
 </tr>
 <tr>
-<td>기한만 갱신</td>
+<td>등록만 갱신</td>
 <td>항상</td>
-<td>검사, 손상된 파일만 복구, 기한 갱신</td>
+<td>검사, 손상된 파일만 복구, 등록증 교체</td>
 </tr>
 <tr>
 <td>지우고 새로 만들기</td>
@@ -1719,7 +1702,8 @@
 <ul>
 <li>읽지 않은 자리의 손상은 <code>전체 검사</code>에서만 나온다.</li>
 <li>부팅 설정 파일(<code>bcd</code>)은 업데이트 중인 Windows가 꽂혀 있는 USB의 것까지 고쳐 쓴다. 이렇게 바뀐 것은 손상으로 보지 않는다.</li>
-<li>1.6.1까지 만든 USB는 일부만 읽어 비교할 값이 목록에 없어 처음 한 번은 전부 읽는다. 이때 값을 적어 두고 다음부터 일부만 읽는다.</li>
+<li>1.6.1까지 만든 USB는 일부만 읽어 비교할 값이 목록에 없다. 처음 한 번은 파일의 크기와 읽히는지만 보고, 32KB가 안 되는 파일만 내용까지 비교한다. 이때 값을 적어 두고 다음부터 비교한다. 오래된 USB의 내용까지 확인하려면 <code>전체 검사</code>를 켠다.</li>
+<li>업데이트할 때 새 버전에도 내용이 그대로인 파일은 다시 쓰지 않는다.</li>
 <li>랩클론, 드라이버 묶음, y-cruncher, Windows PE, SystemRescue, 제조사 도구는 묶음마다 따로 바꾼다.</li>
 <li>직접 넣은 파일은 검사만 하고 바꾸지 않는다. 처음과 달라진 파일이 있으면 이름을 알려 준다.</li>
 <li>중간에 멈추면 다시 실행했을 때 남은 파일을 마저 바꾼다. 그 전에는 그 USB로 켜지 않는다.</li>
@@ -2055,7 +2039,7 @@
 <li>배포하는 동안 보내는 내용, PC 목록, 제품 키는 같은 네트워크로 암호화하지 않고 전달된다. 믿을 수 있는 네트워크나 따로 떨어진 스위치에서 배포한다.</li>
 <li><code>keys.env</code>의 키는 USB에 글자 그대로 들어 있다. 복제한 PC에 넣은 키는 Windows와 Office에 넣은 뒤 설정 파일에서 지운다.</li>
 <li>기록에는 PC의 S/N, MAC, IP가 들어간다. USB에만 저장하고 인터넷으로 보내지 않는다.</li>
-<li><code>LabClone-USB.exe</code>는 <a href="#91-usb-만들기-f19">9.1</a>의 서버에서 파일을 받기만 하고 PC나 사용자의 정보를 보내지 않는다. 등록 키는 그대로 보내지 않고 해시로 바꿔 조회한다. 넣은 키와 체험을 시작한 날짜는 그 PC에 저장한다.</li>
+<li><code>LabClone-USB.exe</code>는 <a href="#91-usb-만들기-f19">9.1</a>의 서버에서 파일을 받기만 하고 PC나 사용자의 정보를 보내지 않는다. 등록 키는 그대로 보내지 않고 해시로 바꿔 조회한다. 넣은 키는 그 PC에 저장한다.</li>
 <li>받은 파일은 SHA256이 맞아야 쓴다. <code>LabClone-USB.exe</code>에는 코드 서명이 없다.</li>
 </ul>
 <h2 id="13-제한">13. 제한</h2>
@@ -2075,7 +2059,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html" aria-current=page>기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.6.2-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html" aria-current=page>기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.7.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>

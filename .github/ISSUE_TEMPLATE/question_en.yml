@@ -4,7 +4,7 @@ labels: [question]
 body:
   - type: markdown
     attributes:
-      value: "**Do not post licence keys, product keys, names, contact details or IP addresses.** For purchases, write to chunwol@kakao.com."
+      value: "**Do not post licence keys, product keys, names, contact details or IP addresses.** For licence keys, write to chunwol@kakao.com."
   - type: textarea
     id: question
     attributes:
@@ -16,4 +16,4 @@ body:
     id: version
     attributes:
       label: Version and PC model
-      placeholder: "1.6.2, HP EliteDesk 800 G6"
+      placeholder: "1.7.0, HP EliteDesk 800 G6"

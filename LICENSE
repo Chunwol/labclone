@@ -3,14 +3,21 @@
 Copyright (c) 2026 임석현 (Chunwol). 모든 권리를 보유합니다.
 
 1. 사용
-   등록 키를 받은 기관은 등록증에 적힌 기한과 배포 대수 안에서 랩클론을 그 기관의 PC를 관리하는 데 쓸 수 있습니다.
-   그 기관 안에서 쓸 USB는 필요한 만큼 만들 수 있습니다.
-   체험판은 등록 키 없이 30일 동안, 배포 한 번에 50대까지 쓸 수 있습니다. 랩클론을 구입할지 정하기 위한 시험에만 씁니다.
+   비영리 목적이면 누구나 등록 키 없이 무료로 쓸 수 있습니다. 기한과 PC 대수에 제한이 없습니다.
+   비영리 목적은 다음과 같습니다.
+   가. 학교, 공공기관, 비영리 단체가 자기 PC를 관리하는 일. 학교에는 사립학교가 들어갑니다.
+   나. 개인이 자기 PC에 쓰거나 공부, 연구, 취미로 쓰는 일
+   학교, 공공기관, 비영리 단체는 쓰기 전에 기관 이름, 쓰는 곳, 규모(강의실 수와 PC 대수)를 chunwol@kakao.com으로 알려야
+   합니다. 알린 기관은 이름과 규모가 랩클론 홈페이지의 목록에 올라갑니다. 개인은 알리지 않아도 됩니다.
+   그 밖의 일에 쓰려면 등록 키가 필요합니다. 회사나 영리 학원, PC방의 PC를 관리하는 일과, 돈을 받고 남의 PC를 복제하거나
+   설치하거나 고치는 일이 여기에 들어갑니다.
+   등록 키를 받은 기관은 등록증에 적힌 기한과 배포 대수 안에서 그 기관의 PC를 관리하는 데 쓸 수 있습니다.
+   쓸 곳에서 필요한 만큼 USB를 만들 수 있습니다.
 
 2. 하지 말아야 할 일
    가. 등록 키, 랩클론 USB, 설치 파일을 기관 밖에 주거나 빌려주거나 파는 일
    나. 랩클론을 고치거나 분석해 소스를 알아내는 일. 법이 허용하는 경우는 예외입니다.
-   다. 등록 확인을 피하거나 저작권 표시를 지우는 일
+   다. 등록증을 고치거나 저작권 표시를 지우는 일
 
 3. 오픈소스와 외부 프로그램
    랩클론에는 Clonezilla를 비롯한 오픈소스 프로그램이 함께 들어 있습니다. 이 프로그램들에는 NOTICE에 적힌 각각의
@@ -24,8 +31,8 @@ Copyright (c) 2026 임석현 (Chunwol). 모든 권리를 보유합니다.
    포함한 손해를 책임지지 않습니다.
 
 5. 끝나는 때
-   이 계약을 어기면 사용할 권리가 없어집니다. 기한이 끝나면 갱신할 때까지 복제와 배포를 쓸 수 없습니다. 이미지 복원과
-   PC 검사는 계속 쓸 수 있습니다.
+   이 계약을 어기면 사용할 권리가 없어집니다. 등록증의 기한이 지나면 화면의 기관 이름이 "비영리목적 무료"로 바뀝니다. 그 뒤에
+   비영리 목적이 아닌 일에 계속 쓰려면 등록을 갱신해야 합니다.
 
 6. 그 밖의 것
    따로 맺은 계약서가 있으면 그 계약서가 먼저입니다. 이 계약은 대한민국 법을 따릅니다. 한국어와 영어의 뜻이 다르면
@@ -37,14 +44,22 @@ LabClone License Agreement
 Copyright (c) 2026 Seokhyeon Im (Chunwol). All rights reserved.
 
 1. Use
+   Anyone may use LabClone free of charge for non-commercial purposes. No licence key is needed, and there is no limit on
+   time or number of PCs. Non-commercial purposes are:
+   (a) schools, including private schools, public institutions and non-profit organisations managing their own PCs, and
+   (b) individuals using it on their own PCs or for study, research or a hobby.
+   Schools, public institutions and non-profit organisations must email the name of the organisation, where they will use
+   LabClone and its size (number of classrooms and PCs) to chunwol@kakao.com before they start using it. Their name and
+   size are listed on the LabClone website. Individuals do not need to do this.
+   Any other use needs a licence key. This includes managing the PCs of a company, a for-profit academy or an internet cafe,
+   and cloning, setting up or repairing other people's PCs for money.
    An organisation that holds a licence key may use LabClone to manage its own PCs, up to the date and number of PCs
-   stated in its licence. It may create as many USB drives as it needs for its own use.
-   The trial needs no licence key. It runs for 30 days, deploys to 50 PCs at a time and is only for deciding whether to buy
-   LabClone.
+   stated in its licence.
+   You may create as many USB drives as you need for your own use.
 
 2. Restrictions
    You may not (a) give, lend or sell the key, a LabClone drive or the installation files to anyone outside the
-   organisation, (b) modify or reverse engineer LabClone, except where the law allows it, or (c) bypass the licence check
+   organisation, (b) modify or reverse engineer LabClone, except where the law allows it, or (c) alter the licence card
    or remove copyright notices.
 
 3. Open source and external programs
@@ -59,8 +74,9 @@ Copyright (c) 2026 Seokhyeon Im (Chunwol). All rights reserved.
    data, unless it was caused by the author's intent or gross negligence.
 
 5. Termination
-   Your right to use LabClone ends if you break this agreement. After the licence date passes, cloning and deployment stop
-   until you renew. Restoring images and the PC check keep working.
+   Your right to use LabClone ends if you break this agreement. When your licence passes its end date, the name of your
+   organisation on the screen changes to "비영리목적 무료" (free for non-commercial use). Any other use after that needs a
+   renewed licence.
 
 6. Other
    A separately signed contract takes precedence over this text. This agreement is governed by the laws of the Republic of
