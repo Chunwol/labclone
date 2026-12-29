@@ -344,7 +344,7 @@
 <li>If a PC started from the drive stops with a kernel error, the remaining record is moved to <code>logs</code> and announced the next time it starts from the drive. The PC's firmware must be able to keep that record.</li>
 </ul>
 <h3 id="33-network-and-pc-list-f15">3.3 Network and PC list (F15)</h3>
-<p><img src="../img/settings.png?v=fccd2797" width="1280" height="960" alt="Settings" loading=lazy></p>
+<p><img src="../img/settings.png?v=083cc747" width="1280" height="960" alt="Settings" loading=lazy></p>
 <ul>
 <li><code>pc-list.json</code> at the top of the drive is read at startup. Excel and CSV files are opened from the settings screen. See <a href="#101-pc-list">10.1</a>.</li>
 <li>If the list contains this PC's MAC address, its IP address is used. Otherwise the address comes from DHCP. You can choose between looking it up in the list, DHCP and entering it by hand.</li>
@@ -677,7 +677,7 @@
 <h2 id="5-network-deployment">5. Network deployment</h2>
 <h3 id="51-deploy-to-many-pcs-f07">5.1 Deploy to many PCs (F07)</h3>
 <p>A PC started from the drive becomes the server and sends the same contents to many PCs started from the network.</p>
-<p><img src="../img/deploy.png?v=bb8dae3d" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
+<p><img src="../img/deploy.png?v=adec3a7a" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -727,18 +727,18 @@
 <p>IP addresses</p>
 <ul>
 <li>Automatic first asks whether something on the network hands out IP addresses (DHCP). If so, those addresses are used. If not, this PC hands them out. Schools with fixed IP addresses can leave it as it is.</li>
-<li>When this PC hands out addresses, the server is 192.168.77.1. If that address is taken, it tries 192.168.78.1 and so on until it finds a free one. This keeps clear of the fixed addresses of the school.</li>
+<li>When this PC hands out addresses, the server is 10.77.77.1. If this PC or the PC list uses that range, or another device answers at that address, it tries 10.77.78.1 and so on until it finds a free range. If no range starting with 10.77 can be used, it goes on from 192.168.77.1.</li>
 <li>Only PCs starting from the network get an address. Requests from other Windows PCs, phones and printers on the same LAN are not answered.</li>
 <li>If you choose this PC while something else already hands out addresses, the server does not start and tells you why.</li>
 </ul>
 <p>Steps</p>
 <ol>
-<li><strong>Prepare.</strong> The source is read and the network boot server starts.</li>
+<li><strong>Prepare.</strong> The network boot server starts first, then the source is read. The receiving PCs can be started from the network while the source is being read.</li>
 <li><strong>Wait.</strong> PCs started from the network and PCs connected through <a href="#55-receive-a-deployment-f09">F09</a> appear in the list.</li>
-<li><strong>Send.</strong> The checked PCs receive the contents. <code>전체 선택</code> checks every PC and <code>전체 해제</code> clears them. Before sending, the <a href="#58-transfer-test-f22">transfer test</a> shows whether the network lets the data through.</li>
+<li><strong>Send.</strong> The checked PCs receive the contents. <code>전체 선택</code> (Select all) checks every PC and <code>전체 해제</code> (Clear all) clears them, as does the box in the table header. You can click anywhere in a row to check it, and Shift+click changes every PC from the last one you clicked. Before sending, the <a href="#58-transfer-test-f22">transfer test</a> shows whether the network lets the data through.</li>
 <li><strong>Set up and finish.</strong> Each PC applies the setup to its Windows and restarts or shuts down. <code>배포 끝내기</code> (End deployment) closes the server.</li>
 </ol>
-<p><img src="../img/deploy-run.png?v=5c5bf5a6" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
+<p><img src="../img/deploy-run.png?v=bb1e7065" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
 <p>While sending, the top of the screen shows overall progress, time left, data left, total speed, data received and the number of finished PCs. The time left follows the PC expected to finish last.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -826,9 +826,10 @@
 <p>How PCs and disks are chosen</p>
 <ul>
 <li>With a PC list, only listed PCs are checked. Without one, every connected PC is checked. You can change this.</li>
-<li>Listed PCs that are not connected are named below the list.</li>
-<li>The server does not answer network boot until it is ready. A PC started too early keeps trying and boots when preparation ends. If it gives up first, start it again.</li>
-<li>If a PC has several disks, the order is: a disk that had Windows, an SSD, a smaller disk. You can change it on screen. USB disks and write-protected disks are left out.</li>
+<li>PCs started during preparation appear in the list, and you can already choose the PCs and disks. Their screens show <code>보내는 PC가 준비하는 중</code> (the sending PC is preparing) and the progress. <code>배포 시작</code> (Start) becomes available when preparation ends.</li>
+<li>If a PC has several disks, one is chosen in this order: a disk that had Windows, an SSD, a smaller disk. You can change it for each PC in the list. Disks that are not chosen are left alone. If other PCs have the same set of disks, LabClone asks whether to change them too. USB disks and write-protected disks are left out.</li>
+<li>If the disk chosen this way is smaller than the source, LabClone does not move on to another disk by itself, so that a disk with data is not erased. Choose the other disk in the list if you want to use it.</li>
+<li>For PCs with several disks, the confirmation shown by <code>배포 시작</code> names the disk that will be erased, for up to five of them.</li>
 <li>If the licence has a number of PCs, only that many can be started in one deployment. Trying a failed PC again does not count twice.</li>
 </ul>
 <p>How many PCs at once</p>
@@ -872,9 +873,9 @@
 </tr>
 </tbody>
 </table></div>
-<p>When a PC fails, the output of the official command, kernel messages, disk health (SMART), network speed and errors, temperature and hardware details are sent to the server and saved in <code>logs</code> under the PC's name. The state of the server at that time is saved too. The result file is rewritten whenever a PC changes state, so it survives if the server loses power.</p>
+<p>When a PC fails, the output of the official command, kernel messages, disk health (SMART), network speed and errors, temperature and hardware details are sent to the server and saved in <code>logs</code>, in one folder per deployment. The state of the server at that time is saved too. Logs of PCs that did not fail are available as well: <code>기록</code> (Log) in the row of a PC shows its log, and <code>모든 PC의 기록 모으기</code> (Collect the logs of all PCs) fetches them from every connected PC and saves them on the drive. The result file is rewritten whenever a PC changes state, so it survives if the server loses power.</p>
 <h3 id="53-pcs-with-different-disk-sizes">5.3 PCs with different disk sizes</h3>
-<p><img src="../img/deploy-small.png?v=85a1d182" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
+<p><img src="../img/deploy-small.png?v=181632fb" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -899,7 +900,7 @@
 </table></div>
 <p>You cannot prepare again while a PC is receiving.</p>
 <h3 id="54-deploy-an-image-f08">5.4 Deploy an image (F08)</h3>
-<p><img src="../img/deploy-image.png?v=8e84981b" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
+<p><img src="../img/deploy-image.png?v=9a2c2d5d" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
 <p>Deploys an image that holds one whole disk.</p>
 <ol>
 <li>A file as large as the original disk is created in the <code>labclone-disk</code> folder at the image location and the image is unpacked into it. Unused areas take up no space. 1.05 times the used space must be free.</li>
@@ -1048,7 +1049,7 @@
 <li>The screen only shows whether a key is present. Keys are not written to the task logs or to the log on the cloned PC.</li>
 </ul>
 <h3 id="63-new-sid-f13">6.3 New SID (F13)</h3>
-<p>Creates a new SID with Sysprep. It is off by default. Turn it on if a domain or management server tells PCs apart by SID. Automatic sign-in and language settings are put back afterwards. If Sysprep fails, the SID of the source is kept and the next step follows.</p>
+<p>Creates a new SID with Sysprep. It is on by default, and the first start takes a few minutes longer. Turn it off when you only replace the disk of a PC or restore an image to the same PC, because no new SID is needed then. Automatic sign-in and language settings are put back afterwards. If Sysprep fails, the SID of the source is kept and the next step follows.</p>
 <h3 id="64-drivers-f23">6.4 Drivers (F23)</h3>
 <p>Prepares the cloned Windows for a PC of another model or with another kind of disk connection, such as SATA to NVMe or AHCI to Intel VMD. Off by default.</p>
 <div class="wide" tabindex="0"><table>
@@ -1304,7 +1305,7 @@
 </ul>
 <h3 id="73-checking-many-pcs">7.3 Checking many PCs</h3>
 <p>Change <code>검사할 PC</code> (PC to check) to <code>랜으로 켠 여러 PC</code> (PCs started over the network). This PC becomes the server and PCs started over the network appear in a list. The network settings are the same as in <a href="#51-deploy-to-many-pcs-f07">5.1</a>. It cannot run at the same time as a deployment.</p>
-<p><img src="../img/check-fleet.png?v=c99b0284" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
+<p><img src="../img/check-fleet.png?v=5553980c" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
 <ul>
 <li>Check one PC, several, or all of them with <code>전체 선택</code>. Parts, time and repeat are the same as for this PC.</li>
 <li>A PC started over the network first tests all of its memory with 4 patterns, so it appears in the list a little later. PCs with a legacy BIOS show a black screen meanwhile.</li>
@@ -1426,6 +1427,7 @@
 </table></div>
 <p><code>복구와 진단 도구</code> (Rescue tools) lists only the tools chosen when the drive was created. When Secure Boot prevents something from starting, the reason is shown and the menu returns.</p>
 <p>After starting from memory (<code>RAM에 올려서 시작</code>) you can remove the drive. Logs are then not saved to it.</p>
+<p>The menu is shown at 1024×768. After you choose an entry, the resolution changes to one that the monitor and graphics support, up to 1920×1080. If a monitor cuts off the edges, press its <code>AUTO</code> (auto adjust) button. <code>여백</code> (Margin) under <code>화면</code> (Screen) in <code>설정</code> (Settings) is <code>자동</code> (automatic) by default and leaves the edges free only when the resolution is no higher than 1024×768. If the edges are still cut off, set it to <code>조금</code> (small) or <code>넓게</code> (wide).</p>
 <p>While it starts, a progress bar shows what is being done. <code>Esc</code> shows the detailed log.</p>
 <p><img src="../img/boot-splash.png?v=f827af34" width="1024" height="768" alt="Starting" loading=lazy></p>
 <h3 id="82-windows-pe-f16">8.2 Windows PE (F16)</h3>
@@ -1665,7 +1667,7 @@
 </tbody>
 </table></div>
 <h3 id="92-update-and-renew-f20">9.2 Update and renew (F20)</h3>
-<p><img src="../img/usb-made-en.png?v=4b0eb7c5" width="764" height="611" alt="A drive that already has LabClone" loading=lazy></p>
+<p><img src="../img/usb-made-en.png?v=14928f36" width="776" height="618" alt="A drive that already has LabClone" loading=lazy></p>
 <p>If you choose a drive made with LabClone, it is not erased. You choose one of these.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -1816,12 +1818,8 @@
 <td>Result of a deployment: when each PC started, failed, tried again and finished</td>
 </tr>
 <tr>
-<td>PC name</td>
-<td>Details of a PC that failed or stopped during a deployment</td>
-</tr>
-<tr>
-<td><code>server</code></td>
-<td>State of the server when a PC failed</td>
+<td><code>deploy</code> folder</td>
+<td>A folder named <code>date-time-deploy</code>. Holds the detailed log of each PC as <code>PCname_time_number.txt</code> and the state of the server as <code>server.txt</code>. Created when a PC fails or stops, or when you collect the logs</td>
 </tr>
 <tr>
 <td><code>crash</code></td>
