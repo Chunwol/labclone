@@ -18,7 +18,7 @@
 | [X.Org](https://www.x.org) | MIT |
 | [evilwm](https://www.6809.org.uk/evilwm/) | AEWM |
 | [Everything](https://www.voidtools.com) (언어 파일 / language file) | [MIT](licenses/Everything.txt) |
-| [IBM Plex Sans KR](https://github.com/IBM/plex) | [OFL-1.1](licenses/IBMPlexSansKR-OFL.txt) |
+| [Pretendard](https://github.com/orioncactus/pretendard) | [OFL-1.1](licenses/Pretendard-OFL.txt) |
 | [그 밖의 데비안 패키지 / other Debian packages](https://snapshot.debian.org) | 패키지마다 다름 / per package |
 
 [GPL, LGPL 소스 / source code](https://github.com/Chunwol/labclone/releases/latest) (`labclone-*-sources.tar`)
