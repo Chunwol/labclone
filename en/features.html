@@ -36,7 +36,7 @@
 <tbody>
 <tr>
 <td>Product</td>
-<td>LabClone 1.7.0</td>
+<td>LabClone 1.7.1</td>
 </tr>
 <tr>
 <td>Purpose</td>
@@ -52,7 +52,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>This document states what version 1.7.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
+<p>This document states what version 1.7.1 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
 <ul>
 <li><a href="#1-terms-and-parts">1. Terms and parts</a></li>
 <li><a href="#2-feature-list">2. Feature list</a></li>
@@ -351,7 +351,7 @@
 <li>If a PC started from the drive stops with a kernel error, the remaining record is moved to <code>logs</code> and announced the next time it starts from the drive. The PC's firmware must be able to keep that record.</li>
 </ul>
 <h3 id="33-network-and-pc-list-f15">3.3 Network and PC list (F15)</h3>
-<p><img src="../img/settings.png?v=b2f2b56b" width="1280" height="960" alt="Settings" loading=lazy></p>
+<p><img src="../img/settings.png?v=202aef39" width="1280" height="960" alt="Settings" loading=lazy></p>
 <ul>
 <li><code>pc-list.json</code> at the top of the drive is read at startup. Excel and CSV files are opened from the settings screen. See <a href="#101-pc-list">10.1</a>.</li>
 <li>If the list contains this PC's MAC address, its IP address is used. Otherwise the address comes from DHCP. You can choose between looking it up in the list, DHCP and entering it by hand.</li>
@@ -444,7 +444,7 @@
 <h2 id="4-cloning-and-images">4. Cloning and images</h2>
 <h3 id="41-clone-a-disk-f01">4.1 Clone a disk (F01)</h3>
 <p>Copies a whole disk to another disk in the same PC, including the partition layout and boot information. The target can be started right away.</p>
-<p><img src="../img/disk.png?v=d49866e0" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
+<p><img src="../img/disk.png?v=3b2f4d63" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
 <p>Each disk shows its model, size, connection, serial number and partition layout. The dark part of the bar is the space in use.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -499,7 +499,7 @@
 <li>Boot information is written. If PC setup was chosen, it is placed in the Windows on the target.</li>
 </ol>
 <p>The progress screen shows total progress, speed and the time left for the current partition. The result shows the time taken and whether the PC setup was added.</p>
-<p><img src="../img/disk-done.png?v=09a3e829" width="1280" height="960" alt="Clone finished" loading=lazy></p>
+<p><img src="../img/disk-done.png?v=9c876357" width="1280" height="960" alt="Clone finished" loading=lazy></p>
 <p>Exceptions</p>
 <ul>
 <li>If the contents do not fit on the target, the clone cannot start and the required size is shown.</li>
@@ -507,10 +507,10 @@
 <li>When Windows was turned off with Fast Startup or by a power cut, changes still waiting in the disk journal and the registry logs are merged first, and then the PC setup is added. The source is not changed.</li>
 </ul>
 <h3 id="42-clone-a-partition-f02">4.2 Clone a partition (F02)</h3>
-<p><img src="../img/part.png?v=5096f7c3" width="1280" height="960" alt="Clone a partition" loading=lazy></p>
+<p><img src="../img/part.png?v=7b7b05b4" width="1280" height="960" alt="Clone a partition" loading=lazy></p>
 <p>Copies one partition to another. The target partition must already exist and be at least as large as the source. Partitions in use cannot be targets. Partitions are not shrunk and no PC setup is added. The options for checking the source, what to do when done, skipping unreadable areas and copying free space are the same as in F01.</p>
 <h3 id="43-save-an-image-f03">4.3 Save an image (F03)</h3>
-<p><img src="../img/save.png?v=a2073c11" width="1280" height="960" alt="Save an image" loading=lazy></p>
+<p><img src="../img/save.png?v=40df6cd3" width="1280" height="960" alt="Save an image" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -574,7 +574,7 @@
 <li>A protected image is encrypted with gocryptfs. To restore, deploy or check it, open it once with <code>암호 넣기</code> (Enter password). It is locked again when the location is disconnected or the PC is turned off. A forgotten password cannot be recovered.</li>
 </ul>
 <h3 id="44-restore-an-image-f04">4.4 Restore an image (F04)</h3>
-<p><img src="../img/restore.png?v=53c04119" width="1280" height="960" alt="Restore an image" loading=lazy></p>
+<p><img src="../img/restore.png?v=f3fc261b" width="1280" height="960" alt="Restore an image" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -616,7 +616,7 @@
 <li>An image that holds only partitions cannot be restored to a whole disk. Choose a partition.</li>
 </ul>
 <h3 id="45-manage-images-f05">4.5 Manage images (F05)</h3>
-<p><img src="../img/images.png?v=8f1b8433" width="1280" height="960" alt="Manage images" loading=lazy></p>
+<p><img src="../img/images.png?v=fda585a1" width="1280" height="960" alt="Manage images" loading=lazy></p>
 <p>Shows name, date, size and the disks and partitions inside. <code>검사</code> (Check) reads every partition file to see whether it can be restored. <code>지우기</code> (Delete) asks once more and also removes the files that were unpacked to deploy that image.</p>
 <h3 id="46-fit-a-smaller-disk-f06">4.6 Fit a smaller disk (F06)</h3>
 <p>Unused space is trimmed when the target is smaller than the source. There is no switch for it. It applies whenever the target is smaller.</p>
@@ -689,7 +689,7 @@
 <h2 id="5-network-deployment">5. Network deployment</h2>
 <h3 id="51-deploy-to-many-pcs-f07">5.1 Deploy to many PCs (F07)</h3>
 <p>A PC started from the drive becomes the server and sends the same contents to many PCs started from the network.</p>
-<p><img src="../img/deploy.png?v=c18e686b" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
+<p><img src="../img/deploy.png?v=5e68eb68" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -750,7 +750,7 @@
 <li><strong>Send.</strong> The checked PCs receive the contents. <code>전체 선택</code> (Select all) checks every PC and <code>전체 해제</code> (Clear all) clears them. Click a tile to check that PC, and Shift+click to change every PC from the last one you clicked. Before sending, the <a href="#58-transfer-test-f22">transfer test</a> shows whether the network lets the data through.</li>
 <li><strong>Set up and finish.</strong> Each PC applies the setup to its Windows and restarts or shuts down. <code>배포 끝내기</code> (End deployment) closes the server.</li>
 </ol>
-<p><img src="../img/deploy-run.png?v=3ff3a4ad" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
+<p><img src="../img/deploy-run.png?v=80f590d6" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
 <p>While sending, the panel on the left shows overall progress, time left, the number of PCs in each state, data sent and total speed. Press a number to see only the PCs in that state. The time left follows the PC expected to finish last.</p>
 <p>There are two views, switched with the icons at the top right. <code>한눈에 보기</code> (At a glance, the default) draws each PC as one tile, sorted by name. The size of the tiles follows the number of PCs, and 40 PCs fit on a 1024×768 screen without scrolling. A tile shows the PC name and the progress. Press it for the IP address, disk, temperature, reason of a failure and log. While you are choosing PCs, pressing a tile selects it, so press its three dots instead. <code>표로 보기</code> (Table) lists IP address, disk, temperature and state side by side, with PCs that have a problem at the top.</p>
 <div class="wide" tabindex="0"><table>
@@ -800,7 +800,7 @@
 </tbody>
 </table></div>
 <p>The screen of a receiving PC</p>
-<p><img src="../img/pxe.png?v=7b93d1ea" width="1024" height="768" alt="Screen of a receiving PC" loading=lazy></p>
+<p><img src="../img/pxe.png?v=08e6c326" width="1024" height="768" alt="Screen of a receiving PC" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -900,7 +900,7 @@
 </table></div>
 <p>When a PC fails, the output of the official command, kernel messages, disk health (SMART), network speed and errors, temperature and hardware details are sent to the server and saved in <code>logs</code>, in one folder per deployment. The state of the server at that time is saved too. Logs of PCs that did not fail are available as well: press the tile of a PC and then <code>기록 받기</code> (Get the log) to see its log. <code>기록 모으기</code> (Collect logs) under <code>작업 기록</code> (Log) fetches them from every connected PC and saves them on the drive. The result file is rewritten whenever a PC changes state, so it survives if the server loses power.</p>
 <h3 id="53-pcs-with-different-disk-sizes">5.3 PCs with different disk sizes</h3>
-<p><img src="../img/deploy-small.png?v=4bc6b914" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
+<p><img src="../img/deploy-small.png?v=0899a50a" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -925,7 +925,7 @@
 </table></div>
 <p>You cannot prepare again while a PC is receiving.</p>
 <h3 id="54-deploy-an-image-f08">5.4 Deploy an image (F08)</h3>
-<p><img src="../img/deploy-image.png?v=24a22ed2" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
+<p><img src="../img/deploy-image.png?v=1dbf15dc" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
 <p>Deploys an image that holds one whole disk.</p>
 <ol>
 <li>A file as large as the original disk is created in the <code>labclone-disk</code> folder at the image location and the image is unpacked into it. Unused areas take up no space. 1.05 times the used space must be free.</li>
@@ -935,10 +935,10 @@
 <p>Multicast and broadcast send the image as it is, without unpacking it.</p>
 <p>If the location does not support such files (FAT32, exFAT, some shares), there is not enough space, or the image cannot be shrunk, each partition is unpacked separately instead. It is much slower and cannot send to disks smaller than the original.</p>
 <h3 id="55-receive-a-deployment-f09">5.5 Receive a deployment (F09)</h3>
-<p><img src="../img/receive.png?v=0e4dafcd" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
+<p><img src="../img/receive.png?v=ebbdf896" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
 <p>Adds a PC that cannot start from the network to the list in F07 by starting it from a USB drive. Servers on the same network are found automatically; otherwise enter the IP address. After that, the server controls starting and trying again.</p>
 <h3 id="56-clone-directly-to-another-pc-f10">5.6 Clone directly to another PC (F10)</h3>
-<p><img src="../img/remote-send.png?v=5688a540" width="1280" height="960" alt="Clone directly" loading=lazy></p>
+<p><img src="../img/remote-send.png?v=80f2f28e" width="1280" height="960" alt="Clone directly" loading=lazy></p>
 <p>Start both PCs from a drive and copy one disk over the network. Wait until the sending side says <code>준비됐습니다</code> (Ready), then enter its IP address on the receiving side and start. The receiving disk must be at least as large as the source. No PC setup is added.</p>
 <h3 id="57-transfer-methods">5.7 Transfer methods</h3>
 <div class="wide" tabindex="0"><table>
@@ -993,7 +993,7 @@
 </ul>
 <h3 id="58-transfer-test-f22">5.8 Transfer test (F22)</h3>
 <p>Exchanges data with the connected PCs before a deployment to find what the network blocks. Disks are neither read nor written. It takes about 20 seconds for two PCs and a few seconds more for each further PC.</p>
-<p><img src="../img/deploy-test.png?v=c3a4f111" width="1280" height="960" alt="Transfer test" loading=lazy></p>
+<p><img src="../img/deploy-test.png?v=e1509291" width="1280" height="960" alt="Transfer test" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1167,7 +1167,7 @@
 <p>If power is lost, it continues at the next start. Steps 1 to 6 are given up after six starts, step 9 after 30 days, and the reason is logged. Windows starts normally even if a step fails.</p>
 <h3 id="67-apply-pc-settings-only-f26">6.7 Apply PC settings only (F26)</h3>
 <p>Writes only the name and IP address into a Windows that is already on this PC, without cloning. Use it for a PC whose copy finished but whose settings were not applied. Start that PC from the drive. No files are deleted.</p>
-<p><img src="../img/pcset.png?v=fac223d6" width="1280" height="960" alt="Apply PC settings only" loading=lazy></p>
+<p><img src="../img/pcset.png?v=a32c2fcc" width="1280" height="960" alt="Apply PC settings only" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1220,7 +1220,7 @@
 <h2 id="7-pc-check">7. PC check</h2>
 <p>F14. Tests the parts of a PC one after another and reports <code>정상</code> (good), <code>주의</code> (caution), <code>고장 의심</code> (suspected fault) or <code>검사 못 함</code> (could not test) for each part. It can check this PC only, or many PCs started over the network at once from the server. Nothing is written to the disks.</p>
 <h3 id="71-checking-this-pc">7.1 Checking this PC</h3>
-<p><img src="../img/check-form.png?v=06710620" width="1280" height="960" alt="Check settings" loading=lazy></p>
+<p><img src="../img/check-form.png?v=1e77fb96" width="1280" height="960" alt="Check settings" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1303,7 +1303,7 @@
 <li>Repeat does not stop when a problem appears. It records the round in which it appeared. Run it overnight to find a fault that shows only now and then.</li>
 <li>After the check, <code>직접 확인</code> (check by hand) covers the screen (colours and dead pixels), keyboard, mouse, sound and USB ports. The answers go into the report.</li>
 </ul>
-<p><img src="../img/check-done.png?v=0a14761d" width="1280" height="960" alt="Check results" loading=lazy></p>
+<p><img src="../img/check-done.png?v=e504cc7c" width="1280" height="960" alt="Check results" loading=lazy></p>
 <h3 id="72-methods-and-how-results-are-judged">7.2 Methods and how results are judged</h3>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -1384,7 +1384,7 @@
 </ul>
 <h3 id="73-checking-many-pcs">7.3 Checking many PCs</h3>
 <p>Change <code>검사할 PC</code> (PC to check) to <code>랜으로 켠 여러 PC</code> (PCs started over the network). This PC becomes the server and PCs started over the network appear in a list. The network settings are the same as in <a href="#51-deploy-to-many-pcs-f07">5.1</a>. It cannot run at the same time as a deployment.</p>
-<p><img src="../img/check-fleet.png?v=6072a3d4" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
+<p><img src="../img/check-fleet.png?v=19984f44" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
 <ul>
 <li>Check one PC, several, or all of them with <code>전체 선택</code>. Parts, time and repeat are the same as for this PC.</li>
 <li>A PC started over the network first tests all of its memory with 4 patterns, so it appears in the list a little later. PCs with a legacy BIOS show a black screen meanwhile.</li>
@@ -1431,7 +1431,7 @@
 </ul>
 <h2 id="8-boot-menu-and-rescue-tools">8. Boot menu and rescue tools</h2>
 <h3 id="81-boot-menu">8.1 Boot menu</h3>
-<p><img src="../img/boot-menu.png?v=d15c54a5" width="1024" height="768" alt="Boot menu" loading=lazy></p>
+<p><img src="../img/boot-menu.png?v=8058062f" width="1024" height="768" alt="Boot menu" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1506,9 +1506,9 @@
 </table></div>
 <p><code>복구와 진단 도구</code> (Rescue tools) lists only the tools chosen when the drive was created. When Secure Boot prevents something from starting, the reason is shown and the menu returns.</p>
 <p>After starting from memory (<code>RAM에 올려서 시작</code>) you can remove the drive. Logs are then not saved to it.</p>
-<p>The menu is shown at 1024×768. After you choose an entry, the resolution changes to one that the monitor and graphics support, up to 1920×1080. If a monitor cuts off the edges, press its <code>AUTO</code> (auto adjust) button. <code>여백</code> (Margin) under <code>화면</code> (Screen) in <code>설정</code> (Settings) is <code>자동</code> (automatic) by default and leaves the edges free only when the resolution is no higher than 1024×768. If the edges are still cut off, set it to <code>조금</code> (small) or <code>넓게</code> (wide).</p>
+<p>The menu is shown at 1024×768. After you choose an entry, the resolution changes to one that the monitor and graphics support, up to 1920×1080. If a monitor cuts off the edges, press its <code>AUTO</code> (auto adjust) button. <code>여백</code> (Margin) under <code>화면</code> (Screen) in <code>설정</code> (Settings) is <code>자동</code> (automatic) by default and keeps a small margin at every resolution, and a larger one when the width is 1024 or less. If the edges are still cut off, set it to <code>넓게</code> (wide). Text and buttons grow and shrink with the screen from 640×480 to 3840×2160, and wide screens show long option lists in two columns.</p>
 <p>While it starts, a progress bar shows what is being done. <code>Esc</code> shows the detailed log.</p>
-<p><img src="../img/boot-splash.png?v=fcfce47e" width="1024" height="768" alt="Starting" loading=lazy></p>
+<p><img src="../img/boot-splash.png?v=134afefe" width="1024" height="768" alt="Starting" loading=lazy></p>
 <h3 id="82-windows-pe-f16">8.2 Windows PE (F16)</h3>
 <p><img src="../img/pe.png?v=8cda05fa" width="1024" height="768" alt="Windows PE" loading=lazy></p>
 <p>Hiren's BootCD PE 2.0.2 (based on Windows 11) is included with its tools for repair, backup, partitions, passwords, virus scanning and hardware tests. It is converted to Korean.</p>
@@ -1599,7 +1599,7 @@
 <h2 id="9-creating-and-renewing-the-drive">9. Creating and renewing the drive</h2>
 <p><code>LabClone-USB.exe</code> runs on Windows 10 and 11 with administrator rights. Nothing needs to be installed. It is in Korean on Korean Windows and in English otherwise.</p>
 <h3 id="91-create-the-drive-f19">9.1 Create the drive (F19)</h3>
-<p><img src="../img/usb-work-en.png?v=4b0d3876" width="774" height="618" alt="Creating the drive" loading=lazy></p>
+<p><img src="../img/usb-work-en.png?v=09006aaf" width="774" height="618" alt="Creating the drive" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -2151,7 +2151,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.7.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.7.1-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>
