@@ -612,7 +612,7 @@
 </tbody>
 </table></div>
 <ul>
-<li>If the target is smaller than the original disk, the image is unpacked at its location and trimmed with <a href="#46-fit-a-smaller-disk-f06">F06</a>.</li>
+<li>If the target is smaller than the original disk, it is trimmed with <a href="#46-fit-a-smaller-disk-f06">F06</a>. The image is not unpacked at its location first, so no free space is needed there.</li>
 <li>An image that holds only partitions cannot be restored to a whole disk. Choose a partition.</li>
 </ul>
 <h3 id="45-manage-images-f05">4.5 Manage images (F05)</h3>
@@ -620,6 +620,28 @@
 <p>Shows name, date, size and the disks and partitions inside. <code>Check</code> reads every partition file to see whether it can be restored. <code>Delete</code> asks once more and also removes the files that were unpacked to deploy that image.</p>
 <h3 id="46-fit-a-smaller-disk-f06">4.6 Fit a smaller disk (F06)</h3>
 <p>Unused space is trimmed when the target is smaller than the source. There is no switch for it. It applies whenever the target is smaller.</p>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>A virtual disk of the same size as the source is created and the source is restored to it as it is. What is written to the virtual disk is stored at its final place on the target from the start. Data in the part that will be cut off is stored in free space of the part that stays</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The file systems are shrunk on the virtual disk. The data is already where it belongs, so it is not copied again and only the location records change</td>
+</tr>
+<tr>
+<td>3</td>
+<td>The smaller partition table and the boot code are written to the target, and the shrunk file systems are checked from start to end</td>
+</tr>
+</tbody>
+</table></div>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -646,7 +668,7 @@
 </tr>
 <tr>
 <td>Source</td>
-<td>Not changed. Shrinking happens on the target disk when cloning and in the server's memory when deploying</td>
+<td>Not changed. In a deployment each receiving PC shrinks its own copy, so the server sends the source as it is</td>
 </tr>
 </tbody>
 </table></div>
@@ -916,7 +938,7 @@
 </tr>
 <tr>
 <td>Smaller, but the contents fit</td>
-<td>Press <code>Prepare again for smaller disks</code>. The smallest connected disk sets the size. The PCs need not be restarted</td>
+<td>That PC <a href="#46-fit-a-smaller-disk-f06">shrinks</a> what it receives to fit its own disk</td>
 </tr>
 <tr>
 <td>Smaller than the contents</td>
@@ -924,7 +946,11 @@
 </tr>
 </tbody>
 </table></div>
-<p>You cannot prepare again while a PC is receiving.</p>
+<ul>
+<li>PCs with different disk sizes receive in one deployment. Nothing has to be prepared again and no PC has to be restarted.</li>
+<li>PCs that will shrink what they receive are listed in the confirmation when you start.</li>
+<li>PCs with a smaller disk have to be started from a 1.9.0 or newer USB drive, or over the network. A PC started from an older drive says so.</li>
+</ul>
 <h3 id="54-deploy-an-image-f08">5.4 Deploy an image (F08)</h3>
 <p><img src="../img/deploy-image-en.png?v=cc79a916" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
 <p>Deploys an image that holds one whole disk.</p>
@@ -934,7 +960,7 @@
 <li>The unpacked file is kept for the next deployment or restore and is deleted together with the image. A file whose unpacking was interrupted is deleted and unpacked again.</li>
 </ol>
 <p>Multicast and broadcast send the image as it is, without unpacking it.</p>
-<p>If the location does not support such files (FAT32, exFAT, some shares), there is not enough space, or the image cannot be shrunk, each partition is unpacked separately instead. It is much slower and cannot send to disks smaller than the original.</p>
+<p>If the location does not support such files (FAT32, exFAT, some shares), there is not enough space, or the image cannot be shrunk, each partition is unpacked separately instead. Preparing can take longer. Disks smaller than the original still work, except for images that cannot be shrunk.</p>
 <h3 id="55-receive-a-deployment-f09">5.5 Receive a deployment (F09)</h3>
 <p><img src="../img/receive-en.png?v=ba3ffb47" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
 <p>Adds a PC that cannot start from the network to the list in F07 by starting it from a USB drive. Servers on the same network are found automatically; otherwise enter the IP address. After that, the server controls starting and trying again.</p>
@@ -1121,7 +1147,7 @@
 <h3 id="63-new-sid-f13">6.3 New SID (F13)</h3>
 <p>Creates a new SID with Sysprep. It is on by default, and the first start takes a few minutes longer. Turn it off when you only replace the disk of a PC or restore an image to the same PC, because no new SID is needed then. Automatic sign-in and language settings are put back afterwards. If Sysprep fails, the SID of the source is kept and the next step follows.</p>
 <h3 id="64-drivers-f23">6.4 Drivers (F23)</h3>
-<p>Prepares the cloned Windows for a PC of another model or with another kind of disk connection, such as SATA to NVMe or AHCI to Intel VMD. Off by default.</p>
+<p>Prepares the cloned Windows for a PC of another model or with another kind of disk connection, such as SATA to NVMe or AHCI to Intel VMD. Off by default. Every PC gets the same drivers, and Windows chooses among them once it is running.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1136,11 +1162,11 @@
 </tr>
 <tr>
 <td>Right after copying</td>
-<td>The saved drivers are put into the new Windows. All storage drivers that come with Windows are set to load at startup. If Windows has none for the storage controller of this PC, one is taken from the driver pack on the drive</td>
+<td>The saved drivers and the driver pack on the drive are put into the new Windows. All storage drivers that come with Windows are set to load at startup, and those it lacks (Intel VMD and RST, AMD RAID and others) are registered so that they can be used at startup too</td>
 </tr>
 <tr>
 <td>At the first start</td>
-<td>The saved drivers and those picked from the drive for the hardware of this PC are installed. If a device then reports an error, that driver is removed so that Windows uses the next best match</td>
+<td>The saved drivers are installed. From the pack, only the drivers that Windows picks as better than the current ones are installed, device by device. This is what <code>Update driver</code> in Device Manager does. If a device then reports an error, that driver is removed so that Windows uses the next best match. The drivers registered for startup are removed once the real ones are installed</td>
 </tr>
 <tr>
 <td>Once online</td>
@@ -1155,9 +1181,10 @@
 <li>Drivers are compared by date, as Windows does. Only drivers that support the hardware ID and this version of Windows are downloaded. Storage controllers that work, and chipset or USB devices that work with the drivers in Windows, are left alone.</li>
 <li>If a new driver causes an error, it is removed and the previous one is used again. A driver is not tried again after the PC has gone down twice while installing it.</li>
 <li>In a deployment the list shows how many drivers were saved for each PC. The deployment cannot start until this is done.</li>
-<li>The driver pack on the drive covers storage (Intel VMD and RST, AMD RAID and others) and wired network cards (Intel, Realtek, Broadcom). In a deployment each PC is sent only what it needs.</li>
+<li>The driver pack on the drive covers storage (Intel VMD and RST, AMD RAID and others) and wired network cards (Intel, Realtek, Broadcom). In a deployment every PC is sent the same files, about 28 MB.</li>
+<li>The driver of a storage controller that works is not replaced, even if the pack has a newer one.</li>
 <li>Devices that are not in the catalog either are listed by hardware ID in <code>C:\Windows\Logs\labclone.log</code>.</li>
-<li>If no storage driver matches, this is shown when copying is done.</li>
+<li>If the disk of a PC is connected through RAID or VMD and its storage driver could not be saved, a note is shown when copying is done: change the mode to AHCI in the BIOS if a blue screen appears.</li>
 </ul>
 <h3 id="65-checking-windows-files-f24">6.5 Checking Windows files (F24)</h3>
 <p>Finds and repairs damaged files in the cloned Windows, even on PCs where Windows Update is blocked. On by default. It takes 10 to 20 minutes, and the PC can be used meanwhile.</p>
@@ -1197,7 +1224,7 @@
 <h3 id="66-order-at-the-first-start">6.6 Order at the first start</h3>
 <ol>
 <li>The script runs before the sign-in screen, schedules itself and restarts.</li>
-<li>If F23 was chosen, the drivers are installed.</li>
+<li>If F23 was chosen, the drivers are installed. If one of them needs it, such as a storage driver, the PC restarts.</li>
 <li>If F13 was chosen, Sysprep runs and the PC restarts.</li>
 <li>The IP address and name are set and the PC restarts. From here on a <a href="manual.html#checking-a-cloned-pc">progress window</a> is shown to whoever is signed in.</li>
 <li><a href="#105-your-own-files"><code>firstboot-extra.ps1</code></a> runs if present.</li>
@@ -2017,8 +2044,12 @@
 </thead>
 <tbody>
 <tr>
-<td>The disk is smaller than the source</td>
-<td>Press <code>Prepare again for smaller disks</code></td>
+<td>The disk is smaller than the source. Start this PC over the network or from a new LabClone drive to receive it</td>
+<td>Restart that PC over the network or from a USB drive that has been updated</td>
+</tr>
+<tr>
+<td>The disk is smaller than the contents of the source</td>
+<td>Use a larger disk or delete files you do not need on the source</td>
 </tr>
 <tr>
 <td>Could not get the deployment from the sending PC</td>
@@ -2168,7 +2199,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.9.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>

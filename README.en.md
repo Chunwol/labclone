@@ -6,7 +6,7 @@ LabClone is a USB drive that clones, deploys and repairs classroom PCs. Start th
 
 This repository holds the website, the documents and the release files. LabClone's own source code is not public. The source code of the GPL and LGPL programs it ships with is in the [release](https://github.com/Chunwol/labclone/releases/latest).
 
-From version 1.9.0 you choose Korean or English when you create the drive. The boot menu, the screens on the drive and on the receiving PCs, the window on cloned PCs, Windows PE and Windows 11 setup all use that language. **1.9.0 is not released yet.**
+From version 1.9.0 you choose Korean or English when you create the drive. The boot menu, the screens on the drive and on the receiving PCs, the window on cloned PCs, Windows PE and Windows 11 setup all use that language.
 
 ![Deploying to many PCs](img/deploy-run-en.png)
 
