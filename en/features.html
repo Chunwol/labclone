@@ -36,7 +36,7 @@
 <tbody>
 <tr>
 <td>Product</td>
-<td>LabClone 1.8.0</td>
+<td>LabClone 1.8.1</td>
 </tr>
 <tr>
 <td>Purpose</td>
@@ -52,7 +52,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>This document states what version 1.8.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
+<p>This document states what version 1.8.1 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
 <ul>
 <li><a href="#1-terms-and-parts">1. Terms and parts</a></li>
 <li><a href="#2-feature-list">2. Feature list</a></li>
@@ -752,7 +752,7 @@
 </ol>
 <p><img src="../img/deploy-run.png?v=5629f467" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
 <p>While sending, the panel on the left shows overall progress, time left, data sent, total speed and the temperature of this PC. The number of PCs in each state is above the list. Press a number to see only those PCs. The time left follows the PC expected to finish last.</p>
-<p>Up to twelve PCs are shown as a list. With more, the icons at the top right switch between two views. <code>한눈에 보기</code> (At a glance, the default) draws each PC as one tile, sorted by name. The size of the tiles follows the number of PCs, and 40 PCs fit on a 1024×768 screen without scrolling. A tile shows the PC name, progress, speed and temperature, or only the name and progress when space is short. <code>표로 보기</code> (Table) lists time left, data received, speed, disk and temperature side by side, with PCs that have a problem at the top. In both, click a PC for its IP address, disk, temperature, reason of a failure and log.</p>
+<p>Up to twelve PCs are shown as a list. With more, the icons at the top right switch between two views. <code>한눈에 보기</code> (At a glance, the default) draws each PC as one tile, sorted by name. The size of the tiles follows the number of PCs, and 40 PCs fit on a 1024×768 screen without scrolling. A tile shows the PC name, progress, speed and temperature, or only the name and progress when space is short. <code>표로 보기</code> (Table) lists time left, data received, speed, disk and temperature side by side, with PCs that have a problem at the top. In both, click a PC and the left panel switches to its progress, disk, temperature and reason of a failure, with a button for its log. The PC list stays in view.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1054,7 +1054,7 @@
 </tr>
 <tr>
 <td><code>직접 넣기</code> (type in)</td>
-<td>Values that count up from the first PC name and the first IP address. The subnet mask, gateway, DNS 1 and DNS 2 are the same for every PC</td>
+<td>Values that count up from the first PC name and the first IP address. The subnet mask, gateway, DNS 1 and DNS 2 are the same for every PC you have not edited</td>
 </tr>
 <tr>
 <td><code>원본대로</code> (as the source)</td>
@@ -1062,11 +1062,18 @@
 </tr>
 </tbody>
 </table></div>
+<p>With any of the four, click a PC to give only that one its own name, IP address, subnet mask, gateway, DNS 1 and DNS 2.</p>
+<ul>
+<li>The fields start with the values it is about to get. For a PC on DHCP, or one whose values could not be read, the subnet mask, gateway and DNS that most PCs in the classroom use are filled in.</li>
+<li>An empty IP address means DHCP, and the other fields are turned off.</li>
+<li>The deployment does not start if an edited name or IP address clashes with another connected PC. The name of a PC that is on the list but not turned on can be used, so that a new PC can take over from a broken one.</li>
+<li>It applies to this deployment only and does not change the PC list file. After the deployment has started, PCs that have not begun receiving can still be edited.</li>
+</ul>
 <p><code>직접 넣기</code> works like this.</p>
 <ul>
 <li>With two or more PCs, the first PC name must end in a number. The number of digits is kept, so <code>LAB1-09</code> is followed by <code>LAB1-10</code>. If the first IP address is left blank, every PC uses DHCP.</li>
 <li>Numbers follow <code>켠 순서</code> (the order in which PCs connect to the server) or <code>자리에서 누른 순서</code> (the order in which <code>Enter</code> is pressed on the PCs). A PC that is turned off meanwhile keeps its number, so the others do not shift.</li>
-<li>Click a PC to change only that one. With <code>다음 PC부터 이 번호에 이어서 붙이기</code> the following PCs count on from its number.</li>
+<li>When you edit one PC with <code>다음 PC부터 이 번호에 이어서 붙이기</code> turned on, the following PCs count on from its number.</li>
 <li>If names or IP addresses clash, the gateway is outside the range, or a PC has no number yet, the reason is shown and the deployment does not start.</li>
 <li>The name and IP address of each finished PC are written to <code>pc-list-saved.json</code>.</li>
 </ul>
@@ -2187,7 +2194,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.8.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.8.1-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>

@@ -235,7 +235,9 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li><code>켠 순서</code>는 서버에 연결된 순서다. 받는 PC에서 할 일은 없지만, 여러 대를 한꺼번에 켜면 순서가 섞일 수 있다.</li>
 <li><code>자리에서 누른 순서</code>는 받는 PC 앞에서 <code>Enter</code>를 누른 순서다. 자리와 번호를 맞출 때 쓴다.</li>
 </ul>
-<p>한 대만 다르게 하려면 그 PC를 누르고 이름과 IP를 고친 뒤 <code>적용</code>을 누른다. <code>다음 PC부터 이 번호에 이어서 붙이기</code>를 켜면 뒤의 번호도 따라 바뀐다. 이름이나 IP가 겹치면 붉게 표시되고, 고칠 때까지 시작할 수 없다. 직접 넣은 값은 USB의 <code>pc-list-saved.json</code>에 저장되어 다음에 PC 목록으로 쓸 수 있다.</p>
+<p>어떤 것을 골랐든 한 대만 다르게 할 수 있다. 오른쪽에서 그 PC를 누르면 왼쪽 판에 이름, IP, 서브넷 마스크, 게이트웨이, DNS가 나온다. 고치고 <code>적용</code>을 누르면 그 PC만 바뀌고, X를 누르면 고치지 않고 닫는다. 고친 PC를 다시 눌러 <code>되돌리기</code>를 누르면 원래 넣으려던 값으로 돌아간다. 새로 들여놓은 PC처럼 PC 목록에 없는 PC의 이름과 IP를 정할 때 쓴다. 이번 배포에만 쓰고 <code>pc-list.json</code>은 바꾸지 않는다.</p>
+<p><img src="img/deploy-one.png?v=96b48143" width="1280" height="960" alt="한 대만 고치기" loading=lazy></p>
+<p><code>직접 넣기</code>에서 한 대를 고칠 때 <code>다음 PC부터 이 번호에 이어서 붙이기</code>를 켜면 뒤의 번호도 따라 바뀐다. 고친 이름이나 IP가 다른 PC와 겹치면 붉게 표시되고, 고칠 때까지 시작할 수 없다. 직접 넣은 값은 USB의 <code>pc-list-saved.json</code>에 저장되어 다음에 PC 목록으로 쓸 수 있다.</p>
 <h3 id="5-배포-시작">5. 배포 시작</h3>
 <p>처음 배포하는 강의실이면 먼저 <code>전송 시험</code>을 누른다. PC마다 받는 속도와 막힌 것이 나오고, 디스크는 건드리지 않는다. 문제가 있으면 할 일이 함께 나온다.</p>
 <p><img src="img/deploy-test.png?v=5b5c0208" width="1280" height="960" alt="전송 시험" loading=lazy></p>
@@ -245,7 +247,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p><img src="img/deploy-ready.png?v=92811530" width="1280" height="960" alt="배포할 PC" loading=lazy></p>
 <p><img src="img/deploy-run.png?v=5629f467" width="1280" height="960" alt="배포 진행" loading=lazy></p>
 <p>PC가 많으면 한 대가 칸 하나로, 열두 대까지는 목록으로 나온다. 늘 이름순이라 자리가 바뀌지 않는다.</p>
-<p>보내는 동안 왼쪽 파란 판에 전체 진행률과 남은 시간, 보낸 양과 속도가 나온다. 오른쪽에는 PC마다 진행률, 속도, 온도가 나온다. 막대는 받는 동안 파랑, 끝나면 초록이고, 실패한 PC는 빨강, 연결이 끊긴 PC는 노랑으로 표시된다. 위쪽의 <code>받는 중</code>, <code>대기</code>, <code>완료</code>, <code>문제</code>를 누르면 그 PC만 보인다. PC를 누르면 IP, 디스크, 온도, 기록이 나온다. 받은 양과 남은 시간까지 나란히 보려면 오른쪽 위의 표 아이콘을 누른다.</p>
+<p>보내는 동안 왼쪽 파란 판에 전체 진행률과 남은 시간, 보낸 양과 속도가 나온다. 오른쪽에는 PC마다 진행률, 속도, 온도가 나온다. 막대는 받는 동안 파랑, 끝나면 초록이고, 실패한 PC는 빨강, 연결이 끊긴 PC는 노랑으로 표시된다. 위쪽의 <code>받는 중</code>, <code>대기</code>, <code>완료</code>, <code>문제</code>를 누르면 그 PC만 보인다. PC를 누르면 왼쪽 판이 그 PC의 진행률, 디스크, 온도로 바뀌고, X를 누르면 전체 진행률로 돌아온다. 받은 양과 남은 시간까지 나란히 보려면 오른쪽 위의 표 아이콘을 누른다.</p>
 <p><img src="img/deploy-table.png?v=3498dd72" width="1280" height="960" alt="표로 보기" loading=lazy></p>
 <p>여름에 여러 대를 돌리면 SSD가 뜨거워진다. 한계 온도에 가까워진 PC는 스스로 쉬어 가며 복사하고 진행률이 갈색으로 바뀐다. 멈춘 것이 아니니 그대로 둔다. 창문을 열거나 본체 옆을 비워 주면 다시 빨라진다.</p>
 <p>다 받은 PC는 알아서 다시 켜진다. 모두 <code>완료</code>가 되면 <code>배포 끝내기</code>를 누르고 원본 PC를 끈다.</p>
@@ -716,7 +718,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.8.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.8.1-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>
