@@ -235,7 +235,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Start it from the drive and choose <code>여러 PC에 배포</code> (Deploy to many PCs).</li>
 <li>Choose the source under <code>디스크</code> (Disk). If it says the disk is locked with BitLocker, <a href="#when-the-source-uses-bitlocker">unlock it first</a>.</li>
 </ol>
-<p><img src="../img/deploy.png?v=3cac656b" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
+<p><img src="../img/deploy.png?v=899839ff" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
 <ol start="4">
 <li>Leave <code>IP 주소 할당</code> (who assigns IP addresses) on <code>자동</code> (Automatic). If something on the network hands out addresses, it is used. If not, as in schools with fixed IP addresses, this PC hands them out. Only PCs starting from the network get one, from a separate range, so the addresses of other PCs are not disturbed.</li>
 <li>Press <code>배포 준비</code> (Prepare). Reading the source takes a few minutes, but you do not have to wait for it. Go on to the next step when the screen asks you to start the receiving PCs from the network (<code>받을 PC를 랜(PXE)으로 켜십시오</code>).</li>
@@ -287,7 +287,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p>To change a single PC, click it, edit the name and IP address and press <code>적용</code> (Apply). With <code>다음 PC부터 이 번호에 이어서 붙이기</code> (Continue from this number) the following PCs count on from it. PCs with the same name or IP address turn red, and you cannot start until they differ. Typed values are kept in <code>pc-list-saved.json</code> on the drive, which can be used as a PC list next time.</p>
 <h3 id="5-start">5. Start</h3>
 <p>In a room where you have not deployed before, press <code>전송 시험</code> (Transfer test) first. It shows the speed of each PC and what is blocked, without touching the disks. If there is a problem, it also says what to do.</p>
-<p><img src="../img/deploy-test.png?v=274fec2e" width="1280" height="960" alt="Transfer test" loading=lazy></p>
+<p><img src="../img/deploy-test.png?v=5b5c0208" width="1280" height="960" alt="Transfer test" loading=lazy></p>
 <p>When all PCs are listed, press <code>N대에 배포 시작</code> (Start on N PCs). <strong>Every connected PC is erased and receives the clone, including PCs that are not on the PC list.</strong> Turn off the PCs that should not receive it before you start. The confirmation names the PCs that are not on the list and the disks to be erased. Check them and press <code>지우고 배포</code> (Erase and deploy). The PCs in the pictures are examples.</p>
 <p><img src="../img/deploy-confirm.png?v=4a9dad48" width="1280" height="960" alt="Check before erasing" loading=lazy></p>
 <p><code>이름, IP 확인</code> (Check name and IP) means that the old values of that PC could not be read. Leave it as it is or use <code>직접 넣기</code>.</p>
