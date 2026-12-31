@@ -80,7 +80,7 @@
 <p>Do this when a new version comes out, when you want to check the files on the drive, or to change the name shown on the screen. Plug the drive into a Windows PC and run <code>LabClone-USB.exe</code>. After you choose the drive, it asks what to do. If you choose several, they are done one after another.</p>
 <p><img src="../img/usb-made-en.png?v=80e9529c" width="1280" height="880" alt="A drive that already has LabClone" loading=lazy></p>
 <ul>
-<li><code>Update and renew</code> appears only when there is a new version. It rewrites only what changed.</li>
+<li><code>Update and renew</code> appears when there is a new version, or when you chose a language other than the drive's at the start. It rewrites only what changed and switches the drive to the chosen language.</li>
 <li><code>Renew only</code> keeps the files and replaces only the licence with the one you chose at the start.</li>
 <li><code>Erase and start over</code> is for changing the tools.</li>
 </ul>
@@ -197,7 +197,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p><img src="../img/receive-en.png?v=ba3ffb47" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
 <h3 id="3-if-some-pcs-have-several-disks-or-a-smaller-disk">3. If some PCs have several disks or a smaller disk</h3>
 <p>On a PC with several disks, the disk that had Windows is chosen first. To use another one, click that PC and change <code>Receiving disk</code>. If other PCs have the same set of disks, LabClone asks whether to change them too. Disks that are not chosen are not erased. When you start, up to six PCs with several disks are listed again with the disk to be erased, so check them.</p>
-<p>PCs whose disk is too small turn red and say <code>The disk is smaller than the source.</code> Wait until all PCs are connected, then press <code>Prepare again for smaller disks</code>. The source is prepared to fit the smallest disk, and on PCs with larger disks Windows grows back to fill the space. Leave the receiving PCs on while you wait.</p>
+<p>A disk smaller than the source works as long as the contents fit. That PC trims free space while it receives, so PCs with different disk sizes can receive in one deployment. The confirmation lists the PCs that will do so. PCs whose disk is too small for the contents turn red and say <code>The disk is smaller than the contents of the source</code>.</p>
 <p><img src="../img/deploy-small-en.png?v=f19d7358" width="1280" height="960" alt="A smaller disk" loading=lazy></p>
 <h3 id="4-set-names-and-ip-addresses">4. Set names and IP addresses</h3>
 <p>While the PCs are starting, choose in the panel on the left which names and IP addresses the new Windows gets.</p>
@@ -275,12 +275,12 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p><img src="../img/save-en.png?v=20aa05e2" width="1280" height="960" alt="Save as an image" loading=lazy></p>
 <p>Normally only the part that Windows uses is saved. If the unused areas must be kept as they are, for example on a disk you want to recover deleted files from, turn on <code>Save free space too</code> in the options. The whole disk is read, so it takes longer and the image is larger. <code>Clone a disk</code> and <code>Clone a partition</code> have the same choice (<code>Copy free space too</code>). A deployment to many PCs always sends only the used part.</p>
 <h3 id="restore-to-one-pc">Restore to one PC</h3>
-<p>In <code>Restore from an image</code>, connect the same location and choose the image and the target disk. You can also restore a single partition. The target may be smaller than the original disk if the contents fit. In that case the image is unpacked at its location first, so it takes longer.</p>
+<p>In <code>Restore from an image</code>, connect the same location and choose the image and the target disk. You can also restore a single partition. The target may be smaller than the original disk if the contents fit.</p>
 <p><img src="../img/restore-en.png?v=0ce34584" width="1280" height="960" alt="Restore from an image" loading=lazy></p>
 <h3 id="deploy-to-many-pcs">Deploy to many PCs</h3>
 <p>In <code>Deploy to many PCs</code>, change <code>What to send</code> to <code>A saved image</code>, connect the location and choose the image. The first time, the image has to be unpacked at its location. This takes longer than sending a disk and needs as much free space as was used on the original disk. The unpacked file is kept, so the next deployment of the same image is quick. Deleting the image deletes it too. The rest works the same as deploying a disk, including fitting smaller disks.</p>
 <p><img src="../img/deploy-image-en.png?v=cc79a916" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
-<p>Keep images on a disk formatted with NTFS or ext4. On FAT32 or exFAT, preparing takes several times longer and smaller disks cannot be used.</p>
+<p>Keep images on a disk formatted with NTFS or ext4. Images on FAT32 or exFAT can be deployed too, but preparing can take longer.</p>
 <p>Check or delete old images in <code>Manage images</code>.</p>
 <h2 id="cloning-directly-to-one-pc-over-the-network">Cloning directly to one PC over the network</h2>
 <p>Use this for two PCs whose disks are hard to remove. Both PCs must start from the drive, so you need two drives.</p>
@@ -372,6 +372,10 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <tr>
 <td><code>Updates are blocked on this PC, so the remaining files are not repaired: …</code></td>
 <td>These are language files or scripts that cannot be downloaded separately. If other PCs do not show this line, clone this PC again. If every PC shows it, the damage came from the source PC, so repair the source.</td>
+</tr>
+<tr>
+<td><code>Still using the storage driver registered for the first start: …</code></td>
+<td>You can use the PC as it is. If <code>The SID stays as it is, because Windows might not start after changing it</code> appears too, its SID is the same as that of the source. Install the storage driver from the website of the manufacturer.</td>
 </tr>
 <tr>
 <td><code>Devices without a driver: …</code></td>
@@ -591,7 +595,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 </tr>
 <tr>
 <td>A cloned Windows stops with a blue screen (INACCESSIBLE_BOOT_DEVICE)</td>
-<td>Turn on <code>Add drivers that match each PC</code> and clone again.</td>
+<td>Turn on <code>Add drivers that match each PC</code> and clone again. If it still stops, change SATA/NVMe to AHCI in the BIOS.</td>
 </tr>
 <tr>
 <td>Windows 11 setup shows no disk</td>
@@ -711,7 +715,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.9.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>
