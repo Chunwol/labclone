@@ -140,7 +140,7 @@
 <h3 id="adding-your-own-files">Adding your own files</h3>
 <p>On a Windows PC the drive appears as <code>LABCLONE</code>. If you included Windows 11, <code>WIN11</code> and <code>WIN11-IMAGE</code> appear too. The files below go in the top folder of <code>LABCLONE</code>. If you are going to create several drives, keep them in one folder and select it with <code>Add my own files</code> on the page where you choose the tools.</p>
 <h3 id="pc-list-pc-listjson">PC list: <code>pc-list.json</code></h3>
-<p>Use this to give the cloned PCs new names and IP addresses. It is not needed if the receiving PCs should keep the ones they had: choose <code>받는 PC가 쓰던 그대로</code> (keep what the PC had) under <code>PC 이름과 IP</code> in the deployment, and they are read before the disk is erased and put into the new Windows. You can choose this even if you have a PC list. Edit the <a href="../examples/pc-list.example.json">example</a>, or use Excel (.xlsx) or CSV. In Excel, the first row must contain <code>MAC</code>, <code>IP</code>, <code>PC명</code> (PC name), <code>서브넷 마스크</code> (subnet mask), <code>게이트웨이</code> (gateway) and <code>DNS</code>, in any order.</p>
+<p>Use this to give the cloned PCs new names and IP addresses. It is not needed if the receiving PCs should keep the ones they had: choose <code>쓰던 대로</code> (keep what the PC had) under <code>PC 이름과 IP</code> in the deployment, and they are read before the disk is erased and put into the new Windows. You can choose this even if you have a PC list. Edit the <a href="../examples/pc-list.example.json">example</a>, or use Excel (.xlsx) or CSV. In Excel, the first row must contain <code>MAC</code>, <code>IP</code>, <code>PC명</code> (PC name), <code>서브넷 마스크</code> (subnet mask), <code>게이트웨이</code> (gateway) and <code>DNS</code>, in any order.</p>
 <p>A file called <code>pc-list.json</code> is loaded automatically at startup. Excel and CSV files are chosen in <code>설정</code> (Settings).</p>
 <h3 id="product-keys-keysenv">Product keys: <code>keys.env</code></h3>
 <p>The drive contains an empty file. Open it in Notepad, enter the keys and save. If you deleted it, rename the <a href="../examples/keys.env.example">example</a> to <code>keys.env</code>.</p>
@@ -206,17 +206,17 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Choose one disk under <code>원본</code> (source) and one under <code>대상</code> (target).</li>
 <li>Press <code>복제 시작</code> (Start). Check the disk that will be erased and press <code>지우고 복제</code> (Erase and clone).</li>
 </ol>
-<p><img src="../img/disk.png?v=3b2f4d63" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
+<p><img src="../img/disk.png?v=45ca75d7" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
 <p>If the target is smaller than the source, a line next to <code>복제 시작</code> at the top says that free space will be removed. You can start as long as the contents fit. If they do not, the program tells you the smallest size that would work.</p>
-<p><img src="../img/disk-confirm.png?v=fd3609f2" width="1280" height="960" alt="Confirm" loading=lazy></p>
+<p><img src="../img/disk-confirm.png?v=356a4411" width="1280" height="960" alt="Confirm" loading=lazy></p>
 <p>Do not turn the PC off or remove a disk while it is running.</p>
-<p><img src="../img/disk-run.png?v=e6197f46" width="1280" height="960" alt="Cloning" loading=lazy></p>
+<p><img src="../img/disk-run.png?v=5706f630" width="1280" height="960" alt="Cloning" loading=lazy></p>
 <p>When it is done, remove one of the disks before you start the PC.</p>
 <p>To let Windows use the extra space on a larger disk, set <code>파티션 크기</code> (Partition size) under <code>옵션</code> (Options) to <code>대상 디스크가 더 크면 늘리기</code> (Grow if the target is larger). If a failing source disk causes read errors, turn on <code>읽을 수 없는 부분은 건너뛰고 계속하기</code> (Skip unreadable areas and continue) in the same place.</p>
-<p><img src="../img/disk-options.png?v=118c36f1" width="1280" height="960" alt="Options" loading=lazy></p>
+<p><img src="../img/disk-options.png?v=4324cb4c" width="1280" height="960" alt="Options" loading=lazy></p>
 <h2 id="when-the-source-uses-bitlocker">When the source uses BitLocker</h2>
 <p>When you choose the source, <code>BitLocker가 걸려 있습니다</code> (locked with BitLocker) appears below it. There are two ways to unlock it. Neither changes the source disk.</p>
-<p><img src="../img/bitlocker.png?v=266bf73a" width="1280" height="960" alt="BitLocker notice" loading=lazy></p>
+<p><img src="../img/bitlocker.png?v=51485e6d" width="1280" height="960" alt="BitLocker notice" loading=lazy></p>
 <p>If you can sign in to Windows, you do not need the recovery key.</p>
 <ol>
 <li>Start Windows on the source PC and sign in with an administrator account.</li>
@@ -235,10 +235,10 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Start it from the drive and choose <code>여러 PC에 배포</code> (Deploy to many PCs).</li>
 <li>Choose the source under <code>디스크</code> (Disk). If it says the disk is locked with BitLocker, <a href="#when-the-source-uses-bitlocker">unlock it first</a>.</li>
 </ol>
-<p><img src="../img/deploy.png?v=5e68eb68" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
+<p><img src="../img/deploy.png?v=3cac656b" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
 <ol start="4">
 <li>Leave <code>IP 주소 할당</code> (who assigns IP addresses) on <code>자동</code> (Automatic). If something on the network hands out addresses, it is used. If not, as in schools with fixed IP addresses, this PC hands them out. Only PCs starting from the network get one, from a separate range, so the addresses of other PCs are not disturbed.</li>
-<li>Press <code>배포 준비</code> (Prepare). Reading the source takes a few minutes, but you do not have to wait for it. Go on to the next step when the screen asks you to start the receiving PCs from the network (<code>받을 PC를 랜(PXE)으로 켜 두십시오</code>).</li>
+<li>Press <code>배포 준비</code> (Prepare). Reading the source takes a few minutes, but you do not have to wait for it. Go on to the next step when the screen asks you to start the receiving PCs from the network (<code>받을 PC를 랜(PXE)으로 켜십시오</code>).</li>
 </ol>
 <h3 id="2-start-the-receiving-pcs">2. Start the receiving PCs</h3>
 <p>Turn on each PC and press the network boot key. On HP PCs it is <code>F12</code>. If network boot is disabled, enable <code>Network (PXE) Boot</code> in the BIOS.</p>
@@ -246,36 +246,72 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <p>The receiving PC shows its name, progress, how much is left (<code>남은 용량</code>) and the time left (<code>남은 시간</code>). The panel on the left is navy while waiting, blue while receiving, green when done and red after a failure, so you can tell from across the room. Press <code>Enter</code> for the detailed log.</p>
 <p><img src="../img/netboot.png?v=24331951" width="1024" height="768" alt="A PC starting from the network" loading=lazy></p>
 <p>It continues by itself, and each PC appears on the server screen once it has started. If the source is still being read, the receiving PC shows <code>보내는 PC가 준비하는 중</code> (the sending PC is preparing). Leave it on. For a PC that cannot start from the network, create another USB drive, start from it and choose <code>배포 받기</code> (Receive a deployment). It joins the same list.</p>
-<p><img src="../img/receive.png?v=ebbdf896" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
+<p><img src="../img/receive.png?v=1afe01d9" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
 <h3 id="3-if-some-pcs-have-several-disks-or-a-smaller-disk">3. If some PCs have several disks or a smaller disk</h3>
-<p>On a PC with several disks, the disk that had Windows is chosen first. To use another one, press the three dots on the tile of that PC and change <code>받을 디스크</code> (Receiving disk). If other PCs have the same set of disks, LabClone asks whether to change them too. Disks that are not chosen are not erased. When you press <code>배포 시작</code> (Start), up to five PCs with several disks are listed again with the disk to be erased, so check them.</p>
-<p>PCs whose disk is too small are marked <code>디스크가 원본보다 작습니다.</code> (The disk is smaller than the source). Wait until all PCs are connected, then press <code>작은 디스크에 맞춰 다시 준비</code> (Prepare again to fit the smaller disk). The source is prepared to fit the smallest disk, and on PCs with larger disks Windows grows back to fill the space. Leave the receiving PCs on while you wait.</p>
-<p><img src="../img/deploy-small.png?v=0899a50a" width="1280" height="960" alt="A smaller disk" loading=lazy></p>
-<h3 id="4-start">4. Start</h3>
+<p>On a PC with several disks, the disk that had Windows is chosen first. To use another one, click that PC and change <code>받을 디스크</code> (Receiving disk). If other PCs have the same set of disks, LabClone asks whether to change them too. Disks that are not chosen are not erased. When you start, up to six PCs with several disks are listed again with the disk to be erased, so check them.</p>
+<p>PCs whose disk is too small turn red and say <code>디스크가 원본보다 작습니다.</code> (The disk is smaller than the source). Wait until all PCs are connected, then press <code>작은 디스크에 맞춰 다시 준비</code> (Prepare again to fit the smaller disk). The source is prepared to fit the smallest disk, and on PCs with larger disks Windows grows back to fill the space. Leave the receiving PCs on while you wait.</p>
+<p><img src="../img/deploy-small.png?v=2e9a42fd" width="1280" height="960" alt="A smaller disk" loading=lazy></p>
+<h3 id="4-set-names-and-ip-addresses">4. Set names and IP addresses</h3>
+<p>While the PCs are starting, choose in the panel on the left which names and IP addresses the new Windows gets.</p>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>Values used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>목록대로</code> (From the list)</td>
+<td>Looked up in the PC list by MAC address. PCs that are not on the list keep what they had. Chosen at first if there is a PC list</td>
+</tr>
+<tr>
+<td><code>쓰던 대로</code> (Keep)</td>
+<td>What that PC had, read from its Windows before it is erased</td>
+</tr>
+<tr>
+<td><code>직접 넣기</code> (Type in)</td>
+<td>Enter only the first PC name and the first IP address, and the rest count up: <code>LAB1-01</code>, then <code>LAB1-02</code>. The subnet mask, gateway, DNS 1 and DNS 2 are entered here too</td>
+</tr>
+<tr>
+<td><code>원본대로</code> (As the source)</td>
+<td>Nothing is changed. Every PC gets the name of the source</td>
+</tr>
+</tbody>
+</table></div>
+<p>With <code>직접 넣기</code> you also choose the order of the numbers.</p>
+<ul>
+<li><code>켠 순서</code> (Order of connection) follows the order in which PCs connect to the server. Nothing has to be done on the PCs, but the order can get mixed up if you turn on many at once.</li>
+<li><code>자리에서 누른 순서</code> (Order of pressing) follows the order in which you press <code>Enter</code> on each PC. Use it to match numbers to seats.</li>
+</ul>
+<p>To change a single PC, click it, edit the name and IP address and press <code>적용</code> (Apply). With <code>다음 PC부터 이 번호에 이어서 붙이기</code> (Continue from this number) the following PCs count on from it. PCs with the same name or IP address turn red, and you cannot start until they differ. Typed values are kept in <code>pc-list-saved.json</code> on the drive, which can be used as a PC list next time.</p>
+<h3 id="5-start">5. Start</h3>
 <p>In a room where you have not deployed before, press <code>전송 시험</code> (Transfer test) first. It shows the speed of each PC and what is blocked, without touching the disks. If there is a problem, it also says what to do.</p>
-<p><img src="../img/deploy-test.png?v=e1509291" width="1280" height="960" alt="Transfer test" loading=lazy></p>
-<p>When all PCs are listed, press <code>배포 시작</code> (Start). If you use a PC list, PCs that are not on it are not ticked and will not be erased. Tick them yourself if they should receive the clone. For PCs that keep their old name and IP address, check the values shown. If a PC shows <code>다른 PC와 이름이 같음</code> (same name as another PC), give it a new name in the PC list. The PCs in the pictures are examples.</p>
-<p><img src="../img/deploy-ready.png?v=24a63660" width="1280" height="960" alt="PCs ready" loading=lazy></p>
-<p><img src="../img/deploy-run.png?v=80f590d6" width="1280" height="960" alt="Deploying" loading=lazy></p>
-<p>Each PC is one tile, always sorted by name, so it stays in the same place. Click tiles to choose PCs, or use <code>전체 선택</code> (Select all) and <code>전체 해제</code> (Clear all). To choose several in a row, click the first and Shift+click the last.</p>
-<p>While sending, the blue panel on the left shows overall progress, time left, the number of PCs receiving, waiting, done and in trouble, the data sent and the speed. Press one of the numbers to see only those PCs. A tile fills with blue as the PC receives, turns green when it is done, red after a failure and yellow when the connection is lost. Press a tile to see the IP address, disk, temperature and log of that PC. Press the table icon at the top right to compare IP addresses or disks side by side.</p>
-<p><img src="../img/deploy-table.png?v=357a33ac" width="1280" height="960" alt="Table view" loading=lazy></p>
+<p><img src="../img/deploy-test.png?v=274fec2e" width="1280" height="960" alt="Transfer test" loading=lazy></p>
+<p>When all PCs are listed, press <code>N대에 배포 시작</code> (Start on N PCs). <strong>Every connected PC is erased and receives the clone, including PCs that are not on the PC list.</strong> Turn off the PCs that should not receive it before you start. The confirmation names the PCs that are not on the list and the disks to be erased. Check them and press <code>지우고 배포</code> (Erase and deploy). The PCs in the pictures are examples.</p>
+<p><img src="../img/deploy-confirm.png?v=4a9dad48" width="1280" height="960" alt="Check before erasing" loading=lazy></p>
+<p><code>이름, IP 확인</code> (Check name and IP) means that the old values of that PC could not be read. Leave it as it is or use <code>직접 넣기</code>.</p>
+<p><img src="../img/deploy-ready.png?v=92811530" width="1280" height="960" alt="PCs ready" loading=lazy></p>
+<p><img src="../img/deploy-run.png?v=5629f467" width="1280" height="960" alt="Deploying" loading=lazy></p>
+<p>With many PCs each one is a tile, and up to twelve are shown as a list. They are always sorted by name, so each stays in the same place.</p>
+<p>While sending, the blue panel on the left shows overall progress, time left, the data sent and the speed. On the right you see the progress, speed and temperature of each PC. Its bar is blue while receiving and green when done. A failed PC is marked red and a disconnected one yellow. Press <code>받는 중</code> (receiving), <code>대기</code> (waiting), <code>완료</code> (done) or <code>문제</code> (trouble) at the top to see only those PCs. Click a PC to see its IP address, disk, temperature and log. Press the table icon at the top right to compare data received and time left side by side.</p>
+<p><img src="../img/deploy-table.png?v=3498dd72" width="1280" height="960" alt="Table view" loading=lazy></p>
 <p>SSDs run hot in summer. A PC close to its limit temperature takes short rests while copying and its progress figure turns brown. It has not stopped, so leave it alone. Open a window or clear the space beside the case and it speeds up again.</p>
 <p>Each PC restarts by itself when it is done. When all of them show <code>완료</code> (Done), press <code>배포 끝내기</code> (Finish) and turn off the source PC.</p>
-<h3 id="5-if-a-pc-fails">5. If a PC fails</h3>
-<p>The others carry on, so do not turn off the server. The failed PC tries twice more by itself. If it still fails, its tile turns red. Press the tile to see the reason.</p>
-<p><img src="../img/deploy-done.png?v=490e55be" width="1280" height="960" alt="One PC failed" loading=lazy></p>
+<h3 id="6-if-a-pc-fails">6. If a PC fails</h3>
+<p>The others carry on, so do not turn off the server. The failed PC tries twice more by itself. If it still fails, it turns red and the reason appears above the list.</p>
+<p><img src="../img/deploy-done.png?v=9de19e82" width="1280" height="960" alt="One PC failed" loading=lazy></p>
 <p><img src="../img/pxe-failed.png?v=e5fbb069" width="1024" height="768" alt="Screen of a failed PC" loading=lazy></p>
 <ul>
 <li>The failed PC also shows the reason and the last log lines on its own screen. Press <code>R</code> there to try again.</li>
-<li>If it was a cable or power problem, fix it, click the tile of that PC and press <code>다시 시도</code> (Try again). For several PCs, press <code>실패한 N대 다시 배포</code> (Deploy again to the N failed PCs).</li>
+<li>If it was a cable or power problem, fix it and press <code>다시 보내기</code> (Send again) next to that PC. For several PCs, press <code>N대 다시 보내기</code> (Send again to N PCs).</li>
 <li>If a PC was turned off while receiving, start it from the network again. It starts over from the beginning.</li>
-<li>If a PC is stuck while receiving, do not use its power button. Press <code>Esc</code> on that PC and choose with the number keys: <code>1 멈추고 다시 시작</code> (Stop and restart), <code>2 멈추고 끄기</code> (Stop and turn off) or <code>3 받기만 멈추기</code> (Only stop receiving). A PC stopped this way does not receive again by itself, even after it restarts. Press <code>다시 시도</code> on the sending PC or <code>R</code> on that PC.</li>
+<li>If a PC is stuck while receiving, do not use its power button. Press <code>Esc</code> on that PC and choose with the number keys: <code>1 멈추고 다시 시작</code> (Stop and restart), <code>2 멈추고 끄기</code> (Stop and turn off) or <code>3 받기만 멈추기</code> (Only stop receiving). A PC stopped this way does not receive again by itself, even after it restarts. Press <code>다시 보내기</code> on the sending PC or <code>R</code> on that PC.</li>
 <li>A PC that shows <code>받은 데이터가 원본과 다릅니다</code> (The received data differs from the source) is not tried again automatically. Wait until the other PCs have finished, then press <code>멀티캐스트로 바꿔 다시 준비</code> (Prepare again with multicast) in the notice above the list. Leave that PC on and it receives the next transfer.</li>
 <li>If <code>디스크에 쓰지 못했습니다</code> (Could not write to the disk) keeps appearing, <a href="#testing-hardware">test</a> the disk of that PC.</li>
 </ul>
-<p>You can also read the log of a PC that is doing fine. Press its tile, then <code>기록 받기</code> (Get the log). It appears after about 20 seconds. <code>기록 모으기</code> (Collect logs) under <code>작업 기록</code> (Log) in the left panel saves the logs of every connected PC on the drive.</p>
-<p>A PC you turn on during a deployment also appears in the list. Choose it and press <code>기다리는 N대도 받기 시작</code> (Start the N waiting PCs too) and it starts at once. With multicast or broadcast as the transfer method, send again after the present transfer ends.</p>
+<p>You can also read the log of a PC that is doing fine. Click it and open <code>PC 기록</code> (PC log). It appears after about 20 seconds. <code>기록 모으기</code> (Collect logs) under <code>작업 기록</code> (Log) above the list saves the logs of every connected PC on the drive.</p>
+<p>A PC you turn on during a deployment also appears in the list, but it is not erased right away. Press <code>기다리는 N대에 보내기</code> (Send to the N waiting PCs) to include it. With multicast or broadcast as the transfer method, send again after the present transfer ends. PCs that have already finished are not erased again.</p>
 <h2 id="saving-and-using-images">Saving and using images</h2>
 <p>An image is a copy of a PC saved as files. You can restore or deploy it later without the source PC.</p>
 <h3 id="save">Save</h3>
@@ -286,14 +322,14 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>To keep others from opening the image, turn on <code>이미지에 암호 걸기</code> (Protect with a password) and enter a password. A forgotten password cannot be recovered.</li>
 <li>Press <code>저장 시작</code> (Start).</li>
 </ol>
-<p><img src="../img/save.png?v=40df6cd3" width="1280" height="960" alt="Save as an image" loading=lazy></p>
+<p><img src="../img/save.png?v=a6de7fb7" width="1280" height="960" alt="Save as an image" loading=lazy></p>
 <p>Normally only the part that Windows uses is saved. If the unused areas must be kept as they are, for example on a disk you want to recover deleted files from, turn on <code>빈 공간까지 모두 저장하기</code> (Save free space too) in the options. The whole disk is read, so it takes longer and the image is larger. <code>디스크 복제</code> and <code>파티션 복제</code> have the same choice (<code>빈 공간까지 모두 복사하기</code>). A deployment to many PCs always sends only the used part.</p>
 <h3 id="restore-to-one-pc">Restore to one PC</h3>
 <p>In <code>이미지에서 복원</code> (Restore from an image), connect the same location and choose the image and the target disk. You can also restore a single partition. The target may be smaller than the original disk if the contents fit. In that case the image is unpacked at its location first, so it takes longer.</p>
-<p><img src="../img/restore.png?v=f3fc261b" width="1280" height="960" alt="Restore from an image" loading=lazy></p>
+<p><img src="../img/restore.png?v=97e38c5d" width="1280" height="960" alt="Restore from an image" loading=lazy></p>
 <h3 id="deploy-to-many-pcs">Deploy to many PCs</h3>
 <p>In <code>여러 PC에 배포</code>, change <code>보낼 내용</code> (What to send) to <code>저장해 둔 이미지</code> (A saved image), connect the location and choose the image. The first time, the image has to be unpacked at its location. This takes longer than sending a disk and needs as much free space as was used on the original disk. The unpacked file is kept, so the next deployment of the same image is quick. Deleting the image deletes it too. The rest works the same as deploying a disk, including fitting smaller disks.</p>
-<p><img src="../img/deploy-image.png?v=1dbf15dc" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
+<p><img src="../img/deploy-image.png?v=32560b7e" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
 <p>Keep images on a disk formatted with NTFS or ext4. On FAT32 or exFAT, preparing takes several times longer and smaller disks cannot be used.</p>
 <p>Check or delete old images in <code>이미지 관리</code> (Manage images).</p>
 <h2 id="cloning-directly-to-one-pc-over-the-network">Cloning directly to one PC over the network</h2>
@@ -303,7 +339,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Write down the IP address on the screen.</li>
 <li>When the sending PC shows <code>준비됐습니다</code> (Ready), choose <code>받는 PC</code> (Receiving PC) on the other PC, enter the address and press <code>받기 시작</code> (Start receiving).</li>
 </ol>
-<p><img src="../img/remote-send.png?v=80f2f28e" width="1280" height="960" alt="Sending PC" loading=lazy></p>
+<p><img src="../img/remote-send.png?v=85e9d4e9" width="1280" height="960" alt="Sending PC" loading=lazy></p>
 <p>If you start the receiving PC first, it cannot connect and stops. Press <code>다시 시도</code> (Try again). The receiving disk must be at least as large as the source.</p>
 <h2 id="checking-a-cloned-pc">Checking a cloned PC</h2>
 <p>A cloned PC restarts once or twice by itself the first time, while it changes its name and IP address. <code>PC 고유값(SID) 새로 만들기</code> (Create a new SID) is on by default and adds a few minutes. Turn it off before cloning if you only replace the disk of a PC. When the desktop appears, a window shows what is being done. Drivers and the check of the Windows files take about 20 minutes, and you can use the PC meanwhile.</p>
@@ -411,7 +447,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Press <code>설정 넣기</code> (Write settings) and check the values once more in the dialog.</li>
 <li>Press <code>다시 시작</code> (Restart) and remove the drive. Windows restarts once or twice by itself while it applies the settings.</li>
 </ol>
-<p><img src="../img/pcset.png?v=a32c2fcc" width="1280" height="960" alt="Apply PC settings only" loading=lazy></p>
+<p><img src="../img/pcset.png?v=674e73e8" width="1280" height="960" alt="Apply PC settings only" loading=lazy></p>
 <p>If it says <code>Windows가 빠른 시작(절전) 상태로 꺼져 있습니다</code> (Windows was shut down with fast startup), turn on <code>빠른 시작으로 꺼진 Windows면 절전 상태를 지우고 넣기</code> (Clear the hibernation state) and press the button again. Work left open in a hibernated session on that PC is lost; files stay as they are.</p>
 <h3 id="when-the-internet-connection-is-slow">When the internet connection is slow</h3>
 <p>Each PC downloads its own newer drivers. A graphics driver alone is several hundred MB, so many PCs at once take a long time. If the PCs are the same model, let only one of them download.</p>
@@ -428,11 +464,11 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <li>Start the PC from the drive and choose <code>PC 검사</code> (PC check).</li>
 <li>Choose the parts and the time. <code>빠르게</code> (Quick) takes about 15 minutes. For a PC that freezes now and then or fails while copying, choose <code>꼼꼼하게</code> (Thorough) with <code>멈출 때까지 되풀이하기</code> (Repeat until stopped) and leave it overnight.</li>
 </ol>
-<p><img src="../img/check.png?v=3fabd820" width="1280" height="960" alt="PC check" loading=lazy></p>
+<p><img src="../img/check.png?v=18ebb795" width="1280" height="960" alt="PC check" loading=lazy></p>
 <ol start="3">
 <li>Press <code>검사 시작</code> (Start). At the end each part shows <code>정상</code> (good), <code>주의</code> (caution) or <code>고장 의심</code> (suspected fault) with the reason.</li>
 </ol>
-<p><img src="../img/check-done.png?v=e504cc7c" width="1280" height="960" alt="Check results" loading=lazy></p>
+<p><img src="../img/check-done.png?v=a8b8c5c6" width="1280" height="960" alt="Check results" loading=lazy></p>
 <ol start="4">
 <li>Under <code>직접 확인</code> (check by hand), try the screen, keyboard, mouse, sound and USB ports and choose the result. It is added to the report.</li>
 </ol>
@@ -440,9 +476,9 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <ol>
 <li>Start one PC from the drive. In <code>PC 검사</code>, change <code>검사할 PC</code> (PC to check) to <code>랜으로 켠 여러 PC</code> (PCs started over the network) and press <code>검사 준비</code> (Prepare).</li>
 <li>Start the PCs from the network, as for <a href="#2-start-the-receiving-pcs">a deployment</a>. They appear in the list. Each PC first tests all of its memory, so this takes a little longer; PCs with a legacy BIOS show a black screen meanwhile. Do not turn them off.</li>
-<li>Click the tiles of the PCs to check, or press <code>전체 선택</code> (Select all), then press <code>검사 시작</code> (Start checking).</li>
+<li>When the PCs are listed, press <code>N대 검사 시작</code> (Check N PCs). Every waiting PC is checked.</li>
 </ol>
-<p><img src="../img/check-fleet.png?v=19984f44" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
+<p><img src="../img/check-fleet.png?v=45cd182a" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
 <ol start="4">
 <li>Press a tile to see the details of that PC. The screens of the PCs change colour too, so you can walk around the room and look for red ones.</li>
 </ol>
@@ -632,7 +668,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <td>Change <code>전송 방식</code> to multicast.</td>
 </tr>
 <tr>
-<td><code>멀티캐스트를 받지 못합니다</code> (multicast does not arrive)</td>
+<td><code>멀티캐스트가 막혀 있습니다</code> (multicast is blocked)</td>
 <td>Change to BitTorrent. If both are blocked, use broadcast with a speed limit of 100 Mbps.</td>
 </tr>
 <tr>
@@ -640,7 +676,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <td>Set the speed limit to 100 Mbps and test again.</td>
 </tr>
 <tr>
-<td><code>1Gbps보다 느리게 연결돼 있습니다</code> (slow link)</td>
+<td><code>1000Mbps보다 느리게 연결돼 있습니다</code> (slow link)</td>
 <td>Change the cable or the switch port.</td>
 </tr>
 <tr>
@@ -725,7 +761,7 @@ OFFICE_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.7.1-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html">Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.8.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>

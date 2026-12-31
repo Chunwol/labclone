@@ -66,7 +66,7 @@
       <p class="lead">받다가 실패한 PC는 알아서 두 번 더 시도합니다. 그래도 안 되면 왜 안 됐는지 그 PC 화면과 서버에 나옵니다. 고친 다음 그 PC만 다시 받으면 되고, 서버나 다른 PC는 껐다 켜지 않아도 됩니다.</p>
     </div>
     <div class="pair">
-      <figure><figcaption>보내는 PC</figcaption><img class="shot" src="img/deploy-run.png?v=80f590d6" width="1280" height="960" alt="여러 PC에 배포하는 화면(예시). PC마다 이름, IP, 디스크, 진행률이 나온다" loading="lazy"></figure>
+      <figure><figcaption>보내는 PC</figcaption><img class="shot" src="img/deploy-run.png?v=5629f467" width="1280" height="960" alt="여러 PC에 배포하는 화면(예시). PC마다 이름, IP, 디스크, 진행률이 나온다" loading="lazy"></figure>
       <figure><figcaption>받는 PC</figcaption><img class="shot" src="img/pxe.png?v=08e6c326" width="1024" height="768" alt="랜으로 켜서 받고 있는 PC의 화면. 게이지와 남은 용량, 남은 시간이 보인다" loading="lazy"></figure>
     </div>
 
@@ -179,7 +179,7 @@
       <thead><tr><td></td><th scope="col">보내는 PC에서</th><th scope="col">받는 PC에서</th></tr></thead>
       <tbody>
         <tr><th scope="row">연결</th><td data-l="보내는 PC">보낼 디스크나 저장해 둔 이미지를 고릅니다.</td><td data-l="받는 PC">랜으로 부팅합니다. USB를 꽂거나 뭘 설치할 필요가 없습니다.</td></tr>
-        <tr><th scope="row">확인</th><td data-l="보내는 PC">화면에 뜬 PC와 지워질 디스크를 확인합니다. USB에 PC 목록을 넣어 뒀으면 거기 있는 PC만 체크돼 있습니다.</td><td data-l="받는 PC">PC 이름과 지워질 디스크를 띄우고 기다립니다.</td></tr>
+        <tr><th scope="row">확인</th><td data-l="보내는 PC">화면에 뜬 PC와 지워질 디스크를 확인하고, 새 이름과 IP를 정합니다. 뜬 PC는 모두 받으니 받지 않을 PC는 끕니다.</td><td data-l="받는 PC">PC 이름과 지워질 디스크를 띄우고 기다립니다.</td></tr>
         <tr><th scope="row">전송</th><td data-l="보내는 PC">전체와 PC별 진행률, 남은 시간, 디스크 온도를 봅니다. 실패한 PC가 있으면 그 PC만 다시 시작합니다.</td><td data-l="받는 PC">받은 부분을 다른 PC에도 나눠 줍니다. 디스크 크기가 서로 달라도 됩니다.</td></tr>
         <tr><th scope="row">마무리</th><td data-l="보내는 PC">어느 PC가 언제 끝났는지 USB에 기록이 남습니다.</td><td data-l="받는 PC">Windows가 켜지면서 이름과 IP가 바뀝니다.</td></tr>
       </tbody>
@@ -212,7 +212,7 @@
       <h2>한 대만 복제하거나 <br>이미지로 남길 수도 있습니다</h2>
       <p class="lead">디스크에서 실제로 쓰는 만큼만 복사합니다. 원본보다 작은 디스크라도 내용이 들어가면 복제됩니다. 세팅한 PC를 이미지로 저장해 두면 다음 학기에 그대로 꺼내 쓸 수 있습니다.</p>
     </div>
-    <div class="mat"><img class="shot" src="img/disk.png?v=3b2f4d63" width="1280" height="960" alt="디스크 복제 화면. 원본은 파란 테두리, 지워질 대상은 빨간 테두리로 표시된다" loading="lazy"></div>
+    <div class="mat"><img class="shot" src="img/disk.png?v=45ca75d7" width="1280" height="960" alt="디스크 복제 화면. 원본은 파란 테두리, 지워질 대상은 빨간 테두리로 표시된다" loading="lazy"></div>
 
     <figure class="diagram">
       <svg viewBox="0 0 960 264" role="img" aria-labelledby="diag-shrink-title diag-shrink-desc">
@@ -288,7 +288,7 @@
       <p class="lead">검사 프로그램과 복구 도구가 부팅 메뉴에 있습니다. USB로 켜서 쓰기 때문에 PC에는 아무것도 설치하지 않습니다.</p>
     </div>
     <div class="mat shots">
-      <figure><img class="shot" src="img/check-done.png?v=e504cc7c" width="1280" height="960" alt="PC 검사 결과 화면" loading="lazy"><figcaption>PC 검사 결과</figcaption></figure>
+      <figure><img class="shot" src="img/check-done.png?v=a8b8c5c6" width="1280" height="960" alt="PC 검사 결과 화면" loading="lazy"><figcaption>PC 검사 결과</figcaption></figure>
       <figure><img class="shot" src="img/pe.png?v=8cda05fa" width="1024" height="768" alt="한국어 Windows PE 바탕 화면" loading="lazy"><figcaption>한국어 Windows PE</figcaption></figure>
       <figure><img class="shot" src="img/boot-rescue.png?v=3a5f1109" width="1024" height="768" alt="부팅 메뉴의 복구 도구" loading="lazy"><figcaption>부팅 메뉴의 복구 도구</figcaption></figure>
     </div>
@@ -333,7 +333,7 @@
   <section id="all">
     <h2>기능 39가지 전체 보기</h2>
     <p class="lead">이름을 누르면 화면과 설명이 나옵니다.</p>
-    <ul class="plan"><li><b>여러 PC에 배포</b><ul><li><a href="tour.html#deploy">여러 PC에 배포</a></li><li><a href="tour.html#choose">받을 PC 고르기</a></li><li><a href="tour.html#nettest">전송 시험</a></li><li><a href="tour.html#cast">전송 방식 고르기</a></li><li><a href="tour.html#netboot">랜으로 켜기</a></li><li><a href="tour.html#client">받는 PC의 화면</a></li><li><a href="tour.html#retry">실패한 PC만 다시 하기</a></li><li><a href="tour.html#sizes">디스크 크기가 다른 PC</a></li><li><a href="tour.html#deploy-image">저장한 이미지로 배포</a></li><li><a href="tour.html#receive">랜 부팅이 안 되는 PC</a></li></ul></li><li><b>복제와 이미지</b><ul><li><a href="tour.html#disk">디스크 복제</a></li><li><a href="tour.html#shrink">작은 디스크에 맞춰 줄이기</a></li><li><a href="tour.html#bitlocker">BitLocker가 걸린 원본</a></li><li><a href="tour.html#part">파티션 복제</a></li><li><a href="tour.html#save">이미지로 저장</a></li><li><a href="tour.html#restore">이미지에서 복원</a></li><li><a href="tour.html#images">이미지 관리</a></li><li><a href="tour.html#direct">다른 PC로 직접 복제</a></li></ul></li><li><b>복제한 뒤 PC 설정</b><ul><li><a href="tour.html#name-ip">PC 이름과 IP</a></li><li><a href="tour.html#pc-list">PC 목록과 네트워크</a></li><li><a href="tour.html#pc-setup">이름과 IP만 다시 넣기</a></li><li><a href="tour.html#activate">정품 인증</a></li><li><a href="tour.html#drivers">드라이버 맞추기</a></li><li><a href="tour.html#health">Windows 파일 검사</a></li><li><a href="tour.html#sid">고유값(SID) 새로 만들기</a></li><li><a href="tour.html#script">내 스크립트 실행</a></li></ul></li><li><b>검사와 복구</b><ul><li><a href="tour.html#check">PC 검사</a></li><li><a href="tour.html#check-fleet">여러 PC 한꺼번에 검사</a></li><li><a href="tour.html#pe">Windows PE</a></li><li><a href="tour.html#vendor">제조사 도구</a></li><li><a href="tour.html#diag">HP와 Lenovo 진단</a></li><li><a href="tour.html#win11">Windows 11 에듀케이션 설치</a></li><li><a href="tour.html#linux">SystemRescue, Memtest86+</a></li></ul></li><li><b>USB 만들기와 갱신</b><ul><li><a href="tour.html#make">USB 만들기</a></li><li><a href="tour.html#renew">검사와 업데이트</a></li><li><a href="tour.html#files">내 파일 넣기</a></li></ul></li><li><b>안전과 기록</b><ul><li><a href="tour.html#protect">디스크를 잘못 지우지 않게</a></li><li><a href="tour.html#logs">기록과 원인 찾기</a></li><li><a href="tour.html#privacy">통신과 보안</a></li></ul></li></ul>
+    <ul class="plan"><li><b>여러 PC에 배포</b><ul><li><a href="tour.html#deploy">여러 PC에 배포</a></li><li><a href="tour.html#choose">받을 PC와 이름, IP</a></li><li><a href="tour.html#nettest">전송 시험</a></li><li><a href="tour.html#cast">전송 방식 고르기</a></li><li><a href="tour.html#netboot">랜으로 켜기</a></li><li><a href="tour.html#client">받는 PC의 화면</a></li><li><a href="tour.html#retry">실패한 PC만 다시 하기</a></li><li><a href="tour.html#sizes">디스크 크기가 다른 PC</a></li><li><a href="tour.html#deploy-image">저장한 이미지로 배포</a></li><li><a href="tour.html#receive">랜 부팅이 안 되는 PC</a></li></ul></li><li><b>복제와 이미지</b><ul><li><a href="tour.html#disk">디스크 복제</a></li><li><a href="tour.html#shrink">작은 디스크에 맞춰 줄이기</a></li><li><a href="tour.html#bitlocker">BitLocker가 걸린 원본</a></li><li><a href="tour.html#part">파티션 복제</a></li><li><a href="tour.html#save">이미지로 저장</a></li><li><a href="tour.html#restore">이미지에서 복원</a></li><li><a href="tour.html#images">이미지 관리</a></li><li><a href="tour.html#direct">다른 PC로 직접 복제</a></li></ul></li><li><b>복제한 뒤 PC 설정</b><ul><li><a href="tour.html#name-ip">PC 이름과 IP</a></li><li><a href="tour.html#pc-list">PC 목록과 네트워크</a></li><li><a href="tour.html#pc-setup">이름과 IP만 다시 넣기</a></li><li><a href="tour.html#activate">정품 인증</a></li><li><a href="tour.html#drivers">드라이버 맞추기</a></li><li><a href="tour.html#health">Windows 파일 검사</a></li><li><a href="tour.html#sid">고유값(SID) 새로 만들기</a></li><li><a href="tour.html#script">내 스크립트 실행</a></li></ul></li><li><b>검사와 복구</b><ul><li><a href="tour.html#check">PC 검사</a></li><li><a href="tour.html#check-fleet">여러 PC 한꺼번에 검사</a></li><li><a href="tour.html#pe">Windows PE</a></li><li><a href="tour.html#vendor">제조사 도구</a></li><li><a href="tour.html#diag">HP와 Lenovo 진단</a></li><li><a href="tour.html#win11">Windows 11 에듀케이션 설치</a></li><li><a href="tour.html#linux">SystemRescue, Memtest86+</a></li></ul></li><li><b>USB 만들기와 갱신</b><ul><li><a href="tour.html#make">USB 만들기</a></li><li><a href="tour.html#renew">검사와 업데이트</a></li><li><a href="tour.html#files">내 파일 넣기</a></li></ul></li><li><b>안전과 기록</b><ul><li><a href="tour.html#protect">디스크를 잘못 지우지 않게</a></li><li><a href="tour.html#logs">기록과 원인 찾기</a></li><li><a href="tour.html#privacy">통신과 보안</a></li></ul></li></ul>
   </section>
 
   <section id="users">
@@ -355,7 +355,7 @@
 <details id="업데이트를-막아-두면-sfc나-dism-검사는-못-하나요"><summary><span>업데이트를 막아 두면 sfc나 DISM 검사는 못 하나요?</span></summary><div class="answer"><p>됩니다. 복제한 Windows를 처음 켜면 파일 시스템, 구성 요소, 시스템 파일을 알아서 검사하고 고칩니다. 원래 막히는 것은 <code>DISM</code>이 고칠 파일을 Windows 업데이트에서 받는 단계입니다. 랩클론은 깨진 파일만 Microsoft 기호 서버에서 웹으로 받아 넣으므로 업데이트 차단을 풀지 않습니다. 이 서버에 없는 언어 파일이나 스크립트가 깨졌으면 고치지 못하고 파일 이름을 알려 줍니다. <code>msdl.microsoft.com</code>과 <code>*.blob.core.windows.net</code>에 접속할 수 있어야 합니다. 결과는 <code>C:\Windows\Logs\labclone.log</code>에 있습니다.</p></div></details>
 <details id="원본보다-작은-디스크에도-복제되나요"><summary><span>원본보다 작은 디스크에도 복제되나요?</span></summary><div class="answer"><p>네, 안에 든 내용이 들어가기만 하면 됩니다. 64GB 디스크에서 10GB만 쓰고 있으면 16GB 디스크에도 들어갑니다. 원본은 건드리지 않습니다. NTFS와 ext2~4 파티션을 줄일 수 있고, 안 되는 경우는 <a href="features.html#13-제한">제한</a>에 적어 두었습니다.</p></div></details>
 <details id="학교-네트워크에서-써도-괜찮나요"><summary><span>학교 네트워크에서 써도 괜찮나요?</span></summary><div class="answer"><p>네. 기본 설정은 지금 쓰는 공유기나 서버가 주는 IP를 그대로 받아 쓰기 때문에 다른 PC에 영향을 주지 않습니다. <code>이 PC가 할당</code>은 다른 네트워크와 떨어진 스위치에서만 고르세요.</p>
-<p>배포하는 동안에는 랜을 많이 쓰니 수업이 없을 때 하는 게 좋습니다. 같은 네트워크에서 랜으로 켠 다른 PC도 목록에 뜰 수 있습니다. 시작하기 전에 체크된 PC를 꼭 확인하세요. PC 목록을 넣어 두면 목록에 있는 PC만 체크됩니다.</p></div></details>
+<p>배포하는 동안에는 랜을 많이 쓰니 수업이 없을 때 하는 게 좋습니다. 같은 네트워크에서 랜으로 켠 다른 PC도 목록에 뜰 수 있습니다. 목록에 뜬 PC는 모두 지우고 받으니, 시작하기 전에 받지 않을 PC는 끄세요. PC 목록을 넣어 두면 목록에 없는 PC를 확인 창에서 따로 알려 줍니다.</p></div></details>
 <details id="무선-랜이나-노트북도-되나요"><summary><span>무선 랜이나 노트북도 되나요?</span></summary><div class="answer"><p>배포는 유선 랜으로만 됩니다. 랜 단자가 없는 노트북은 USB로 켜서 이미지를 복원하세요.</p></div></details>
 <details id="복제한-pc에-랩클론이-남나요"><summary><span>복제한 PC에 랩클론이 남나요?</span></summary><div class="answer"><p>처음 켤 때 쓰는 설정 파일과 예약 작업은 끝나면 지워집니다. <code>C:\Windows\Logs\labclone.log</code> 기록 파일만 남습니다.</p></div></details></div>
     </div>
@@ -373,7 +373,7 @@
       <a href="https://www.6809.org.uk/evilwm/">evilwm</a>,
       <a href="https://www.voidtools.com">Everything</a>,
       <a href="https://github.com/orioncactus/pretendard">Pretendard</a></p>
-    <p><a href="notice.html">라이선스 목록</a>, <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.7.1-sources.tar">GPL, LGPL 소스</a> (502MB)</p>
+    <p><a href="notice.html">라이선스 목록</a>, <a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.8.0-sources.tar">GPL, LGPL 소스</a> (502MB)</p>
   </section>
 </main>
 <script defer src="nav.js?v=20261227"></script>
@@ -384,7 +384,7 @@
   <p class="lead">학교, 공공기관, 비영리 단체, 개인은 무료입니다. 기한과 PC 대수에 제한이 없습니다.</p>
   <div class="keys"><a class="button main" href="download.html">내려받기</a><a class="text-link" href="buy.html">비용과 등록 키</a><a class="text-link" href="qna.html#ask">문의하기</a></div>
   <div class="small">
-    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.7.1-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="문서와 고지"><a href="features.html">기능명세서</a><a href="license.html">사용 계약</a><a href="notice.html">오픈소스 고지</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.8.0-sources.tar">GPL 소스</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">임석현 (Chunwol)</a></span>
     <span>랩클론은 Microsoft, HP, Dell, Lenovo와 관련이 없습니다. 화면 속 학교와 PC 이름은 예시입니다.</span>
   </div>

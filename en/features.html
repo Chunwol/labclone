@@ -36,7 +36,7 @@
 <tbody>
 <tr>
 <td>Product</td>
-<td>LabClone 1.7.1</td>
+<td>LabClone 1.8.0</td>
 </tr>
 <tr>
 <td>Purpose</td>
@@ -52,7 +52,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>This document states what version 1.7.1 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
+<p>This document states what version 1.8.0 does, which values it accepts, and when it refuses or stops. For step-by-step instructions see the <a href="manual.html">manual</a>. The screens on the drive are in Korean only, so Korean labels are given with a translation.</p>
 <ul>
 <li><a href="#1-terms-and-parts">1. Terms and parts</a></li>
 <li><a href="#2-feature-list">2. Feature list</a></li>
@@ -351,7 +351,7 @@
 <li>If a PC started from the drive stops with a kernel error, the remaining record is moved to <code>logs</code> and announced the next time it starts from the drive. The PC's firmware must be able to keep that record.</li>
 </ul>
 <h3 id="33-network-and-pc-list-f15">3.3 Network and PC list (F15)</h3>
-<p><img src="../img/settings.png?v=202aef39" width="1280" height="960" alt="Settings" loading=lazy></p>
+<p><img src="../img/settings.png?v=70091026" width="1280" height="960" alt="Settings" loading=lazy></p>
 <ul>
 <li><code>pc-list.json</code> at the top of the drive is read at startup. Excel and CSV files are opened from the settings screen. See <a href="#101-pc-list">10.1</a>.</li>
 <li>If the list contains this PC's MAC address, its IP address is used. Otherwise the address comes from DHCP. You can choose between looking it up in the list, DHCP and entering it by hand.</li>
@@ -444,7 +444,7 @@
 <h2 id="4-cloning-and-images">4. Cloning and images</h2>
 <h3 id="41-clone-a-disk-f01">4.1 Clone a disk (F01)</h3>
 <p>Copies a whole disk to another disk in the same PC, including the partition layout and boot information. The target can be started right away.</p>
-<p><img src="../img/disk.png?v=3b2f4d63" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
+<p><img src="../img/disk.png?v=45ca75d7" width="1280" height="960" alt="Clone a disk" loading=lazy></p>
 <p>Each disk shows its model, size, connection, serial number and partition layout. The dark part of the bar is the space in use.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -499,7 +499,7 @@
 <li>Boot information is written. If PC setup was chosen, it is placed in the Windows on the target.</li>
 </ol>
 <p>The progress screen shows total progress, speed and the time left for the current partition. The result shows the time taken and whether the PC setup was added.</p>
-<p><img src="../img/disk-done.png?v=9c876357" width="1280" height="960" alt="Clone finished" loading=lazy></p>
+<p><img src="../img/disk-done.png?v=c829e4a8" width="1280" height="960" alt="Clone finished" loading=lazy></p>
 <p>Exceptions</p>
 <ul>
 <li>If the contents do not fit on the target, the clone cannot start and the required size is shown.</li>
@@ -507,10 +507,10 @@
 <li>When Windows was turned off with Fast Startup or by a power cut, changes still waiting in the disk journal and the registry logs are merged first, and then the PC setup is added. The source is not changed.</li>
 </ul>
 <h3 id="42-clone-a-partition-f02">4.2 Clone a partition (F02)</h3>
-<p><img src="../img/part.png?v=7b7b05b4" width="1280" height="960" alt="Clone a partition" loading=lazy></p>
+<p><img src="../img/part.png?v=af98b5a7" width="1280" height="960" alt="Clone a partition" loading=lazy></p>
 <p>Copies one partition to another. The target partition must already exist and be at least as large as the source. Partitions in use cannot be targets. Partitions are not shrunk and no PC setup is added. The options for checking the source, what to do when done, skipping unreadable areas and copying free space are the same as in F01.</p>
 <h3 id="43-save-an-image-f03">4.3 Save an image (F03)</h3>
-<p><img src="../img/save.png?v=40df6cd3" width="1280" height="960" alt="Save an image" loading=lazy></p>
+<p><img src="../img/save.png?v=a6de7fb7" width="1280" height="960" alt="Save an image" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -574,7 +574,7 @@
 <li>A protected image is encrypted with gocryptfs. To restore, deploy or check it, open it once with <code>암호 넣기</code> (Enter password). It is locked again when the location is disconnected or the PC is turned off. A forgotten password cannot be recovered.</li>
 </ul>
 <h3 id="44-restore-an-image-f04">4.4 Restore an image (F04)</h3>
-<p><img src="../img/restore.png?v=f3fc261b" width="1280" height="960" alt="Restore an image" loading=lazy></p>
+<p><img src="../img/restore.png?v=97e38c5d" width="1280" height="960" alt="Restore an image" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -616,7 +616,7 @@
 <li>An image that holds only partitions cannot be restored to a whole disk. Choose a partition.</li>
 </ul>
 <h3 id="45-manage-images-f05">4.5 Manage images (F05)</h3>
-<p><img src="../img/images.png?v=fda585a1" width="1280" height="960" alt="Manage images" loading=lazy></p>
+<p><img src="../img/images.png?v=eb6f27e7" width="1280" height="960" alt="Manage images" loading=lazy></p>
 <p>Shows name, date, size and the disks and partitions inside. <code>검사</code> (Check) reads every partition file to see whether it can be restored. <code>지우기</code> (Delete) asks once more and also removes the files that were unpacked to deploy that image.</p>
 <h3 id="46-fit-a-smaller-disk-f06">4.6 Fit a smaller disk (F06)</h3>
 <p>Unused space is trimmed when the target is smaller than the source. There is no switch for it. It applies whenever the target is smaller.</p>
@@ -689,7 +689,7 @@
 <h2 id="5-network-deployment">5. Network deployment</h2>
 <h3 id="51-deploy-to-many-pcs-f07">5.1 Deploy to many PCs (F07)</h3>
 <p>A PC started from the drive becomes the server and sends the same contents to many PCs started from the network.</p>
-<p><img src="../img/deploy.png?v=5e68eb68" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
+<p><img src="../img/deploy.png?v=3cac656b" width="1280" height="960" alt="Deployment settings" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -747,12 +747,12 @@
 <ol>
 <li><strong>Prepare.</strong> The network boot server starts first, then the source is read. The receiving PCs can be started from the network while the source is being read.</li>
 <li><strong>Wait.</strong> PCs started from the network and PCs connected through <a href="#55-receive-a-deployment-f09">F09</a> appear in the list.</li>
-<li><strong>Send.</strong> The checked PCs receive the contents. <code>전체 선택</code> (Select all) checks every PC and <code>전체 해제</code> (Clear all) clears them. Click a tile to check that PC, and Shift+click to change every PC from the last one you clicked. Before sending, the <a href="#58-transfer-test-f22">transfer test</a> shows whether the network lets the data through.</li>
+<li><strong>Send.</strong> Every connected PC receives the contents. PCs that connect after the confirmation was opened and PCs that have already finished are left out. Before sending, the <a href="#58-transfer-test-f22">transfer test</a> shows whether the network lets the data through.</li>
 <li><strong>Set up and finish.</strong> Each PC applies the setup to its Windows and restarts or shuts down. <code>배포 끝내기</code> (End deployment) closes the server.</li>
 </ol>
-<p><img src="../img/deploy-run.png?v=80f590d6" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
-<p>While sending, the panel on the left shows overall progress, time left, the number of PCs in each state, data sent and total speed. Press a number to see only the PCs in that state. The time left follows the PC expected to finish last.</p>
-<p>There are two views, switched with the icons at the top right. <code>한눈에 보기</code> (At a glance, the default) draws each PC as one tile, sorted by name. The size of the tiles follows the number of PCs, and 40 PCs fit on a 1024×768 screen without scrolling. A tile shows the PC name and the progress. Press it for the IP address, disk, temperature, reason of a failure and log. While you are choosing PCs, pressing a tile selects it, so press its three dots instead. <code>표로 보기</code> (Table) lists IP address, disk, temperature and state side by side, with PCs that have a problem at the top.</p>
+<p><img src="../img/deploy-run.png?v=5629f467" width="1280" height="960" alt="Deployment in progress" loading=lazy></p>
+<p>While sending, the panel on the left shows overall progress, time left, data sent, total speed and the temperature of this PC. The number of PCs in each state is above the list. Press a number to see only those PCs. The time left follows the PC expected to finish last.</p>
+<p>Up to twelve PCs are shown as a list. With more, the icons at the top right switch between two views. <code>한눈에 보기</code> (At a glance, the default) draws each PC as one tile, sorted by name. The size of the tiles follows the number of PCs, and 40 PCs fit on a 1024×768 screen without scrolling. A tile shows the PC name, progress, speed and temperature, or only the name and progress when space is short. <code>표로 보기</code> (Table) lists time left, data received, speed, disk and temperature side by side, with PCs that have a problem at the top. In both, click a PC for its IP address, disk, temperature, reason of a failure and log.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -763,9 +763,9 @@
 </thead>
 <tbody>
 <tr>
-<td>준비됨 (ready)</td>
+<td>대기 (waiting)</td>
 <td>Connected and waiting</td>
-<td>Press start</td>
+<td><code>N대에 배포 시작</code> (Start on N PCs), or <code>기다리는 N대에 보내기</code> (Send to the N waiting PCs) for PCs started later</td>
 </tr>
 <tr>
 <td>받는 중 (receiving)</td>
@@ -773,7 +773,7 @@
 <td>Automatic</td>
 </tr>
 <tr>
-<td>PC 설정 바꾸는 중 (setting up)</td>
+<td>설정 중 (setting up)</td>
 <td>Copying is done; name, IP and keys are being added</td>
 <td>Automatic</td>
 </tr>
@@ -784,16 +784,16 @@
 </tr>
 <tr>
 <td>실패 (failed)</td>
-<td>The reason is shown</td>
-<td>Try again</td>
+<td>The reason is shown above the list</td>
+<td><code>다시 보내기</code> (Send again)</td>
 </tr>
 <tr>
-<td>연결 끊김 (disconnected)</td>
+<td>끊김 (disconnected)</td>
 <td>No sign of the PC for 20 seconds</td>
 <td>Returns by itself when connected</td>
 </tr>
 <tr>
-<td>받을 수 없음 (cannot receive)</td>
+<td>불가 (cannot receive)</td>
 <td>No disk, or the disk is too small</td>
 <td><a href="#53-pcs-with-different-disk-sizes">5.3</a></td>
 </tr>
@@ -842,11 +842,12 @@
 <p>PCs started from the network and PCs connected through <a href="#55-receive-a-deployment-f09">F09</a> show the same information. On a PC started from the drive, use the <code>중단</code> (Stop) and <code>전원</code> (Power) buttons instead of <code>Esc</code>. If the resolution is below 640x480 or the PC has no usable graphics screen, only the progress is shown, as English text.</p>
 <p>How PCs and disks are chosen</p>
 <ul>
-<li>With a PC list, only listed PCs are checked. Without one, every connected PC is checked. You can change this.</li>
-<li>PCs started during preparation appear in the list, and you can already choose the PCs and disks. Their screens show <code>보내는 PC가 준비하는 중</code> (the sending PC is preparing) and the progress. <code>배포 시작</code> (Start) becomes available when preparation ends.</li>
+<li>Every connected PC receives the contents, including PCs that are not on the PC list. The confirmation names up to six of those by name or MAC address. Turn off the PCs that should not receive.</li>
+<li>PCs started during preparation appear in the list, and you can already set their names, IP addresses and disks. Their screens show <code>보내는 PC가 준비하는 중</code> (the sending PC is preparing) and the progress. <code>배포 시작</code> (Start) becomes available when preparation ends.</li>
 <li>If a PC has several disks, one is chosen in this order: a disk that had Windows, an SSD, a smaller disk. You can change it for each PC in the list. Disks that are not chosen are left alone. If other PCs have the same set of disks, LabClone asks whether to change them too. USB disks and write-protected disks are left out.</li>
-<li>If the disk chosen this way is smaller than the source, LabClone does not move on to another disk by itself, so that a disk with data is not erased. Choose the other disk in the list if you want to use it.</li>
-<li>For PCs with several disks, the confirmation shown by <code>배포 시작</code> names the disk that will be erased, for up to five of them.</li>
+<li>If the disk chosen this way is smaller than the source, LabClone does not move on to another disk by itself, so that a disk with data is not erased. Click the PC and choose the other disk if you want to use it.</li>
+<li>The confirmation also lists, up to six each, PCs with several disks and the disk to be erased, PCs whose name and IP address could not be read, and PCs that are left out because they cannot receive.</li>
+<li>PCs started after preparation also join the list. With BitTorrent they can receive during a deployment with <code>기다리는 N대에 보내기</code> (Send to the N waiting PCs), and they are not erased before you press it. Multicast and broadcast send only once, so send again after the present transfer.</li>
 <li>If the licence has a number of PCs, only that many can be started in one deployment. Trying a failed PC again does not count twice.</li>
 </ul>
 <p>How many PCs at once</p>
@@ -866,7 +867,7 @@
 <tbody>
 <tr>
 <td>One PC fails</td>
-<td>The server and the others go on. The PC tries up to three times by itself, including the first, then waits until you press <code>다시 시도</code> (Try again) on the server or <code>R</code> on that PC</td>
+<td>The server and the others go on. The PC tries up to three times by itself, including the first, then waits until you press <code>다시 보내기</code> (Send again) on the server or <code>R</code> on that PC</td>
 </tr>
 <tr>
 <td>No data for 10 minutes at the start, or no progress for 2 minutes while receiving</td>
@@ -890,7 +891,7 @@
 </tr>
 <tr>
 <td>Stopped with <code>Esc</code> on the receiving PC</td>
-<td>Counts as failed with <code>이 PC에서 받기를 멈췄습니다</code> (Stopped on this PC). The server does not try this PC again by itself and keeps it waiting even if it starts from the network again. It receives again when you press <code>다시 시도</code> on the server or <code>R</code> on that PC. Before it restarts or turns off, the PC hands its failure log to the server</td>
+<td>Counts as failed with <code>이 PC에서 받기를 멈췄습니다</code> (Stopped on this PC). The server does not try this PC again by itself and keeps it waiting even if it starts from the network again. It receives again when you press <code>다시 보내기</code> on the server or <code>R</code> on that PC. Before it restarts or turns off, the PC hands its failure log to the server</td>
 </tr>
 <tr>
 <td>A piece received over BitTorrent differs from the source</td>
@@ -900,7 +901,7 @@
 </table></div>
 <p>When a PC fails, the output of the official command, kernel messages, disk health (SMART), network speed and errors, temperature and hardware details are sent to the server and saved in <code>logs</code>, in one folder per deployment. The state of the server at that time is saved too. Logs of PCs that did not fail are available as well: press the tile of a PC and then <code>기록 받기</code> (Get the log) to see its log. <code>기록 모으기</code> (Collect logs) under <code>작업 기록</code> (Log) fetches them from every connected PC and saves them on the drive. The result file is rewritten whenever a PC changes state, so it survives if the server loses power.</p>
 <h3 id="53-pcs-with-different-disk-sizes">5.3 PCs with different disk sizes</h3>
-<p><img src="../img/deploy-small.png?v=0899a50a" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
+<p><img src="../img/deploy-small.png?v=2e9a42fd" width="1280" height="960" alt="Smaller disk" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -925,7 +926,7 @@
 </table></div>
 <p>You cannot prepare again while a PC is receiving.</p>
 <h3 id="54-deploy-an-image-f08">5.4 Deploy an image (F08)</h3>
-<p><img src="../img/deploy-image.png?v=1dbf15dc" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
+<p><img src="../img/deploy-image.png?v=32560b7e" width="1280" height="960" alt="Deploy an image" loading=lazy></p>
 <p>Deploys an image that holds one whole disk.</p>
 <ol>
 <li>A file as large as the original disk is created in the <code>labclone-disk</code> folder at the image location and the image is unpacked into it. Unused areas take up no space. 1.05 times the used space must be free.</li>
@@ -935,10 +936,10 @@
 <p>Multicast and broadcast send the image as it is, without unpacking it.</p>
 <p>If the location does not support such files (FAT32, exFAT, some shares), there is not enough space, or the image cannot be shrunk, each partition is unpacked separately instead. It is much slower and cannot send to disks smaller than the original.</p>
 <h3 id="55-receive-a-deployment-f09">5.5 Receive a deployment (F09)</h3>
-<p><img src="../img/receive.png?v=ebbdf896" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
+<p><img src="../img/receive.png?v=1afe01d9" width="1280" height="960" alt="Receive a deployment" loading=lazy></p>
 <p>Adds a PC that cannot start from the network to the list in F07 by starting it from a USB drive. Servers on the same network are found automatically; otherwise enter the IP address. After that, the server controls starting and trying again.</p>
 <h3 id="56-clone-directly-to-another-pc-f10">5.6 Clone directly to another PC (F10)</h3>
-<p><img src="../img/remote-send.png?v=80f2f28e" width="1280" height="960" alt="Clone directly" loading=lazy></p>
+<p><img src="../img/remote-send.png?v=85e9d4e9" width="1280" height="960" alt="Clone directly" loading=lazy></p>
 <p>Start both PCs from a drive and copy one disk over the network. Wait until the sending side says <code>준비됐습니다</code> (Ready), then enter its IP address on the receiving side and start. The receiving disk must be at least as large as the source. No PC setup is added.</p>
 <h3 id="57-transfer-methods">5.7 Transfer methods</h3>
 <div class="wide" tabindex="0"><table>
@@ -993,7 +994,7 @@
 </ul>
 <h3 id="58-transfer-test-f22">5.8 Transfer test (F22)</h3>
 <p>Exchanges data with the connected PCs before a deployment to find what the network blocks. Disks are neither read nor written. It takes about 20 seconds for two PCs and a few seconds more for each further PC.</p>
-<p><img src="../img/deploy-test.png?v=e1509291" width="1280" height="960" alt="Transfer test" loading=lazy></p>
+<p><img src="../img/deploy-test.png?v=274fec2e" width="1280" height="960" alt="Transfer test" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1034,37 +1035,72 @@
 <li>If the MAC address is not in the list, the name is not changed, except on PCs that keep their old name and IP address as described below.</li>
 <li>If the IP address, subnet or gateway is missing, DHCP is used, so that a fixed address copied from the source cannot cause a conflict.</li>
 </ul>
-<p>When deploying or restoring an image, choose under <code>PC 이름과 IP</code> (PC name and IP address) what goes into the new Windows.</p>
+<p>In a deployment, choose what goes into the new Windows in the panel on the left, <code>PC 이름과 IP</code> (PC name and IP address), after preparation has begun. It can be changed until you start.</p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
-<th>Choice</th>
+<th>Choice in a deployment</th>
+<th>Values used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>목록대로</code> (from the list)</td>
+<td>PCs on the list get the listed values, the others what they had. Shown only with a PC list, and then the default</td>
+</tr>
+<tr>
+<td><code>쓰던 대로</code> (keep)</td>
+<td>Every PC gets back what it had, even if there is a PC list. Default without a PC list</td>
+</tr>
+<tr>
+<td><code>직접 넣기</code> (type in)</td>
+<td>Values that count up from the first PC name and the first IP address. The subnet mask, gateway, DNS 1 and DNS 2 are the same for every PC</td>
+</tr>
+<tr>
+<td><code>원본대로</code> (as the source)</td>
+<td>Nothing is changed</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>직접 넣기</code> works like this.</p>
+<ul>
+<li>With two or more PCs, the first PC name must end in a number. The number of digits is kept, so <code>LAB1-09</code> is followed by <code>LAB1-10</code>. If the first IP address is left blank, every PC uses DHCP.</li>
+<li>Numbers follow <code>켠 순서</code> (the order in which PCs connect to the server) or <code>자리에서 누른 순서</code> (the order in which <code>Enter</code> is pressed on the PCs). A PC that is turned off meanwhile keeps its number, so the others do not shift.</li>
+<li>Click a PC to change only that one. With <code>다음 PC부터 이 번호에 이어서 붙이기</code> the following PCs count on from its number.</li>
+<li>If names or IP addresses clash, the gateway is outside the range, or a PC has no number yet, the reason is shown and the deployment does not start.</li>
+<li>The name and IP address of each finished PC are written to <code>pc-list-saved.json</code>.</li>
+</ul>
+<p>When restoring an image, choose under the option <code>PC 이름과 IP</code>.</p>
+<div class="wide" tabindex="0"><table>
+<thead>
+<tr>
+<th>Choice when restoring</th>
 <th>Values used</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>PC 목록대로, 없는 PC는 쓰던 그대로</code> (from the list, others keep theirs)</td>
-<td>PCs on the list get the listed values, the others what they had. Default for deployments with a PC list</td>
+<td>The listed values, or what the Windows on this disk had if the PC is not on the list</td>
 </tr>
 <tr>
 <td><code>PC 목록대로</code> (from the list)</td>
-<td>Only PCs on the list are changed. The others get the same name as the source</td>
+<td>Changed only if the PC is on the list. Otherwise it gets the same name as the source</td>
 </tr>
 <tr>
-<td><code>받는 PC가 쓰던 그대로</code> (keep what the PC had)</td>
-<td>Every PC gets back what it had, even if there is a PC list. Default for deployments without a PC list</td>
+<td><code>이 디스크에서 쓰던 그대로</code> (keep what this disk had)</td>
+<td>What the Windows on this disk had</td>
 </tr>
 <tr>
 <td><code>원본과 같게</code> (same as the source)</td>
-<td>Nothing is changed. Default for restoring an image</td>
+<td>Nothing is changed. The default</td>
 </tr>
 </tbody>
 </table></div>
-<p>The two choices that use the list appear only when there is a PC list. When restoring an image, <code>이 디스크에서</code> (on this disk) is shown instead of <code>받는 PC가</code>. Values a PC had are handled like this.</p>
+<p>The two choices that use the list appear only when there is a PC list. Values a PC had are handled like this.</p>
 <ul>
 <li>Before the disk is overwritten, the name, IP address, subnet, gateway and DNS are read from the Windows on that PC. A PC that used DHCP stays on DHCP.</li>
-<li>The deployment screen shows the values read from each PC. A name or IP address that another PC also has is shown in brown, and again when you press <code>배포 시작</code> (Start). This happens in rooms that were cloned before without changing the names.</li>
+<li>The deployment screen shows the values read from each PC. A name or IP address that another PC also has is pointed out, and again when you start. This happens in rooms that were cloned before without changing the names.</li>
 <li>The values are kept in <code>pc-list-saved.json</code> at the top of the drive. A PC that lost its Windows in a failed deployment still gets its own name and IP address when you deploy again. The format is the same as the <a href="#101-pc-list">PC list</a>, so you can also choose the file in the settings.</li>
 <li>Nothing can be read from a PC locked by BitLocker or without Windows. If no earlier values exist either, the screen says so.</li>
 </ul>
@@ -1167,7 +1203,7 @@
 <p>If power is lost, it continues at the next start. Steps 1 to 6 are given up after six starts, step 9 after 30 days, and the reason is logged. Windows starts normally even if a step fails.</p>
 <h3 id="67-apply-pc-settings-only-f26">6.7 Apply PC settings only (F26)</h3>
 <p>Writes only the name and IP address into a Windows that is already on this PC, without cloning. Use it for a PC whose copy finished but whose settings were not applied. Start that PC from the drive. No files are deleted.</p>
-<p><img src="../img/pcset.png?v=a32c2fcc" width="1280" height="960" alt="Apply PC settings only" loading=lazy></p>
+<p><img src="../img/pcset.png?v=674e73e8" width="1280" height="960" alt="Apply PC settings only" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1193,7 +1229,7 @@
 <td><code>PC 목록대로</code></td>
 </tr>
 <tr>
-<td>PC name, IP address, subnet mask, gateway, DNS</td>
+<td>PC name, IP address, subnet mask, gateway, DNS 1, DNS 2</td>
 <td>Entered with <code>직접 넣기</code>. An empty IP address means automatic (DHCP)</td>
 <td>None</td>
 </tr>
@@ -1220,7 +1256,7 @@
 <h2 id="7-pc-check">7. PC check</h2>
 <p>F14. Tests the parts of a PC one after another and reports <code>정상</code> (good), <code>주의</code> (caution), <code>고장 의심</code> (suspected fault) or <code>검사 못 함</code> (could not test) for each part. It can check this PC only, or many PCs started over the network at once from the server. Nothing is written to the disks.</p>
 <h3 id="71-checking-this-pc">7.1 Checking this PC</h3>
-<p><img src="../img/check-form.png?v=1e77fb96" width="1280" height="960" alt="Check settings" loading=lazy></p>
+<p><img src="../img/check-form.png?v=b65924a2" width="1280" height="960" alt="Check settings" loading=lazy></p>
 <div class="wide" tabindex="0"><table>
 <thead>
 <tr>
@@ -1303,7 +1339,7 @@
 <li>Repeat does not stop when a problem appears. It records the round in which it appeared. Run it overnight to find a fault that shows only now and then.</li>
 <li>After the check, <code>직접 확인</code> (check by hand) covers the screen (colours and dead pixels), keyboard, mouse, sound and USB ports. The answers go into the report.</li>
 </ul>
-<p><img src="../img/check-done.png?v=e504cc7c" width="1280" height="960" alt="Check results" loading=lazy></p>
+<p><img src="../img/check-done.png?v=a8b8c5c6" width="1280" height="960" alt="Check results" loading=lazy></p>
 <h3 id="72-methods-and-how-results-are-judged">7.2 Methods and how results are judged</h3>
 <div class="wide" tabindex="0"><table>
 <thead>
@@ -1384,14 +1420,14 @@
 </ul>
 <h3 id="73-checking-many-pcs">7.3 Checking many PCs</h3>
 <p>Change <code>검사할 PC</code> (PC to check) to <code>랜으로 켠 여러 PC</code> (PCs started over the network). This PC becomes the server and PCs started over the network appear in a list. The network settings are the same as in <a href="#51-deploy-to-many-pcs-f07">5.1</a>. It cannot run at the same time as a deployment.</p>
-<p><img src="../img/check-fleet.png?v=19984f44" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
+<p><img src="../img/check-fleet.png?v=45cd182a" width="1280" height="960" alt="Checking many PCs" loading=lazy></p>
 <ul>
-<li>Check one PC, several, or all of them with <code>전체 선택</code>. Parts, time and repeat are the same as for this PC.</li>
+<li><code>N대 검사 시작</code> (Check N PCs) checks every waiting PC. Parts, time and repeat are the same as for this PC.</li>
 <li>A PC started over the network first tests all of its memory with 4 patterns, so it appears in the list a little later. PCs with a legacy BIOS show a black screen meanwhile.</li>
-<li>You can start more PCs, or stop only the ones you choose, while others are being checked.</li>
+<li>PCs turned on during a check can be started too. <code>N대 중단</code> (Stop N PCs) stops all of them. To stop only one, click it and press <code>중단</code> (Stop).</li>
 <li>As in a deployment, there are <code>한눈에 보기</code> and <code>표로 보기</code>. Press a tile to see the details of that PC.</li>
 <li>The screen of each PC shows its name, progress and the result of each part. At the end the left panel turns green for good, brown for caution and red for a suspected fault.</li>
-<li>A PC that switched off and came back during a check is shown as <code>검사하다 꺼짐</code>. One that has been silent for 60 seconds is shown as <code>연결 끊김</code>. If its kernel sent a crash record, or it stays silent for 5 minutes, it changes to <code>검사하다 꺼짐</code> and counts as a suspected fault. It returns to the running check if it is heard from again.</li>
+<li>A PC that switched off and came back during a check is shown as <code>고장 의심</code> (suspected fault). One that has been silent for 60 seconds is shown as <code>끊김</code> (disconnected). If its kernel sent a crash record, or it stays silent for 5 minutes, it counts as a suspected fault. It returns to the running check if it is heard from again.</li>
 </ul>
 <h3 id="74-reports">7.4 Reports</h3>
 <div class="wide" tabindex="0"><table>
@@ -1922,7 +1958,7 @@
 <tbody>
 <tr>
 <td><code>pc-list-saved.json</code></td>
-<td>Names and IP addresses read from the receiving PCs. LabClone creates it (<a href="#61-name-and-ip-f11">6.1</a>)</td>
+<td>Names and IP addresses read from the receiving PCs or typed in on the server. LabClone creates it (<a href="#61-name-and-ip-f11">6.1</a>)</td>
 </tr>
 <tr>
 <td><code>pc-list.json</code>, <code>keys.env</code></td>
@@ -1962,7 +1998,7 @@
 </tr>
 <tr>
 <td>원본 디스크를 읽지 못했습니다 (Could not read the source)</td>
-<td>Turn on the option to skip unreadable areas and try again</td>
+<td>Press <code>건너뛰고 다시 시도</code> (Skip and try again) to copy everything except the unreadable areas. Files in those areas are damaged</td>
 </tr>
 <tr>
 <td>대상 디스크에 쓰지 못했습니다 (Could not write to the target)</td>
@@ -2025,7 +2061,7 @@
 </tr>
 <tr>
 <td>이 PC에서 받기를 멈췄습니다 (Stopped on this PC)</td>
-<td>Someone stopped it with <code>Esc</code> on that PC. Press <code>다시 시도</code> to receive again</td>
+<td>Someone stopped it with <code>Esc</code> on that PC. Press <code>다시 보내기</code> (Send again) to receive again</td>
 </tr>
 <tr>
 <td>받은 데이터가 원본과 다릅니다 (The received data differs from the source)</td>
@@ -2033,7 +2069,7 @@
 </tr>
 <tr>
 <td>N%에서 N분 동안 받지 못했습니다 (Nothing received for N minutes at N%)</td>
-<td>Check the cable of that PC and the sending PC, then press <code>다시 시도</code></td>
+<td>Check the cable of that PC and the sending PC, then press <code>다시 보내기</code> (Send again)</td>
 </tr>
 </tbody>
 </table></div>
@@ -2151,7 +2187,7 @@
 <footer class="end">
 
   <div class="small">
-    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.7.1-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
+    <nav aria-label="Documents and notices"><a href="features.html" aria-current=page>Feature specification</a><a href="license.html">Licence agreement</a><a href="notice.html">Open source notice</a><a href="https://github.com/Chunwol/labclone/releases/latest/download/labclone-1.8.0-sources.tar">GPL source code</a><a href="https://github.com/Chunwol/labclone">GitHub</a><a href="mailto:chunwol@kakao.com">chunwol@kakao.com</a></nav>
     <span>© 2026 <a href="https://chunwol.github.io/">Seokhyeon Im (Chunwol)</a></span>
     <span>LabClone is not affiliated with Microsoft, HP, Dell or Lenovo. The school and PC names in the pictures are examples.</span>
   </div>

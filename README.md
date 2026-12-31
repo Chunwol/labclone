@@ -27,7 +27,7 @@
 
 | | |
 |---|---|
-| 디스크 복제 ![디스크 복제](img/disk.png) | 배포할 PC 고르기 ![배포할 PC](img/deploy-ready.png) |
+| 디스크 복제 ![디스크 복제](img/disk.png) | 이름과 IP 정하고 배포 시작 ![배포할 PC](img/deploy-ready.png) |
 | PC 검사 결과 ![PC 검사 결과](img/check-done.png) | Windows PE ![Windows PE](img/pe.png) |
 
 나머지 화면은 [사용설명서](https://chunwol.github.io/labclone/manual.html)에 있다.
